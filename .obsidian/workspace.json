@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
+                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། རྩ་བ།"
+              "title": "བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།"
             }
           }
         ]
@@ -185,7 +185,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,20 +202,27 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "2c8e7fdcc899915f",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
-    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རྩ་བ.md",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_3.txt",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_3.txt.tmp.19312.c94c4b7dfecb",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_4.txt",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_4.txt.tmp.19312.84f0860eec66",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_2.txt",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_2.txt.tmp.19312.de826428c4b5",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_5.txt",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_5.txt.tmp.19312.4ca42a3244c3",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_1.txt",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_1.txt.tmp.19312.df0e59439fab",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/out_6.txt",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/BRIEF.md",
     "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
-    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རྩ་བ.md.tmp.19312.94d8324d92c3",
+    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རྩ་བ.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་གྲགས་པ་བཟང་པོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཟླ་བ་གྲགས་པ་བོད་02.md",
@@ -227,17 +235,10 @@
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཟླ་བ་གྲགས་པ_བོད_02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་རྒྱལ་ཚབ་རྗེ་བོད་02.md",
     "README.md",
-    "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "gemini-scribe/Prompts/example-expert.md",
-    "gemini-scribe/Scheduled-Tasks",
-    "gemini-scribe/Prompts",
-    "gemini-scribe",
     "CLAUDE.md",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/__pycache__/tipitaka_org_atthakatha.cpython-310.pyc",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
     "4-SYSTEM/Skills/verse-context/SKILL.md",
-    "4-SYSTEM/Skills/vault-audit/SKILL.md",
-    "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/source-property-extractor/SKILL.md"
+    "4-SYSTEM/Skills/vault-audit/SKILL.md"
   ]
 }
