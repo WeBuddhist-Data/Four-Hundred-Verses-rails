@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
+                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ་བོད་02.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02"
+              "title": "བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ་བོད་02"
             }
           }
         ]
@@ -203,14 +203,15 @@
   },
   "active": "2c8e7fdcc899915f",
   "lastOpenFiles": [
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ་བོད་02.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ་བོད་02.md",
+    "1-SOURCES/Text/བཞི་བརྒྱ་པ_རྩ་བ_བོད_02.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་གྲགས་པ་བཟང་པོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཟླ་བ་གྲགས་པ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ།རེད་མདའ་བ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཚུལ་ཁྲིམས་རྒྱ་མཚོ_བོད_02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_རྒྱལ་ཚབ་རྗེ_བོད_02.md",
@@ -219,7 +220,6 @@
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_རེད་མདའ་བ_བོད_02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཟླ་བ་གྲགས་པ_བོད_02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་རྒྱལ་ཚབ་རྗེ་བོད་02.md",
-    "1-SOURCES/Text/བཞི་བརྒྱ་པ_རྩ་བ_བོད_02.md",
     "README.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
