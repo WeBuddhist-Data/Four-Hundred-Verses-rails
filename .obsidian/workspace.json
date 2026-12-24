@@ -25,29 +25,6 @@
             }
           }
         ]
-      },
-      {
-        "id": "3a006b48f1770d4a",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "b92c2f9820f9e79f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -226,7 +203,49 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "b92c2f9820f9e79f",
+  "floating": {
+    "id": "5d0f537460069bc9",
+    "type": "floating",
+    "children": [
+      {
+        "id": "d2c26434a6cf85b6",
+        "type": "window",
+        "children": [
+          {
+            "id": "7337e4ad4b3820a6",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "f66882758935953c",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
+                  },
+                  "icon": "lucide-file",
+                  "title": "བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 19,
+        "y": 315,
+        "width": 1059,
+        "height": 374,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "f66882758935953c",
   "lastOpenFiles": [
     "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_གྲགས་པ་བཟང་པོ.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
