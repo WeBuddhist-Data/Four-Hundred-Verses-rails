@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_རེད་མདའ་བ_བོད_02.md",
+                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཚུལ་ཁྲིམས་རྒྱ་མཚོ_བོད_02.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ_རེད་མདའ་བ_བོད_02"
+              "title": "བཞི་བརྒྱ་པ_ཚུལ་ཁྲིམས་རྒྱ་མཚོ_བོད_02"
             }
           }
         ]
@@ -203,11 +203,12 @@
   },
   "active": "bd5c5c5155abf7e9",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_གྲགས་པ་བཟང་པོ_བོད_02.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_རེད་མདའ་བ_བོད_02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_རྒྱལ་ཚབ་རྗེ_བོད_02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཟླ་བ་གྲགས་པ_བོད_02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཚུལ་ཁྲིམས་རྒྱ་མཚོ_བོད_02.md",
     "1-SOURCES/Text/བཞི་བརྒྱ་པ_རྩ་བ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_གྲགས་པ་བཟང་པོ_བོད_02.md",
     "README.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
@@ -237,7 +238,6 @@
     "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
     "4-SYSTEM/Skills/glossary-select/SKILL.md",
     "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
-    "4-SYSTEM/Skills/glossary-combine/SKILL.md",
-    "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md"
+    "4-SYSTEM/Skills/glossary-combine/SKILL.md"
   ]
 }
