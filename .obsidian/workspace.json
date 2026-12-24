@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "d741810289699b35",
+        "id": "dd52e3a21a878f4a",
         "type": "tabs",
         "children": [
           {
-            "id": "bd5c5c5155abf7e9",
+            "id": "2c8e7fdcc899915f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ་བོད་02.md",
+                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ་བོད་02.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ་བོད་02"
+              "title": "བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ་བོད་02"
             }
           }
         ]
@@ -201,13 +201,13 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "bd5c5c5155abf7e9",
+  "active": "2c8e7fdcc899915f",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་གྲགས་པ་བཟང་པོ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཟླ་བ་གྲགས་པ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ་བོད་02.md",
