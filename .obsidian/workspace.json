@@ -15,7 +15,10 @@
               "state": {
                 "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "བཞི་བརྒྱ་པ། རེད་མདའ་བ།"
@@ -193,17 +196,23 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "gemini-scribe:Gemini Scribe: Agent Mode": false,
+      "footnote-list:Open footnote list": false
     }
   },
   "active": "2c8e7fdcc899915f",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།.md",
     "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
+    "gemini-scribe/Scheduled-Tasks/Runs",
+    "gemini-scribe/Skills",
+    "gemini-scribe/Background-Tasks",
+    "gemini-scribe/Agent-Sessions",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་གྲགས་པ་བཟང་པོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཟླ་བ་གྲགས་པ་བོད་02.md",
@@ -216,10 +225,6 @@
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཟླ་བ་གྲགས་པ_བོད_02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་རྒྱལ་ཚབ་རྗེ་བོད་02.md",
     "README.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "gemini-scribe/Prompts/example-expert.md",
     "gemini-scribe/Scheduled-Tasks",
@@ -232,7 +237,6 @@
     "4-SYSTEM/Skills/verse-context/SKILL.md",
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
     "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
-    "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md"
+    "4-SYSTEM/Skills/source-property-extractor/SKILL.md"
   ]
 }
