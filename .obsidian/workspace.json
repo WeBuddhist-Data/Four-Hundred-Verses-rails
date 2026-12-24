@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "dd52e3a21a878f4a",
+        "id": "8896e91e801fbab2",
         "type": "tabs",
         "children": [
           {
-            "id": "2c8e7fdcc899915f",
+            "id": "d066ca5c15f520a5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ་བོད་02.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ་བོད་02"
+              "title": "README"
             }
           }
         ]
@@ -201,26 +201,13 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "2c8e7fdcc899915f",
+  "active": "15014ceefa497d3c",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ་བོད་02.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ་བོད་02.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་གྲགས་པ་བཟང་པོ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཟླ་བ་གྲགས་པ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ།རེད་མདའ་བ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཚུལ་ཁྲིམས་རྒྱ་མཚོ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_རྒྱལ་ཚབ་རྗེ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_གྲགས་པ་བཟང་པོ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་རེད་མདའ་བ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_རེད་མདའ་བ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཟླ་བ་གྲགས་པ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་རྒྱལ་ཚབ་རྗེ་བོད་02.md",
-    "1-SOURCES/Text/བཞི་བརྒྱ་པ_རྩ་བ_བོད_02.md",
-    "README.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
     "gemini-scribe/Background-Tasks",
@@ -238,6 +225,19 @@
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
     "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
-    "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md"
+    "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
+    "4-SYSTEM/Skills/section-summary-combined/SKILL.md",
+    "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
+    "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
+    "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
+    "4-SYSTEM/Skills/property-creator/SKILL.md",
+    "4-SYSTEM/Skills/json-to-source-text/SKILL.md",
+    "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
+    "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
+    "4-SYSTEM/Skills/glossary-select/SKILL.md",
+    "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
+    "4-SYSTEM/Skills/glossary-combine/SKILL.md",
+    "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
+    "4-SYSTEM/Skills/format-commentary/SKILL.md"
   ]
 }
