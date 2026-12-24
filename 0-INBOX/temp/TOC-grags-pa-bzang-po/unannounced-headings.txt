@@ -1,0 +1,28 @@
+# headings opened without an announced division (left out of the tree)
+@766	ཡུལ་ལ་ཐུག་པ་མེད་པ
+@772	ཡུལ་ཅན་ལྡོག་པ་མེད་པ
+@786	དགོས་པ་མཚུངས་པ
+@793	ཡུལ་ཐུན་མོང་བ་ཡིན་པ
+@803	ཡུལ་ངེས་པ་མེད་པ
+@825	བུད་མེད་བསྲུང་དཀའ་བ
+@832	ཆགས་པའི་སྤྱོད་པས་གདུང་བ་སྐྱེད་པ
+@839	སེམས་གཡེང་བར་བྱེད་པ
+@846	ཡོངས་འཛིན་མི་རིགས་པ
+@850	འགལ་བ་འདུ་བ
+@867	གནས་ལུགས་སྒྲིབ་བྱེད་ཡིན་པ
+@893	གཞན་ལ་ཕྲག་དོག་གི་རྒྱུ་ཡིན་པ
+@1339	དོགས་པ་སྤངས་པའི་སྒོ་ནས་མཁྱེན་པ་བཤད་པ
+@1508	སྦྱིན་པ་གཞན་ལས་ཁྱད་པར་དུ་འཕགས་པ
+# out_2: # the three children are unannounced "…ནི།" headings
+# out_2: # the five children are unannounced "…ནི།" headings
+# out_2: # opened as "ཡུལ་ཅན་ཆགས་པའི་ཉེས་དམིགས"; the two children are unannounced "…ནི།" headings
+# out_2: # the child is an unannounced "…ནི།" heading
+# out_2: # the child is an unannounced "…ནི།" heading (doubtful: may be only a lead-in sentence)
+# out_3: # @1712 has an unenumerated sub-heading here: དབྱེ་བ་ཤེས་ནས་སྤོང་བ་ནི
+# out_3: # unenumerated sub-headings here, not made into nodes: @1825 ཕན་འདོགས་བྱེད་ཡིན་པ; @1831 གནོད་བྱེད་མིན་པ; @1836 གཤེ་བ་པོ་ལ་ཆད་པ་སྟོན་པའི་བསྟན་བཅོས་ཚད་མ་མ་ཡིན་པ; @1844 བདེན་བརྫུན་བརྟགས་ནས་ཁྲོ་བ་མི་རིགས་པ; @1850 གནོད་བྱེད་ཆུང་ངུ་ཡིན་པས་ཁྲོ་མི་རིགས་པ
+# out_3: # unenumerated sub-headings here: @1935 དེ་རྙེད་དཀའ་བ; @1938 མཉན་པར་བྱ་བ; @1942 འཆད་པ་པོ
+# out_3: # unenumerated sub-heading here: @1955 བདེ་འགྲོ་ཐོབ་ཀྱང་དལ་འབྱོར་དཀའ་བ
+# out_3: # unenumerated sub-headings here: @2008 རྒྱུ་ལས་ཀྱང་དེ་དང་མཚུངས་པ; @2010 སྔ་མ་དང་འདི་གཉིས་ཀྱི་ཁྱད་པར
+# out_3: # unenumerated sub-heading here: @2045 ངན་འགྲོའི་རྒྱུ་མི་དགེ་བའི་གནས་ཀྱང་ཡིན་ནོ་ཞེས་སྟོན་པ
+# out_3: # unenumerated sub-heading here: @2285 དེ་ཉིད་སྒྲུབ་པ
+# out_3: # unenumerated sub-heading here: @2332 དེ་ལ་རྩོད་པ་སྤང་པ
