@@ -203,6 +203,7 @@
   },
   "active": "2c8e7fdcc899915f",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/དབུ་མ་རྒྱན། རྩ་བ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
@@ -237,7 +238,6 @@
     "4-SYSTEM/Skills/verse-context/SKILL.md",
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
     "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
-    "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md"
+    "4-SYSTEM/Skills/source-property-extractor/SKILL.md"
   ]
 }
