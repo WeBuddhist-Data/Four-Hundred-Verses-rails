@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
+                "file": "1-SOURCES/Commentaries/བཞི_བརྒྱ_པ__རྒྱལ_ཚབ_རྗེ_.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།"
+              "title": "བཞི_བརྒྱ_པ__རྒྱལ_ཚབ_རྗེ_"
             }
           }
         ]
@@ -203,12 +203,13 @@
   },
   "active": "2c8e7fdcc899915f",
   "lastOpenFiles": [
-    "1-SOURCES/Commentaries/དབུ་མ་རྒྱན། རྩ་བ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།.md",
+    "1-SOURCES/Commentaries/བཞི_བརྒྱ_པ__རྒྱལ_ཚབ_རྗེ_.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།.md",
+    "1-SOURCES/Commentaries/དབུ་མ་རྒྱན། རྩ་བ།.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
     "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་གྲགས་པ་བཟང་པོ་བོད་02.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
@@ -237,7 +238,6 @@
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
     "4-SYSTEM/Skills/verse-context/SKILL.md",
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
-    "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/source-property-extractor/SKILL.md"
+    "4-SYSTEM/Skills/translation-frontmatter/SKILL.md"
   ]
 }
