@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "96cd4f5bbdea6654",
+        "id": "dd52e3a21a878f4a",
         "type": "tabs",
         "children": [
           {
-            "id": "50d105966ad9334a",
+            "id": "2c8e7fdcc899915f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།"
             }
           }
         ]
