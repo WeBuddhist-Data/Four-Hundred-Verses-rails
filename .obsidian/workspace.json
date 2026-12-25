@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།-transcluded.md",
+                "file": "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།-transcluded"
+              "title": "བཞི་བརྒྱ་པ། རྩ་བ།"
             }
           }
         ]
@@ -204,24 +204,23 @@
   },
   "active": "6a112378c26ebb63",
   "lastOpenFiles": [
+    "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transcluded.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།-transcluded.md",
+    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བསྟན་འགྱུར D3865 བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བར.docx",
+    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བཞི་བརྒྱ་པའི་རྣམ་བཤད།_རྒྱལ་ཚབ་རྗེ།_རིས་མེད་དཔེ་མཛོད་ཁང།_glt.pdf",
+    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བཞི་བརྒྱ་པའི་རྒྱ་ཆེར་འགྲེལ།.pdf",
+    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བཞི་བརྒྱ་པའི་འགྲེལ་པ།_རེད་མདའ་བ།_རིས་མེད་དཔེ་མཛོད་ཁང།_glt.pdf",
+    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བཞི་བརྒྱ་པའི་ཟླ་འགྲེལ།_སློབ་དཔོན་ཟླ་གྲཊ།_རིས་མེད་དཔེ་མཛོད་ཁང།_glt (2).pdf",
     "0-INBOX/temp/SEG-tshul/review-first.txt",
     "0-INBOX/temp/SEG-tshul/found-first.json",
     "0-INBOX/temp/SEG-tshul/before-first.md",
     "0-INBOX/temp/SEG-tshul/lead.pl",
     "0-INBOX/temp/SEG-tshul/remap.pl",
     "0-INBOX/temp/SEG-tshul/units-before/common.pl",
-    "0-INBOX/temp/SEG-tshul/units-before/units_g8.json",
-    "0-INBOX/temp/SEG-tshul/units-before/units_g7.json",
-    "0-INBOX/temp/SEG-tshul/units-before/units_g6.json",
-    "0-INBOX/temp/SEG-tshul/units-before/units_g5.json",
-    "0-INBOX/temp/SEG-tshul/units-before/units_g4.json",
-    "0-INBOX/temp/SEG-tshul/units-before/units_g3.json",
     "0-INBOX/temp/SEG-tshul/after.md",
     "0-INBOX/temp/SEG-tshul/before.md",
     "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_ཚུལ་ཁྲིམས་རྒྱ་མཚོ.md",
-    "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transcluded.md",
     "0-INBOX/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།-transclusion-notes.md",
-    "0-INBOX/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།-transcluded.md",
     "0-INBOX/temp/TX-tshul/BRIEF.md",
     "0-INBOX/temp/TX-tshul/source-snapshot.md",
     "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transclusion-notes.md",
