@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "2c8e7fdcc899915f",
+            "id": "627031fbb43bf757",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_གྲགས་པ་བཟང་པོ.md",
+                "file": "conflict-files-obsidian-git.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "toc-tree-བཞི་བརྒྱ་པ།_གྲགས་པ་བཟང་པོ"
+              "title": "conflict-files-obsidian-git"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 372.1109046936035
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -186,8 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,84 +201,43 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "floating": {
-    "id": "5d0f537460069bc9",
-    "type": "floating",
-    "children": [
-      {
-        "id": "d2c26434a6cf85b6",
-        "type": "window",
-        "children": [
-          {
-            "id": "7337e4ad4b3820a6",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "f66882758935953c",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
-                    "mode": "source",
-                    "source": false,
-                    "backlinks": null,
-                    "propertiesDisplay": null,
-                    "inlineTitle": null
-                  },
-                  "icon": "lucide-file",
-                  "title": "བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 19,
-        "y": 315,
-        "width": 1059,
-        "height": 374,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "f66882758935953c",
+  "active": "627031fbb43bf757",
   "lastOpenFiles": [
-    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_གྲགས་པ་བཟང་པོ.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།-transcluded.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
+    "conflict-files-obsidian-git.md",
+    "0-INBOX/temp/SEG-zla/snapshot-before.md",
+    "0-INBOX/temp/SEG-zla/remap.pl",
+    "0-INBOX/temp/SEG-zla/units-before/units_g8.json",
+    "0-INBOX/temp/SEG-zla/units-before/units_g7.json",
+    "0-INBOX/temp/SEG-zla/units-before/units_g6.json",
+    "0-INBOX/temp/SEG-zla/units-before/units_g5.json",
+    "0-INBOX/temp/SEG-zla/units-before/units_g4.json",
+    "0-INBOX/temp/SEG-zla/units-before/units_g3.json",
+    "0-INBOX/temp/SEG-zla/units-before/units_g2.json",
+    "0-INBOX/temp/SEG-zla/units-before/units_g1.json",
+    "0-INBOX/temp/SEG-zla/units-before",
+    "0-INBOX/temp/SEG-zla/before.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།-transclusion-notes.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/རྩ་བ། བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པའི་ཚིགས་བཅད་ཕྱེད།.md",
+    "0-INBOX/temp/TX-zla/BRIEF.md",
+    "0-INBOX/temp/TX-zla/source-snapshot.md",
+    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_ཟླ་བ་གྲགས་པ.md",
+    "0-INBOX/temp/TOC-zla-ba/tree-with-anchors.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།-transcluded.md",
+    "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།-transclusion-notes.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།/རྩ་བ། བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོའི་ཚིགས་བཅད་ཕྱེད།.md",
+    "0-INBOX/temp/TX-grags/BRIEF.md",
+    "0-INBOX/temp/TX-grags/source-snapshot.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
-    "0-INBOX/gm3v7Mp3",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/tree.before-shad.md",
+    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_གྲགས་པ་བཟང་པོ.md",
     "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རྩ་བ.md",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/Vl27WPDh",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/i8n6cJKo",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/check.out",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/5WEv4JdN",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/check.pl",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/unannounced-headings.txt",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/sedQayMnu",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/sedtpC9hp",
-    "0-INBOX/temp/TOC-grags-pa-bzang-po/5kSoq0cX",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/tree.before-shad.md",
     "0-INBOX/temp/TOC-grags-pa-bzang-po/tree-with-anchors.md",
     "0-INBOX/temp/TOC-grags-pa-bzang-po/tree.md",
     "0-INBOX/temp/TOC-grags-pa-bzang-po/BRIEF.md",
-    "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་གྲགས་པ་བཟང་པོ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཚུལ་ཁྲིམས་རྒྱ་མཚོ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་ཟླ་བ་གྲགས་པ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ།རེད་མདའ་བ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཚུལ་ཁྲིམས་རྒྱ་མཚོ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_རྒྱལ་ཚབ་རྗེ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_གྲགས་པ་བཟང་པོ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་རེད་མདའ་བ་བོད་02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_རེད་མདའ་བ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ_ཟླ་བ་གྲགས་པ_བོད_02.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ་རྒྱལ་ཚབ་རྗེ་བོད་02.md",
-    "README.md",
-    "gemini-scribe/Prompts/example-expert.md"
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།.md"
   ]
 }
