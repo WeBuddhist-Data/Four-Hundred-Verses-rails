@@ -1,0 +1,499 @@
+[
+   {
+      "how" : "quoted",
+      "line" : 4277,
+      "note" : "",
+      "v" : "11-1"
+   },
+   {
+      "how" : "inline",
+      "line" : 4291,
+      "note" : "Verse itself is quoted inline on line 4293 after 'དེ་ལྟ་ན་ཡང་།'; placed before the opponent's objection (line 4291) because its content is lines 1-2 of the verse.",
+      "occ" : 1,
+      "phrase" : "ཅི་སྟེ་མ་འོངས་པའི་བུམ་པ་ལ་འདས་པའི་བུམ་པ་རྣམ་པ་ཐམས་ཅད་དུ་མེད་",
+      "v" : "11-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4301,
+      "note" : "",
+      "v" : "11-3"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4310,
+      "note" : "",
+      "v" : "11-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4324,
+      "note" : "",
+      "v" : "11-5"
+   },
+   {
+      "how" : "inline",
+      "line" : 4335,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained separately.",
+      "v" : "11-6"
+   },
+   {
+      "how" : "inline",
+      "line" : 4338,
+      "lines" : "3-4",
+      "note" : "Placed before the alternative that states line 3; the words of lines 3-4 follow after 'དེ་ལྟར་ན་ཡང་།'.",
+      "occ" : 1,
+      "phrase" : "ཅི་སྟེ་མ་སྐྱེས་པར་གྱུར་པ་དེ་ལ་ཡོད་པ་ཉིད་དུ་རྟོག་ན། དེ་ལྟར་ན་",
+      "v" : "11-6"
+   },
+   {
+      "how" : "inline",
+      "line" : 4345,
+      "note" : "Paragraph already states the opponent position of lines 1-2 before quoting the verse inline; placed before that explanation.",
+      "v" : "11-7"
+   },
+   {
+      "how" : "inline",
+      "line" : 4354,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained separately (lines 1-2 are re-quoted on line 4359).",
+      "v" : "11-8"
+   },
+   {
+      "how" : "inline",
+      "line" : 4366,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "11-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4373,
+      "note" : "",
+      "v" : "11-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4382,
+      "note" : "",
+      "v" : "11-10"
+   },
+   {
+      "how" : "inline",
+      "line" : 4391,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained far apart.",
+      "v" : "11-11"
+   },
+   {
+      "how" : "inline",
+      "line" : 4416,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "11-11"
+   },
+   {
+      "how" : "inline",
+      "line" : 4423,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 inline, lines 3-4 quoted as verse lines later.",
+      "v" : "11-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4426,
+      "lines" : "3-4",
+      "note" : "Commentary explains lines 3-4 first; the verse-line quotation (lines 4428-4429) only sums up, so placed before the explanation.",
+      "occ" : 1,
+      "phrase" : "ཅི་སྟེ་འདིའི་ངེས་པར་སྡོམ་པ་དེས་ཆོས་དེ་ལ་ཁྱད་པར་འགའ་ཞིག་སྒྲུབ",
+      "v" : "11-12"
+   },
+   {
+      "how" : "inline",
+      "line" : 4433,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 inline, lines 3-4 quoted as verse lines. The argument earlier on line 4431 already prepares lines 1-2.",
+      "v" : "11-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4438,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "11-13"
+   },
+   {
+      "how" : "inline",
+      "line" : 4443,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained separately. Recension differs (སྒྲིམ་པ་ for root བསྒྲིམ་པ་).",
+      "v" : "11-14"
+   },
+   {
+      "how" : "inline",
+      "line" : 4450,
+      "lines" : "3-4",
+      "note" : "Wording differs considerably from root.",
+      "v" : "11-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4457,
+      "note" : "",
+      "v" : "11-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 4480,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained separately. The refutation of transformation on lines 4474-4478 leads up to this quotation.",
+      "v" : "11-16"
+   },
+   {
+      "how" : "inline",
+      "line" : 4485,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "11-16"
+   },
+   {
+      "how" : "inline",
+      "line" : 4490,
+      "lines" : "1",
+      "note" : "Split: line 1, line 2 and lines 3-4 are each quoted with their own explanation (lines 1-2 re-quoted on 4055-4056).",
+      "occ" : 1,
+      "phrase" : "གནས་མེད་དངོས་པོ་ག་ལ་ཡོད། །འདི་ན་དངོས་པོ་སྐད་ཅིག་རེ་རེ་ལ་སྐྱེ",
+      "v" : "11-17"
+   },
+   {
+      "how" : "inline",
+      "line" : 4490,
+      "lines" : "2",
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "མི་རྟག་པས་གནས་ག་ལ་ཡོད། །མི་རྟག་པ་ཉིད་ཀྱིས་ཟོས་པའི་དངོས་པོ་ལ་",
+      "v" : "11-17"
+   },
+   {
+      "how" : "inline",
+      "line" : 4492,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "11-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4497,
+      "note" : "",
+      "v" : "11-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4514,
+      "note" : "",
+      "v" : "11-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4523,
+      "note" : "",
+      "v" : "11-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4535,
+      "note" : "",
+      "v" : "11-21"
+   },
+   {
+      "how" : "inline",
+      "line" : 4542,
+      "note" : "",
+      "v" : "11-22"
+   },
+   {
+      "how" : "inline",
+      "line" : 4551,
+      "lines" : "1-2",
+      "note" : "Split: explanation stands between the halves.",
+      "v" : "11-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 4556,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "11-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 4561,
+      "note" : "",
+      "v" : "11-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4575,
+      "note" : "",
+      "v" : "11-25"
+   },
+   {
+      "how" : "woven",
+      "line" : 4592,
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱིས་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབ",
+      "v" : "11-a"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4596,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 quoted and explained first; lines 3-4 appear inline on line 4601.",
+      "v" : "12-1"
+   },
+   {
+      "how" : "inline",
+      "line" : 4608,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "12-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4617,
+      "note" : "",
+      "v" : "12-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4628,
+      "note" : "",
+      "v" : "12-3"
+   },
+   {
+      "how" : "inline",
+      "line" : 4665,
+      "lines" : "1-2",
+      "note" : "Split: explanation stands between the halves. Placed after the question ('ཅེ་ན།') where the answer begins to paraphrase the verse; the quoted words come a little later on the same line.",
+      "occ" : 1,
+      "phrase" : "ཁྱད་པར་ནི་མུ་སྟེགས་ཅན་རྣམས་ལ་ཐམས་ཅད་གཏོང་བའི་བསམ་པ་ཙམ་ཞིག་ཏུ",
+      "v" : "12-4"
+   },
+   {
+      "how" : "inline",
+      "line" : 4672,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "12-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4681,
+      "note" : "",
+      "v" : "12-5"
+   },
+   {
+      "how" : "inline",
+      "line" : 4715,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained separately.",
+      "v" : "12-6"
+   },
+   {
+      "how" : "woven",
+      "line" : 4720,
+      "lines" : "3-4",
+      "note" : "Placed where the explanation of lines 3-4 begins; their words (དེའི་རྗེས་འགྲོ་དེ་དག) come later in the same sentence.",
+      "occ" : 1,
+      "phrase" : "དེའི་ཕྱིར་འཁོར་བའི་ལམ་གྱི་ངལ་དུབ་བསལ་བར་བྱ་བའི་ཕྱིར་དེ་ཁོ་ན་",
+      "v" : "12-6"
+   },
+   {
+      "how" : "inline",
+      "line" : 4739,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained separately.",
+      "v" : "12-7"
+   },
+   {
+      "how" : "inline",
+      "line" : 4744,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "12-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4751,
+      "note" : "",
+      "v" : "12-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4765,
+      "note" : "",
+      "v" : "12-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4775,
+      "note" : "",
+      "v" : "12-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4782,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 cited as a sutra saying, lines 3-4 quoted separately as the master's words.",
+      "v" : "12-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4787,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "12-11"
+   },
+   {
+      "how" : "inline",
+      "line" : 4803,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained separately.",
+      "v" : "12-12"
+   },
+   {
+      "how" : "inline",
+      "line" : 4810,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "12-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4817,
+      "note" : "",
+      "v" : "12-13"
+   },
+   {
+      "how" : "inline",
+      "line" : 4839,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 inline, lines 3-4 quoted as verse lines.",
+      "v" : "12-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4844,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "12-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4849,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 quoted as verse lines, lines 3-4 inline after their own explanation.",
+      "v" : "12-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 4854,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "12-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 4861,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained separately.",
+      "v" : "12-16"
+   },
+   {
+      "how" : "inline",
+      "line" : 4866,
+      "lines" : "3-4",
+      "note" : "Commentary reads འཇིག་པའི་སྒོ (destruction) where root has འཇིགས་པའི་སྒོ (fear).",
+      "v" : "12-16"
+   },
+   {
+      "how" : "inline",
+      "line" : 4873,
+      "note" : "",
+      "v" : "12-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4885,
+      "note" : "",
+      "v" : "12-18"
+   },
+   {
+      "how" : "inline",
+      "line" : 4896,
+      "note" : "Line 4 reads ཐུབ་པའི་གཞུང་ལུགས་ཕྲ (subtle) where root has སྨྲ.",
+      "v" : "12-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4905,
+      "note" : "",
+      "v" : "12-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4914,
+      "note" : "",
+      "v" : "12-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4921,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 quoted as verse lines, lines 3-4 inline after their own explanation.",
+      "v" : "12-22"
+   },
+   {
+      "how" : "inline",
+      "line" : 4926,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "12-22"
+   },
+   {
+      "how" : "inline",
+      "line" : 4931,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted and explained separately.",
+      "v" : "12-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 4938,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "12-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4945,
+      "note" : "",
+      "v" : "12-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4952,
+      "note" : "",
+      "v" : "12-25"
+   },
+   {
+      "how" : "woven",
+      "line" : 4957,
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱིས་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབ",
+      "v" : "12-a"
+   }
+]

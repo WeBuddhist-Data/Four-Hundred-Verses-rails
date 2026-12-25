@@ -1,0 +1,446 @@
+[
+   {
+      "how" : "quoted",
+      "line" : 4968,
+      "note" : "",
+      "v" : "13-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5010,
+      "note" : "",
+      "v" : "13-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5019,
+      "note" : "",
+      "v" : "13-3"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5028,
+      "note" : "",
+      "v" : "13-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5035,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 are quoted as verse lines; lines 3-4 are quoted separately inside the following paragraph.",
+      "v" : "13-5"
+   },
+   {
+      "how" : "inline",
+      "line" : 5040,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "13-5"
+   },
+   {
+      "how" : "inline",
+      "line" : 5047,
+      "lines" : "1-2",
+      "note" : "Split: the two halves are quoted and explained in separate places of the same paragraph.",
+      "v" : "13-6"
+   },
+   {
+      "how" : "inline",
+      "line" : 5050,
+      "lines" : "3-4",
+      "note" : "Placed before the explanation of the syllables, which starts before the quotation of lines 3-4.",
+      "occ" : 1,
+      "phrase" : "ཇི་ལྟར་རྡུལ་ཕྲ་རབ་ལ་རྣམ་པར་དཔྱད་པ་དེ་བཞིན་དུ་མིང་གི་མཐར་གནས་",
+      "v" : "13-6"
+   },
+   {
+      "how" : "inline",
+      "line" : 5059,
+      "lines" : "1-2",
+      "note" : "Split: each half is followed by its own explanation.",
+      "v" : "13-7"
+   },
+   {
+      "how" : "inline",
+      "line" : 5066,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "13-7"
+   },
+   {
+      "how" : "inline",
+      "line" : 5073,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 inline, lines 3-5 quoted later as verse lines after an intervening objection.",
+      "v" : "13-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5081,
+      "lines" : "3-5",
+      "note" : "",
+      "v" : "13-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5090,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 quoted as verse lines, lines 3-4 quoted inside the following explanation.",
+      "v" : "13-9"
+   },
+   {
+      "how" : "inline",
+      "line" : 5095,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "13-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5114,
+      "note" : "",
+      "v" : "13-10"
+   },
+   {
+      "how" : "inline",
+      "line" : 5123,
+      "lines" : "1-2",
+      "note" : "Placed before the paraphrase that precedes the inline quotation at line 5125; the verse lines at 4485-4486 are only a re-quotation inside an objection.",
+      "occ" : 1,
+      "phrase" : "འདི་ན་མིག་ལ་སོགས་པ་ལྔ་པོ་ནི་སྤྱིར་འབྱུང་བ་ལས་གྱུར་པ་ཉིད་དུ་ཉ",
+      "v" : "13-11"
+   },
+   {
+      "how" : "inline",
+      "line" : 5132,
+      "lines" : "3-4",
+      "note" : "Split: placed after the objection, where the explanation of karmic inconceivability begins; the words themselves are quoted at line 5134.",
+      "occ" : 1,
+      "phrase" : "ཉེས་པ་འདི་ནི་མེད་དེ། ལས་རྣམས་ཀྱི་རྣམ་པར་སྨིན་པ་བསམ་གྱིས་མི་ཁ",
+      "v" : "13-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5159,
+      "note" : "",
+      "v" : "13-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5170,
+      "note" : "",
+      "v" : "13-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5177,
+      "note" : "",
+      "v" : "13-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5184,
+      "note" : "",
+      "v" : "13-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5193,
+      "note" : "",
+      "v" : "13-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5200,
+      "note" : "",
+      "v" : "13-17"
+   },
+   {
+      "how" : "inline",
+      "line" : 5209,
+      "note" : "Cut placed before the short introducing clause because there is no shad directly before the quoted words.",
+      "occ" : 1,
+      "phrase" : "དེ་ཡང་གལ་ཏེ་རྟོག་པ་དང་པོ་ཡིན་ན་ནི་དེའི་ཚེ་གལ་ཏེ་སྨྲ་ཞིང་སྒྲ་",
+      "v" : "13-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5211,
+      "note" : "",
+      "v" : "13-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5223,
+      "note" : "",
+      "v" : "13-20"
+   },
+   {
+      "how" : "inline",
+      "line" : 5249,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 are explained at 4598-4600, lines 3-4 at 4602.",
+      "v" : "13-21"
+   },
+   {
+      "how" : "inline",
+      "line" : 5261,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "13-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5268,
+      "note" : "",
+      "v" : "13-22"
+   },
+   {
+      "how" : "inline",
+      "line" : 5279,
+      "lines" : "1-2",
+      "note" : "Placed at the first inline quotation, where the explanation starts; the verse lines at 4623-4624 only sum up.",
+      "v" : "13-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 5295,
+      "lines" : "3-4",
+      "note" : "Split: lines 3-4 are quoted and explained separately.",
+      "v" : "13-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5323,
+      "note" : "Placed at the start of the prose answer that already explains the verse; the quoted verse lines at 4653-4656 sum it up.",
+      "occ" : 1,
+      "phrase" : "ཅི་འདི་ཁོ་ན་ངོ་མཚར་གྱི་གང་འགགས་པ་དང་འགག་བཞིན་པའི་ས་བོན་ལས་མྱ",
+      "v" : "13-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5334,
+      "note" : "",
+      "v" : "13-25"
+   },
+   {
+      "how" : "inline",
+      "line" : 5394,
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱིས་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབ",
+      "v" : "13-a"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5398,
+      "note" : "",
+      "v" : "14-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5407,
+      "note" : "",
+      "v" : "14-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5431,
+      "note" : "",
+      "v" : "14-3"
+   },
+   {
+      "how" : "inline",
+      "line" : 5447,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 are explained at 4767-4769, lines 3-4 at 4771-4773.",
+      "v" : "14-4"
+   },
+   {
+      "how" : "inline",
+      "line" : 5454,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "14-4"
+   },
+   {
+      "how" : "inline",
+      "line" : 5461,
+      "lines" : "1-2",
+      "note" : "Placed before the paraphrase that precedes the inline quotation.",
+      "occ" : 1,
+      "phrase" : "འདི་ན་བུམ་པ་བོང་ཚད་ཅི་ཙམ་ཡིན་པ་དེ་ཙམ་ཁོ་ནར་དེའི་རྟེན་ཅན་གྱི་",
+      "v" : "14-5"
+   },
+   {
+      "how" : "inline",
+      "line" : 5470,
+      "lines" : "3-4",
+      "note" : "Split: lines 3-4 follow a separate objection.",
+      "v" : "14-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5477,
+      "note" : "",
+      "v" : "14-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5495,
+      "note" : "",
+      "v" : "14-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5502,
+      "note" : "",
+      "v" : "14-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5509,
+      "note" : "",
+      "v" : "14-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5518,
+      "note" : "",
+      "v" : "14-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5527,
+      "note" : "",
+      "v" : "14-11"
+   },
+   {
+      "how" : "woven",
+      "line" : 5534,
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "བུམ་པ་ལ་ནི་རྒྱུ་ཡོད་མིན། །རྒྱུ་དང་བྲལ་བ་ལ་ནི་རང་ཉིད་ལ་རྒྱུ་མ",
+      "v" : "14-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5541,
+      "note" : "",
+      "v" : "14-13"
+   },
+   {
+      "how" : "inline",
+      "line" : 5548,
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "འདི་ལྟར་འཕྲོད་པ་འདུས་པར་གྱུར་ཀྱང་གཟུགས་དྲི་ཉིད་དུ་ནི་མི་འཐད་",
+      "v" : "14-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5565,
+      "note" : "",
+      "v" : "14-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5572,
+      "note" : "",
+      "v" : "14-16"
+   },
+   {
+      "how" : "inline",
+      "line" : 5581,
+      "lines" : "1-2",
+      "note" : "Split: each half has its own explanation paragraph.",
+      "v" : "14-17"
+   },
+   {
+      "how" : "inline",
+      "line" : 5586,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "14-17"
+   },
+   {
+      "how" : "inline",
+      "line" : 5593,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted and explained separately.",
+      "v" : "14-18"
+   },
+   {
+      "how" : "inline",
+      "line" : 5598,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "14-18"
+   },
+   {
+      "how" : "inline",
+      "line" : 5605,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are introduced separately at 4876.",
+      "v" : "14-19"
+   },
+   {
+      "how" : "inline",
+      "line" : 5612,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "14-19"
+   },
+   {
+      "how" : "inline",
+      "line" : 5617,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are quoted after an intervening question at 4878.",
+      "v" : "14-20"
+   },
+   {
+      "how" : "inline",
+      "line" : 5624,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "14-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5629,
+      "note" : "Re-quoted at 4910 and 4917; placed at the first quotation.",
+      "v" : "14-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5698,
+      "note" : "",
+      "v" : "14-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5711,
+      "note" : "",
+      "v" : "14-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 5724,
+      "note" : "",
+      "v" : "14-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5731,
+      "note" : "",
+      "v" : "14-25"
+   },
+   {
+      "how" : "inline",
+      "line" : 5738,
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱིས་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབ",
+      "v" : "14-a"
+   }
+]

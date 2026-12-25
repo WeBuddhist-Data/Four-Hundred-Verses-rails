@@ -1,0 +1,427 @@
+[
+   {
+      "how" : "woven",
+      "line" : 16,
+      "note" : "translator's homage: placed before the commentary's own homage sentence, which says the same",
+      "phrase" : "འཕགས་པ་འཇམ་དཔལ་གཞོན་ནུར",
+      "v" : "0-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 34,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 56,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 72,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-3"
+   },
+   {
+      "how" : "inline",
+      "line" : 83,
+      "note" : "",
+      "phrase" : "གཞན་དག་ལའང་སྤྱི་ཐུན་ཕྱིར།",
+      "v" : "1-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 89,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 105,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 116,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 125,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 142,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 155,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 168,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 177,
+      "note" : "The commentary's quoted block has an extra fifth line (line 181), not in the root.",
+      "phrase" : null,
+      "v" : "1-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 187,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-13"
+   },
+   {
+      "how" : "inline",
+      "line" : 194,
+      "lines" : "1-2",
+      "note" : "Split: the two halves are quoted and explained separately (lines 194 and 196).",
+      "phrase" : "གཏི་མུག་ཕྱིར་ན་བུ་ཡི་ནི།",
+      "v" : "1-14"
+   },
+   {
+      "how" : "inline",
+      "line" : 196,
+      "lines" : "3-4",
+      "note" : "Second half of the split stanza.",
+      "phrase" : "འདི་ཡི་འགྲོ་བ་སྤྲོ་བ་ཉིད།",
+      "v" : "1-14"
+   },
+   {
+      "how" : "inline",
+      "line" : 198,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted separately (lines 198 and 200).",
+      "phrase" : "ཇི་ལྟར་ཕ་ལ་བུ་སྡུག་པ།",
+      "v" : "1-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 200,
+      "lines" : "3-4",
+      "note" : "Second half of the split stanza; the lead-in just before it on line 200 already states its point.",
+      "phrase" : "འཇིག་རྟེན་འདི་ནི་འོག་ཏུ་འགྲོ།",
+      "v" : "1-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 202,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted separately (lines 202 and 204). Cut is before the commentary's connective 'དེ་ལ' (no shad after it).",
+      "phrase" : "དེ་ལ་གང་ཚེ་རྗེས་སུ་མི་མཐུན་པ།",
+      "v" : "1-16"
+   },
+   {
+      "how" : "inline",
+      "line" : 204,
+      "lines" : "3-4",
+      "note" : "Second half of the split stanza.",
+      "phrase" : "དེ་ཚེ་ཆགས་པ་ཚོང་དང་ནི།",
+      "v" : "1-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 208,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 219,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 228,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 239,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 250,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 259,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 268,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 277,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-24"
+   },
+   {
+      "how" : "inline",
+      "line" : 286,
+      "note" : "",
+      "phrase" : "བདག་ནི་འཆིའོ་སྙམ་སེམས་པ།",
+      "v" : "1-25"
+   },
+   {
+      "how" : "woven",
+      "line" : 288,
+      "note" : "Chapter 1 colophon, before the commentary's chapter-closing sentence.",
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱི་",
+      "v" : "1-a"
+   },
+   {
+      "how" : "quoted",
+      "line" : 294,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 312,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 323,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-3"
+   },
+   {
+      "how" : "inline",
+      "line" : 339,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted separately (lines 339 and 341).",
+      "phrase" : "འཇིག་རྟེན་བདེ་ལ་མངོན་ཕྱོགས་ཤིང་།",
+      "v" : "2-4"
+   },
+   {
+      "how" : "inline",
+      "line" : 341,
+      "lines" : "3-4",
+      "note" : "Second half of the split stanza.",
+      "phrase" : "དེས་ན་སྐྱེ་བོ་འཇིག་འདི་ལ།",
+      "v" : "2-4"
+   },
+   {
+      "how" : "inline",
+      "line" : 348,
+      "lines" : "1-2",
+      "note" : "Split: first half quoted inline and explained on line 348, second half quoted as verse lines (350-351).",
+      "phrase" : "སྡུག་བསྔལ་འདོད་པས་རྙེད་འགྱུར་གྱི།",
+      "v" : "2-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 350,
+      "lines" : "3-4",
+      "note" : "Second half of the split stanza.",
+      "phrase" : null,
+      "v" : "2-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 362,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 quoted as verse lines (362-363), lines 3-4 quoted inside the explanation on line 365.",
+      "phrase" : null,
+      "v" : "2-6"
+   },
+   {
+      "how" : "inline",
+      "line" : 365,
+      "lines" : "3-4",
+      "note" : "Second half of the split stanza. Cut is before the commentary's 'དེས་' which opens the quoted line.",
+      "phrase" : "དེས་ལུས་ལ་གུས་དང་དགྲ་ལ་གུས།",
+      "v" : "2-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 369,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 383,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 400,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 418,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 432,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 453,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 467,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 481,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 497,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 509,
+      "note" : "",
+      "phrase" : "ནུས་པ་མེད་པས་འབྱུང་ཀུན་ལ།",
+      "v" : "2-16"
+   },
+   {
+      "how" : "inline",
+      "line" : 525,
+      "note" : "",
+      "phrase" : "གྲང་སོགས་རྣམས་ལ་ཕྱིར་འཆོ་བ།",
+      "v" : "2-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 536,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-18"
+   },
+   {
+      "how" : "inline",
+      "line" : 550,
+      "note" : "",
+      "phrase" : "འདི་དང་གཞན་དུ་བདག་ཉིད་ནི།",
+      "v" : "2-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 561,
+      "note" : "Root file reads 'གཞོན་པ་སོགས' where the commentary reads 'བཞོན་པ་སོགས' (conveyances) and explains it so; possible root typo, not changed.",
+      "phrase" : null,
+      "v" : "2-20"
+   },
+   {
+      "how" : "inline",
+      "line" : 575,
+      "note" : "",
+      "phrase" : "གསེར་གྱི་སྣོད་དུ་སྐྱུགས་པ་ན།",
+      "v" : "2-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 579,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 595,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 613,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 622,
+      "note" : "Quoted again at lines 683-686 in the chapter's concluding discussion; placed at the first, explained occurrence.",
+      "phrase" : null,
+      "v" : "2-25"
+   },
+   {
+      "how" : "woven",
+      "line" : 882,
+      "note" : "Chapter 2 colophon, before the commentary's chapter-closing sentence.",
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱི་",
+      "v" : "2-a"
+   }
+]

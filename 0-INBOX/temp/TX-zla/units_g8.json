@@ -1,0 +1,506 @@
+[
+   {
+      "how" : "woven",
+      "line" : 5740,
+      "lines" : "1-2",
+      "note" : "Placed where the dilemma starts, after ཞེ་ན; lines 1-2 are paraphrased first and then quoted piecemeal on line 5742. Halves split: lines 3-4 are treated separately on line 5744.",
+      "occ" : 1,
+      "phrase" : "འདི་ན་སྐྱེ་བ་འདི་འདུས་བྱས་ཀྱི་དངོས་པོ་བསྐྱེད་པ་ན་འདུས་བྱས་མེ",
+      "v" : "15-1"
+   },
+   {
+      "how" : "inline",
+      "line" : 5746,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "15-1"
+   },
+   {
+      "how" : "inline",
+      "line" : 5753,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted and explained separately in the same paragraph.",
+      "v" : "15-2"
+   },
+   {
+      "how" : "inline",
+      "line" : 5758,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "15-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5763,
+      "note" : "",
+      "v" : "15-3"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5772,
+      "note" : "",
+      "v" : "15-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5779,
+      "lines" : "1-2",
+      "note" : "Split: commentary quotes the two halves separately, with prose between.",
+      "v" : "15-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5784,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "15-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5789,
+      "note" : "",
+      "v" : "15-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5798,
+      "note" : "",
+      "v" : "15-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5805,
+      "note" : "",
+      "v" : "15-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5826,
+      "note" : "",
+      "v" : "15-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5845,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are quoted much later (line 5874), after explanation and sutra citations.",
+      "v" : "15-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5874,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "15-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5881,
+      "note" : "",
+      "v" : "15-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5888,
+      "note" : "",
+      "v" : "15-12"
+   },
+   {
+      "how" : "inline",
+      "line" : 5897,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are quoted separately on line 5902.",
+      "v" : "15-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5902,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "15-13"
+   },
+   {
+      "how" : "inline",
+      "line" : 5912,
+      "note" : "",
+      "v" : "15-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5923,
+      "note" : "",
+      "v" : "15-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 5939,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are quoted separately on line 5946.",
+      "v" : "15-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5946,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "15-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5951,
+      "note" : "",
+      "v" : "15-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5958,
+      "note" : "",
+      "v" : "15-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 5969,
+      "note" : "",
+      "v" : "15-19"
+   },
+   {
+      "how" : "inline",
+      "line" : 5977,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted and explained separately.",
+      "v" : "15-20"
+   },
+   {
+      "how" : "inline",
+      "line" : 5982,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "15-20"
+   },
+   {
+      "how" : "inline",
+      "line" : 5989,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted and explained separately. The preceding objection states a similar view; verse placed at the quoted words.",
+      "v" : "15-21"
+   },
+   {
+      "how" : "inline",
+      "line" : 5992,
+      "lines" : "3-4",
+      "note" : "Commentary recension has an extra line (སྐྱེས་དང་མ་སྐྱེས་པ་དག་ལ) before root line 3.",
+      "occ" : 1,
+      "phrase" : "སྐྱེས་དང་མ་སྐྱེས་པ་དག་ལ། །",
+      "v" : "15-21"
+   },
+   {
+      "how" : "inline",
+      "line" : 6001,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted separately with explanation between.",
+      "v" : "15-22"
+   },
+   {
+      "how" : "inline",
+      "line" : 6006,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "15-22"
+   },
+   {
+      "how" : "inline",
+      "line" : 6013,
+      "lines" : "1-3",
+      "note" : "Split: line 4 is quoted on its own at the end of the paragraph, after a long explanation.",
+      "v" : "15-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 6017,
+      "lines" : "4",
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "མ་བྱུང་ཞེས་བྱ་སྐྱེ་མ་ཡིན། །ཞེས་བྱ་བའོ། །",
+      "v" : "15-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 6021,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted separately with explanation between.",
+      "v" : "15-24"
+   },
+   {
+      "how" : "inline",
+      "line" : 6026,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "15-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6031,
+      "note" : "",
+      "v" : "15-25"
+   },
+   {
+      "how" : "inline",
+      "line" : 6065,
+      "note" : "Before the commentary's chapter 15 closing sentence.",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱིས་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབ",
+      "v" : "15-a"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6069,
+      "note" : "",
+      "v" : "16-1"
+   },
+   {
+      "how" : "inline",
+      "line" : 6080,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 are the objection, lines 3-4 the reply (line 6087). The long lead-in before this already states the objection; verse kept at the quoted words.",
+      "v" : "16-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6087,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "16-2"
+   },
+   {
+      "how" : "inline",
+      "line" : 6096,
+      "note" : "",
+      "v" : "16-3"
+   },
+   {
+      "how" : "inline",
+      "line" : 6106,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are quoted separately on line 6111.",
+      "v" : "16-4"
+   },
+   {
+      "how" : "inline",
+      "line" : 6111,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "16-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6118,
+      "note" : "",
+      "v" : "16-5"
+   },
+   {
+      "how" : "inline",
+      "line" : 6126,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 are the objection, lines 3-4 the reply (line 6131).",
+      "v" : "16-6"
+   },
+   {
+      "how" : "inline",
+      "line" : 6133,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "16-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6140,
+      "note" : "",
+      "v" : "16-7"
+   },
+   {
+      "how" : "inline",
+      "line" : 6156,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted separately.",
+      "v" : "16-8"
+   },
+   {
+      "how" : "inline",
+      "line" : 6163,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "16-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6168,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are quoted after the reply lead-in on line 6171.",
+      "v" : "16-9"
+   },
+   {
+      "how" : "inline",
+      "line" : 6173,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "16-9"
+   },
+   {
+      "how" : "inline",
+      "line" : 6184,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted separately with explanation between.",
+      "v" : "16-10"
+   },
+   {
+      "how" : "inline",
+      "line" : 6189,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "16-10"
+   },
+   {
+      "how" : "inline",
+      "line" : 6208,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted separately.",
+      "v" : "16-11"
+   },
+   {
+      "how" : "inline",
+      "line" : 6211,
+      "lines" : "3-4",
+      "note" : "Placed before the epithets of the Buddhas that expand line 3 and lead into the quoted words, so the sentence is not cut.",
+      "occ" : 1,
+      "phrase" : "སྣང་བ་མེད་པའི་སྤྱོད་ཡུལ་མངའ་བ་དངོས་པོ་ཐམས་ཅད་ཀྱི་དེ་ཁོ་ན་ཉིད",
+      "v" : "16-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6218,
+      "note" : "Commentary recension has an extra line (རྣམ་པར་དཔྱད་བཞིན་པ་ཡི་དོན) after root line 1.",
+      "v" : "16-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6229,
+      "note" : "",
+      "v" : "16-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6252,
+      "note" : "",
+      "v" : "16-14"
+   },
+   {
+      "how" : "inline",
+      "line" : 6259,
+      "lines" : "1-2",
+      "note" : "Split: each half is quoted separately with explanation between.",
+      "v" : "16-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 6264,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "16-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6288,
+      "note" : "Line 6286 (ཅི་སྟེ་འཐད་པ་མེད་པར་ཡང) is grouped with the quoted lines but is not in the root; treated as lead-in.",
+      "v" : "16-16"
+   },
+   {
+      "how" : "inline",
+      "line" : 6298,
+      "note" : "Lines 3-4 appear first with the variant མེད་ཅེས and again in root wording at the end of the paragraph; stanza kept whole.",
+      "v" : "16-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6313,
+      "note" : "",
+      "v" : "16-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6322,
+      "note" : "",
+      "v" : "16-19"
+   },
+   {
+      "how" : "inline",
+      "line" : 6329,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are quoted separately on line 6334.",
+      "v" : "16-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6334,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "16-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6339,
+      "note" : "",
+      "v" : "16-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6348,
+      "note" : "",
+      "v" : "16-22"
+   },
+   {
+      "how" : "inline",
+      "line" : 6355,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are quoted much later (line 6371).",
+      "v" : "16-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 6373,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "16-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 6390,
+      "lines" : "1-2",
+      "note" : "Split: lines 3-4 are quoted separately on line 6395.",
+      "v" : "16-24"
+   },
+   {
+      "how" : "inline",
+      "line" : 6395,
+      "lines" : "3-4",
+      "note" : "Commentary recension has an extra line (གང་གིས་འདི་དེ་ལྟར་ཡིན་པ) before root line 3.",
+      "v" : "16-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 6402,
+      "note" : "",
+      "v" : "16-25"
+   },
+   {
+      "how" : "inline",
+      "line" : 6421,
+      "note" : "Before the commentary's chapter 16 closing sentence.",
+      "v" : "16-a"
+   },
+   {
+      "how" : "inline",
+      "line" : 6425,
+      "note" : "Root translators' colophon, placed before the commentary's parallel translators' colophon, after its end-of-commentary sentence.",
+      "v" : "a-1"
+   }
+]

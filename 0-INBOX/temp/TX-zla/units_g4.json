@@ -1,0 +1,350 @@
+[
+   {
+      "how" : "quoted",
+      "line" : 2852,
+      "note" : "",
+      "v" : "7-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2870,
+      "note" : "",
+      "v" : "7-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2888,
+      "note" : "",
+      "v" : "7-3"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2904,
+      "note" : "",
+      "v" : "7-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2939,
+      "note" : "",
+      "v" : "7-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2957,
+      "note" : "",
+      "v" : "7-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2968,
+      "note" : "",
+      "v" : "7-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2986,
+      "note" : "Line 2984 already argues the point before the quotation; kept at the quotation because the explanation proper follows it (2819 onward).",
+      "v" : "7-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3008,
+      "note" : "",
+      "v" : "7-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3025,
+      "note" : "",
+      "v" : "7-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3039,
+      "note" : "",
+      "v" : "7-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3053,
+      "note" : "",
+      "v" : "7-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3067,
+      "note" : "",
+      "v" : "7-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3083,
+      "note" : "",
+      "v" : "7-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3094,
+      "note" : "",
+      "v" : "7-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3112,
+      "note" : "Line 3110 is set as a verse line but is the commentary's lead-in, not part of the root stanza; the root goes after it. The fourth root line is at 2942.",
+      "v" : "7-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3122,
+      "note" : "",
+      "v" : "7-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3131,
+      "note" : "",
+      "v" : "7-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3140,
+      "note" : "",
+      "v" : "7-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3149,
+      "note" : "",
+      "v" : "7-20"
+   },
+   {
+      "how" : "inline",
+      "line" : 3162,
+      "lines" : "1-2",
+      "note" : "Halves quoted and explained separately (lines 1-2 on 2986, lines 3-4 on 2988).",
+      "v" : "7-21"
+   },
+   {
+      "how" : "inline",
+      "line" : 3169,
+      "lines" : "3-4",
+      "note" : "Commentary reads ཆོས་དོན་གཉེར where the root has བཀའ་ལུང་དོན་གཉེར.",
+      "v" : "7-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3176,
+      "note" : "",
+      "v" : "7-22"
+   },
+   {
+      "how" : "inline",
+      "line" : 3185,
+      "lines" : "1-2",
+      "note" : "Lines 1-2 quoted inside the paragraph; lines 3-4 quoted as verse lines at 3001.",
+      "v" : "7-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3190,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "7-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3199,
+      "note" : "",
+      "v" : "7-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3208,
+      "note" : "Lines 3-4 are repeated as a closing quotation at 3026-3027.",
+      "v" : "7-25"
+   },
+   {
+      "how" : "inline",
+      "line" : 3220,
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱིས་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབ",
+      "v" : "7-a"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3224,
+      "note" : "",
+      "v" : "8-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3237,
+      "note" : "",
+      "v" : "8-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3246,
+      "note" : "",
+      "v" : "8-3"
+   },
+   {
+      "how" : "inline",
+      "line" : 3262,
+      "lines" : "1-2",
+      "note" : "Halves quoted and explained separately (lines 1-2 on 3071, lines 3-4 on 3073).",
+      "v" : "8-4"
+   },
+   {
+      "how" : "inline",
+      "line" : 3269,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "8-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3276,
+      "note" : "",
+      "v" : "8-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3289,
+      "note" : "The end of line 3287 (from ཡང་གང་ལ་ཐེ་ཚོམ) already paraphrases lines 1-2; kept at the quotation because explanation also follows it (3095).",
+      "v" : "8-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3298,
+      "note" : "",
+      "v" : "8-7"
+   },
+   {
+      "how" : "inline",
+      "line" : 3313,
+      "note" : "",
+      "v" : "8-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3322,
+      "note" : "",
+      "v" : "8-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3329,
+      "note" : "",
+      "v" : "8-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3348,
+      "note" : "",
+      "v" : "8-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3357,
+      "note" : "",
+      "v" : "8-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3366,
+      "note" : "",
+      "v" : "8-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3377,
+      "note" : "",
+      "v" : "8-14"
+   },
+   {
+      "how" : "inline",
+      "line" : 3386,
+      "note" : "Quoted contiguously inside the paragraph, with a few added words (ནི་བྱ་སྟེ).",
+      "v" : "8-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3397,
+      "note" : "",
+      "v" : "8-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3425,
+      "note" : "",
+      "v" : "8-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3445,
+      "note" : "",
+      "v" : "8-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3468,
+      "note" : "",
+      "v" : "8-19"
+   },
+   {
+      "how" : "inline",
+      "line" : 3477,
+      "lines" : "1-2",
+      "note" : "Halves quoted and explained separately (lines 1-2 on 3262, lines 3-4 on 3264).",
+      "v" : "8-20"
+   },
+   {
+      "how" : "inline",
+      "line" : 3484,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "8-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3497,
+      "note" : "Line 3495 is set as a verse line but is the commentary's lead-in; the root goes after it.",
+      "v" : "8-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3507,
+      "note" : "",
+      "v" : "8-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3521,
+      "note" : "",
+      "v" : "8-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3530,
+      "note" : "",
+      "v" : "8-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3539,
+      "note" : "",
+      "v" : "8-25"
+   },
+   {
+      "how" : "inline",
+      "line" : 3572,
+      "note" : "",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱིས་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབ",
+      "v" : "8-a"
+   }
+]

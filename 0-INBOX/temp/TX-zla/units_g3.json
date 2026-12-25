@@ -1,0 +1,334 @@
+[
+   {
+      "how" : "quoted",
+      "line" : 1856,
+      "note" : "",
+      "v" : "5-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1905,
+      "note" : "",
+      "v" : "5-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1916,
+      "note" : "",
+      "v" : "5-3"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1949,
+      "note" : "",
+      "v" : "5-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1967,
+      "note" : "",
+      "v" : "5-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1996,
+      "note" : "",
+      "v" : "5-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2019,
+      "note" : "Commentary's line 3 reads differently from the root file (སེམས་ཅན་གཅིག་འདུལ་པོ).",
+      "v" : "5-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2037,
+      "note" : "Line 2037 (not in the root) is set as part of the commentary's verse block, so the root goes before it rather than between 1889 and 1890; root line 4 opens the prose at line 2042.",
+      "v" : "5-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2056,
+      "note" : "",
+      "v" : "5-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2072,
+      "note" : "",
+      "v" : "5-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2088,
+      "note" : "",
+      "v" : "5-11"
+   },
+   {
+      "how" : "woven",
+      "line" : 2102,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 are quoted and explained piece by piece in this paragraph, lines 3-4 separately at line 2104.",
+      "occ" : 1,
+      "phrase" : "ལ་ལའི་སློབ་མར་འགྱུར་བ་སྟེ། གང་ཞིག་ང་རྒྱལ་གྱིས་ཁེངས་པ་དེ་ནི་ཡ",
+      "v" : "5-12"
+   },
+   {
+      "how" : "inline",
+      "line" : 2106,
+      "lines" : "3-4",
+      "note" : "Second half of split stanza.",
+      "v" : "5-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2123,
+      "note" : "",
+      "v" : "5-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2139,
+      "note" : "",
+      "v" : "5-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2153,
+      "note" : "",
+      "v" : "5-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2169,
+      "note" : "",
+      "v" : "5-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2208,
+      "note" : "",
+      "v" : "5-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2234,
+      "note" : "",
+      "v" : "5-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2248,
+      "note" : "",
+      "v" : "5-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2266,
+      "note" : "",
+      "v" : "5-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2285,
+      "note" : "The prose lead-in at line 2283 runs on grammatically into the verse; root kept before the quoted lines.",
+      "v" : "5-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2306,
+      "note" : "",
+      "v" : "5-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2322,
+      "note" : "",
+      "v" : "5-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2346,
+      "note" : "",
+      "v" : "5-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2364,
+      "note" : "",
+      "v" : "5-25"
+   },
+   {
+      "how" : "woven",
+      "line" : 2405,
+      "note" : "Chapter colophon, before the commentary's chapter-closing sentence.",
+      "v" : "5-a"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2413,
+      "note" : "",
+      "v" : "6-1"
+   },
+   {
+      "how" : "inline",
+      "line" : 2448,
+      "note" : "",
+      "v" : "6-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2480,
+      "note" : "",
+      "v" : "6-3"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2496,
+      "note" : "",
+      "v" : "6-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2510,
+      "note" : "",
+      "v" : "6-5"
+   },
+   {
+      "how" : "inline",
+      "line" : 2526,
+      "note" : "",
+      "v" : "6-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2544,
+      "note" : "",
+      "v" : "6-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2562,
+      "note" : "",
+      "v" : "6-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2580,
+      "note" : "",
+      "v" : "6-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2598,
+      "note" : "",
+      "v" : "6-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2614,
+      "note" : "",
+      "v" : "6-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2630,
+      "note" : "",
+      "v" : "6-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2644,
+      "note" : "",
+      "v" : "6-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2662,
+      "note" : "",
+      "v" : "6-14"
+   },
+   {
+      "how" : "inline",
+      "line" : 2676,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 are quoted and explained first; lines 3-4 are quoted later in the same paragraph.",
+      "v" : "6-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 2679,
+      "lines" : "3-4",
+      "note" : "Second half of split stanza; the commentary has an extra line (འདི་ནི་དེ་དག་ཟད་པ་ལས) between root lines 3 and 4.",
+      "occ" : 1,
+      "phrase" : "རྨོངས་ཤིང་དམ་པ་མ་ཡིན་པ། །འདི་ནི་དེ་དག་ཟད་པ་ལས། །བདག་ཉིད་རྣམ་",
+      "v" : "6-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2690,
+      "note" : "",
+      "v" : "6-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2706,
+      "note" : "",
+      "v" : "6-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2720,
+      "note" : "",
+      "v" : "6-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2734,
+      "note" : "",
+      "v" : "6-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2745,
+      "note" : "",
+      "v" : "6-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2761,
+      "note" : "",
+      "v" : "6-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2779,
+      "note" : "",
+      "v" : "6-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2795,
+      "note" : "",
+      "v" : "6-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2813,
+      "note" : "",
+      "v" : "6-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 2829,
+      "note" : "",
+      "v" : "6-25"
+   },
+   {
+      "how" : "woven",
+      "line" : 2848,
+      "note" : "Chapter colophon, before the commentary's chapter-closing sentence.",
+      "v" : "6-a"
+   }
+]

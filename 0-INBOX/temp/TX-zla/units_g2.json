@@ -1,0 +1,342 @@
+[
+   {
+      "how" : "quoted",
+      "line" : 978,
+      "note" : "",
+      "v" : "3-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 994,
+      "note" : "",
+      "v" : "3-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1010,
+      "note" : "",
+      "v" : "3-3"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1030,
+      "note" : "",
+      "v" : "3-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1045,
+      "note" : "",
+      "v" : "3-5"
+   },
+   {
+      "how" : "inline",
+      "line" : 1054,
+      "note" : "Quoted inline after bshad par bya ste.",
+      "v" : "3-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1072,
+      "note" : "",
+      "v" : "3-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1093,
+      "note" : "",
+      "v" : "3-8"
+   },
+   {
+      "how" : "woven",
+      "line" : 1109,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 and 3-4 are quoted in separate paragraphs. Paraphrase starts here before the inline quotation (dar ma rang gis byas pa dang / de ni rgan po mi 'dod na), so the root goes before the paraphrase.",
+      "occ" : 1,
+      "phrase" : "སེམས་དང་བཅས་པ་སུ་དག་ཁྱི་ལྟར་བུད་མེད་ཀྱི་ལུས་མི་གཙང་བ་ལ་མངོན་",
+      "v" : "3-9"
+   },
+   {
+      "how" : "inline",
+      "line" : 1118,
+      "lines" : "3-4",
+      "note" : "Split: second half quoted inline after de lta yin dang.",
+      "v" : "3-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1132,
+      "note" : "",
+      "v" : "3-10"
+   },
+   {
+      "how" : "inline",
+      "line" : 1152,
+      "lines" : "1-2",
+      "note" : "Split: halves quoted inline at separate places of one paragraph, explanation between.",
+      "v" : "3-11"
+   },
+   {
+      "how" : "inline",
+      "line" : 1157,
+      "lines" : "3-4",
+      "note" : "Split: second half; the preceding clause (...'di dag gi /) leads into these words.",
+      "v" : "3-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1173,
+      "note" : "",
+      "v" : "3-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1189,
+      "note" : "",
+      "v" : "3-13"
+   },
+   {
+      "how" : "inline",
+      "line" : 1209,
+      "lines" : "1-2",
+      "note" : "Split: lines 1-2 quoted inline (after nges par /), explained before lines 3-4 follow.",
+      "v" : "3-14"
+   },
+   {
+      "how" : "inline",
+      "line" : 1216,
+      "lines" : "3-4",
+      "note" : "Split: lines 3-4 quoted inline in the next paragraph.",
+      "v" : "3-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1228,
+      "note" : "",
+      "v" : "3-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1244,
+      "note" : "",
+      "v" : "3-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1253,
+      "note" : "",
+      "v" : "3-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1274,
+      "note" : "",
+      "v" : "3-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1288,
+      "note" : "",
+      "v" : "3-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1302,
+      "note" : "",
+      "v" : "3-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1318,
+      "note" : "",
+      "v" : "3-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1336,
+      "note" : "",
+      "v" : "3-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1354,
+      "note" : "",
+      "v" : "3-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1370,
+      "note" : "",
+      "v" : "3-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1388,
+      "note" : "",
+      "v" : "3-25"
+   },
+   {
+      "how" : "inline",
+      "line" : 1409,
+      "note" : "Chapter colophon: before the commentary's chapter-closing sentence (after its own closing verse).",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱི་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱ",
+      "v" : "3-a"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1413,
+      "note" : "",
+      "v" : "4-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1429,
+      "note" : "",
+      "v" : "4-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1445,
+      "note" : "",
+      "v" : "4-3"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1461,
+      "note" : "",
+      "v" : "4-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1475,
+      "note" : "",
+      "v" : "4-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1489,
+      "note" : "",
+      "v" : "4-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1505,
+      "note" : "",
+      "v" : "4-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1519,
+      "note" : "",
+      "v" : "4-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1535,
+      "note" : "",
+      "v" : "4-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1551,
+      "note" : "",
+      "v" : "4-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1571,
+      "note" : "",
+      "v" : "4-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1585,
+      "note" : "",
+      "v" : "4-12"
+   },
+   {
+      "how" : "inline",
+      "line" : 1603,
+      "note" : "Quoted inline after bshad par bya ste.",
+      "v" : "4-13"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1621,
+      "note" : "",
+      "v" : "4-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1675,
+      "note" : "",
+      "v" : "4-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 1691,
+      "note" : "Quoted inline after bshad par bya ste.",
+      "v" : "4-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1714,
+      "note" : "",
+      "v" : "4-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1736,
+      "note" : "",
+      "v" : "4-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1752,
+      "note" : "",
+      "v" : "4-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1768,
+      "note" : "",
+      "v" : "4-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1777,
+      "note" : "",
+      "v" : "4-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1788,
+      "note" : "",
+      "v" : "4-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1806,
+      "note" : "",
+      "v" : "4-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1827,
+      "note" : "",
+      "v" : "4-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 1838,
+      "note" : "",
+      "v" : "4-25"
+   },
+   {
+      "how" : "inline",
+      "line" : 1852,
+      "note" : "Chapter colophon: before the commentary's chapter-closing sentence.",
+      "v" : "4-a"
+   }
+]

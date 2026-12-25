@@ -1,0 +1,486 @@
+[
+   {
+      "how" : "inline",
+      "line" : 3576,
+      "lines" : "1-2",
+      "note" : "Split: ab quoted and explained here, cd separately at line 3585.",
+      "v" : "9-1"
+   },
+   {
+      "how" : "inline",
+      "line" : 3587,
+      "lines" : "3-4",
+      "note" : "cd first quoted and explained here; quoted again at 3363 and as verse lines at 3367-3368 (summing up).",
+      "v" : "9-1"
+   },
+   {
+      "how" : "inline",
+      "line" : 3624,
+      "lines" : "1-2",
+      "note" : "Commentary takes root line b first (3385) and line a after it (3387); ab kept together before line b.",
+      "occ" : 1,
+      "phrase" : "མ་བརྟེན་པར་ནི་ཡོད་ཉིད་མེད། །ཅེས་བྱ་བ་སྨོས་སོ། །",
+      "v" : "9-2"
+   },
+   {
+      "how" : "inline",
+      "line" : 3628,
+      "lines" : "3-4",
+      "note" : "Split: commentary says the latter half sums up what the first half establishes.",
+      "v" : "9-2"
+   },
+   {
+      "how" : "inline",
+      "line" : 3635,
+      "lines" : "1-2",
+      "note" : "Split: line a quoted here, line b inside the explanation at 3393.",
+      "occ" : 1,
+      "phrase" : "རྒྱུ་མེད་པར་ནི་དངོས་པོ་མེད། །དངོས་པོ་དང་རང་བཞིན་དང་བདག་དང་རྟ",
+      "v" : "9-3"
+   },
+   {
+      "how" : "inline",
+      "line" : 3639,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "9-3"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3649,
+      "note" : "Objection and reply at 3400 paraphrase the whole verse before it is quoted at 3403-3407; placed before the objection.",
+      "occ" : 1,
+      "phrase" : "ཅི་སྟེ་བུམ་པ་དང་བདེ་བ་ལ་སོགས་པ་བྱས་པའི་དོན་ལ་མི་རྟག་པ་ཉིད་དམ",
+      "v" : "9-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3661,
+      "note" : "",
+      "v" : "9-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3672,
+      "note" : "",
+      "v" : "9-6"
+   },
+   {
+      "how" : "inline",
+      "line" : 3683,
+      "lines" : "1-2",
+      "note" : "Doubtful: the time-proponent's view starting here is the content of ab; the lines themselves are quoted at 3435 (alternative position).",
+      "occ" : 1,
+      "phrase" : "དུས་སྨྲ་བ་ནི། འགྲོ་བ་འཇུག་པ་དང་སྡུད་པ་དུས་ཀྱིས་བྱས་པ་ཉིད་དམི",
+      "v" : "9-7"
+   },
+   {
+      "how" : "inline",
+      "line" : 3692,
+      "lines" : "3-4",
+      "note" : "Split: line c quoted at end of 3437, line d at 3439.",
+      "occ" : 1,
+      "phrase" : "དེ་ནི་གཞན་གྱི་དབང་འགྱུར་ཏེ། དེའི་འཇུག་པ་དང་ལྡོག་པ་གང་ལ་རག་ལས",
+      "v" : "9-7"
+   },
+   {
+      "how" : "inline",
+      "line" : 3712,
+      "note" : "",
+      "v" : "9-8"
+   },
+   {
+      "how" : "inline",
+      "line" : 3730,
+      "lines" : "1-2",
+      "note" : "Split: ab quoted inline here, cd as verse lines at 3465-3466.",
+      "v" : "9-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3737,
+      "lines" : "3-4",
+      "note" : "Lead-in at end of 3463 already paraphrases cd.",
+      "v" : "9-9"
+   },
+   {
+      "how" : "inline",
+      "line" : 3742,
+      "lines" : "1-2",
+      "note" : "Split: ab at 3468, cd at 3472 after its own lead-in.",
+      "v" : "9-10"
+   },
+   {
+      "how" : "inline",
+      "line" : 3751,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "9-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3756,
+      "lines" : "1-2",
+      "note" : "Split: ab as verse lines, cd quoted inline at 3477.",
+      "v" : "9-11"
+   },
+   {
+      "how" : "inline",
+      "line" : 3761,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "9-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3770,
+      "note" : "",
+      "v" : "9-12"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3779,
+      "note" : "",
+      "v" : "9-13"
+   },
+   {
+      "how" : "inline",
+      "line" : 3788,
+      "note" : "",
+      "v" : "9-14"
+   },
+   {
+      "how" : "inline",
+      "line" : 3797,
+      "lines" : "1-2",
+      "note" : "Split: ab and cd quoted separately in the same paragraph, each with its own lead-in.",
+      "v" : "9-15"
+   },
+   {
+      "how" : "inline",
+      "line" : 3802,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "9-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3807,
+      "note" : "",
+      "v" : "9-16"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3814,
+      "note" : "",
+      "v" : "9-17"
+   },
+   {
+      "how" : "inline",
+      "line" : 3825,
+      "lines" : "1-2",
+      "note" : "Split: ab quoted inline here, cd as verse lines at 3521-3522.",
+      "v" : "9-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3830,
+      "lines" : "3-4",
+      "note" : "Doubtful: the end of 3519 (from the second objection) already argues the point of cd; nothing explains cd after the quotation.",
+      "v" : "9-18"
+   },
+   {
+      "how" : "inline",
+      "line" : 3835,
+      "lines" : "1-2",
+      "note" : "Split: ab and cd quoted separately in this paragraph with explanation between.",
+      "v" : "9-19"
+   },
+   {
+      "how" : "inline",
+      "line" : 3840,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "9-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3855,
+      "note" : "Quoted a second time at 3549-3552 as another interpretation.",
+      "v" : "9-20"
+   },
+   {
+      "how" : "inline",
+      "line" : 3877,
+      "lines" : "1-2",
+      "note" : "Split: ab and cd first quoted and explained separately (3556, 3558); full stanza repeated at 3565-3568.",
+      "v" : "9-21"
+   },
+   {
+      "how" : "inline",
+      "line" : 3884,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "9-21"
+   },
+   {
+      "how" : "inline",
+      "line" : 3903,
+      "lines" : "1-2",
+      "note" : "Split: ab quoted inline here, cd as verse lines at 3576-3577.",
+      "v" : "9-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3910,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "9-22"
+   },
+   {
+      "how" : "inline",
+      "line" : 3915,
+      "lines" : "1-2",
+      "note" : "Split: ab at 3579, cd at 3583.",
+      "v" : "9-23"
+   },
+   {
+      "how" : "inline",
+      "line" : 3924,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "9-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3929,
+      "note" : "",
+      "v" : "9-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3938,
+      "note" : "",
+      "v" : "9-25"
+   },
+   {
+      "how" : "woven",
+      "line" : 3945,
+      "note" : "Chapter colophon, before the commentary's chapter-closing sentence.",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱིས་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབ",
+      "v" : "9-a"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3963,
+      "note" : "Commentary reads ནང་བདག་...ཡིན where the root file has ནད་བདག་...མིན.",
+      "v" : "10-1"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3977,
+      "note" : "",
+      "v" : "10-2"
+   },
+   {
+      "how" : "quoted",
+      "line" : 3993,
+      "lines" : "1-2",
+      "note" : "Split: ab as verse lines, cd quoted inline at 3654.",
+      "v" : "10-3"
+   },
+   {
+      "how" : "inline",
+      "line" : 4000,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "10-3"
+   },
+   {
+      "how" : "inline",
+      "line" : 4011,
+      "note" : "",
+      "v" : "10-4"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4023,
+      "note" : "",
+      "v" : "10-5"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4046,
+      "note" : "",
+      "v" : "10-6"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4055,
+      "note" : "",
+      "v" : "10-7"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4068,
+      "note" : "",
+      "v" : "10-8"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4078,
+      "note" : "",
+      "v" : "10-9"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4085,
+      "note" : "",
+      "v" : "10-10"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4096,
+      "lines" : "1-2",
+      "note" : "Split: ab as verse lines, cd quoted inline at 3739.",
+      "v" : "10-11"
+   },
+   {
+      "how" : "inline",
+      "line" : 4101,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "10-11"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4113,
+      "lines" : "1-2",
+      "note" : "Split: ab as verse lines, cd quoted in the prose.",
+      "v" : "10-12"
+   },
+   {
+      "how" : "inline",
+      "line" : 4116,
+      "lines" : "3-4",
+      "note" : "Line c first quoted and explained here; c-d quoted together at 3753.",
+      "occ" : 1,
+      "phrase" : "ལྕགས་ཀྱི་ཞུ་ཉིད་བཞིན་དེའི་ཕྱིར། །ཞེས་བྱ་བའོ། །འདིར་དཔེར་ན་ལྕ",
+      "v" : "10-12"
+   },
+   {
+      "how" : "inline",
+      "line" : 4125,
+      "lines" : "1-2",
+      "note" : "Split: ab is the opponent's position, cd the reply at 3755.",
+      "v" : "10-13"
+   },
+   {
+      "how" : "inline",
+      "line" : 4132,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "10-13"
+   },
+   {
+      "how" : "inline",
+      "line" : 4139,
+      "lines" : "1-2",
+      "note" : "Split: ab at 3757, cd at 3759.",
+      "v" : "10-14"
+   },
+   {
+      "how" : "inline",
+      "line" : 4146,
+      "lines" : "3-4",
+      "note" : "",
+      "v" : "10-14"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4151,
+      "note" : "",
+      "v" : "10-15"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4164,
+      "note" : "",
+      "v" : "10-16"
+   },
+   {
+      "how" : "inline",
+      "line" : 4169,
+      "lines" : "1-2",
+      "note" : "Line a explained from here, line b quoted at 3785; verse lines at 3787-3788 only sum up ab.",
+      "occ" : 1,
+      "phrase" : "བྱ་བ་དང་ལྡན་རྟག་པ་མེད། །འདི་ན་བྱེད་པས་ན་བྱེད་པ་པོ་ཡིན་ལ་དེའི",
+      "v" : "10-17"
+   },
+   {
+      "how" : "inline",
+      "line" : 4180,
+      "lines" : "3-4",
+      "note" : "Split from ab; line c quoted here, line d at 3794.",
+      "occ" : 1,
+      "phrase" : "བྱ་བ་མེད་པ་མེད་དང་མཚུངས། །མ་ཡིན་ནམ་དངོས་པོ་བྱ་བ་མེད་པས་ནི་ཡོ",
+      "v" : "10-17"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4188,
+      "note" : "",
+      "v" : "10-18"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4198,
+      "note" : "",
+      "v" : "10-19"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4205,
+      "note" : "",
+      "v" : "10-20"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4212,
+      "note" : "",
+      "v" : "10-21"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4221,
+      "note" : "",
+      "v" : "10-22"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4232,
+      "note" : "",
+      "v" : "10-23"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4245,
+      "note" : "",
+      "v" : "10-24"
+   },
+   {
+      "how" : "quoted",
+      "line" : 4252,
+      "note" : "",
+      "v" : "10-25"
+   },
+   {
+      "how" : "woven",
+      "line" : 4264,
+      "note" : "Chapter colophon, before the commentary's chapter-closing sentence.",
+      "occ" : 1,
+      "phrase" : "སློབ་དཔོན་འཕགས་པ་ལྷའི་ཞལ་སྔ་ནས་ཀྱིས་བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབ",
+      "v" : "10-a"
+   }
+]

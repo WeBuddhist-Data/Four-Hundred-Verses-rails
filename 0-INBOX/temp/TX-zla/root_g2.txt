@@ -1,0 +1,306 @@
+# 3-1  quoted as verse lines from line 886 (similarity 0.93)
+3-1	1	ཡུན་ནི་ཤིན་ཏུ་རིང་པོས་ཀྱང་། །	first4-syllables on lines 886
+3-1	2	ཡུལ་ལ་མུར་ཐུག་ཡོད་མིན་ཏེ། །	
+3-1	3	སྨན་པ་ངན་ལྟར་ཁྱོད་ཡུལ་ལ། །	first4-syllables on lines 888
+3-1	4	ངལ་བ་འབྲས་བུ་མེད་པ་འབྱུང་། །	first4-syllables on lines 889
+
+# 3-2  quoted as verse lines from line 902 (similarity 0.96)
+3-2	1	བསྟེན་པར་བྱེད་པ་འགའ་ཞིག་ལ། །	
+3-2	2	ས་སྲེད་ལྡོག་པ་མེད་ཇི་བཞིན། །	first4-syllables on lines 903
+3-2	3	བསྟེན་བཞིན་པ་ཡི་མི་རྣམས་ལ། །	first4-syllables on lines 904
+3-2	4	འདོད་རེ་འཕེལ་བའང་དེ་བཞིན་ནོ། །	first4-syllables on lines 905
+
+# 3-3  quoted as verse lines from line 918 (similarity 1.00)
+3-3	1	བུད་མེད་ཀུན་ལ་འཁྲིག་པ་ལ། །	first4-syllables on lines 918
+3-3	2	ཐ་དད་ཅུང་ཟད་ཡོད་མིན་ཞིང་། །	first4-syllables on lines 919
+3-3	3	གཟུགས་གཞན་གྱི་ཡང་ལོངས་སྤྱོད་ན། །	first4-syllables on lines 920
+3-3	4	ཁྱོད་ལ་མོ་མཆོག་གིས་ཅི་བྱེད། །	first4-syllables on lines 921
+
+# 3-4  quoted as verse lines from line 938 (similarity 0.93)
+3-4	1	གང་ལ་གང་ཡིད་འོང་འགྱུར་བ། །	first4-syllables on lines 938
+3-4	2	དེ་ནི་དེ་ཡིས་འཚེངས་པར་རློམ། །	first4-syllables on lines 939
+3-4	3	ཁྱི་སོགས་རྣམས་ལའང་ཐུན་མོང་པས། །	first4-syllables on lines 940
+3-4	4	བློ་གྲོས་ངན་པ་ཁྱོད་ཅི་ཆགས། །	first4-syllables on lines 941
+
+# 3-5  quoted as verse lines from line 953 (similarity 0.86)
+3-5	1	ཁྱེད་ལ་ཡན་ལག་ཀུན་མཛེས་མོ། །	
+3-5	2	གང་དེ་སྔར་ཀུན་ཐུན་མོང་ན། །	
+3-5	3	དེ་རྙེད་ཁྱོད་ལ་ངོ་མཚར་ལྟར། །	
+3-5	4	ཇི་ལྟར་ཡང་ནི་འགྱུར་བ་མིན། །	first4-syllables on lines 956 1057
+
+# 3-6  NOT found as quoted verse lines - search the prose
+3-6	1	ཡོན་ཏན་ལྡན་པ་སྡུག་པ་དང་། །	first4-syllables on lines 960
+3-6	2	བཟློག་པ་ལ་ནི་བཟློག་མཐོང་ནས། །	first4-syllables on lines 960
+3-6	3	རྣམ་པར་གནས་མེད་སྔ་མའམ། །	first4-syllables on lines 960
+3-6	4	ཅིག་ཤོས་ལས་ནི་གང་ཞིག་བདེན། །	first4-syllables on lines 960
+
+# 3-7  quoted as verse lines from line 973 (similarity 0.96)
+3-7	1	བླུན་པོའི་འདོད་ཆགས་ཡོན་ཏན་དང་། །	first4-syllables on lines 936 973
+3-7	2	ལྡན་པ་འབའ་ཞིག་ལ་མི་སྐྱེ། །	first4-syllables on lines 974
+3-7	3	རྒྱུ་མེད་པ་ལས་འཇུག་རྣམས་ཀྱི། །	first4-syllables on lines 978
+3-7	4	ལྡོག་པ་རྒྱུ་ལས་ག་ལ་ཞིག །	first4-syllables on lines 976
+
+# 3-8  quoted as verse lines from line 994 (similarity 0.93)
+3-8	1	ཇི་སྲིད་གཞན་ཤེས་མ་གྱུར་ན། །	first4-syllables on lines 994
+3-8	2	དེ་སྲིད་དེ་ནི་ཁྱོ་ལ་སྡུག །	first4-syllables on lines 995
+3-8	3	ནད་ངན་དང་མཚུངས་བུད་མེད་ནི། །	first4-syllables on lines 996
+3-8	4	རྟག་ཏུ་རྐྱེན་ལས་བསྲུང་བར་བྱ། །	first4-syllables on lines 997
+
+# 3-9  NOT found as quoted verse lines - search the prose
+3-9	1	དར་མར་རང་གིས་བྱས་པ་གང་། །	
+3-9	2	དེ་ནི་རྒན་པོར་མི་འདོད་ན། །	
+3-9	3	ཇི་ལྟ་བུར་ན་གྲོལ་བ་རྣམས། །	first4-syllables on lines 1012
+3-9	4	དེ་ལ་ཤིན་ཏུ་གདུང་མི་འགྱུར། །	first4-syllables on lines 1012
+
+# 3-10  quoted as verse lines from line 1023 (similarity 1.00)
+3-10	1	མ་ཆགས་པ་ལ་བདེ་མེད་ཅིང་། །	first4-syllables on lines 1023
+3-10	2	དེ་ཡང་བླུན་མིན་ལ་མེད་ན། །	first4-syllables on lines 1024
+3-10	3	གང་ཡིད་རྟག་ཏུ་ཕྱིར་ཕྱོགས་པ། །	first4-syllables on lines 1025
+3-10	4	དེ་ཡི་བདེ་བ་ཅི་འདྲ་ཞིག །	first4-syllables on lines 1026
+
+# 3-11  NOT found as quoted verse lines - search the prose
+3-11	1	ཁྱོད་ལ་གུས་བཞིན་རྟག་པར་ནི། །	first4-syllables on lines 1041
+3-11	2	མོ་དང་ལྷན་ཅིག་ཕྲད་པ་མེད། །	first4-syllables on lines 1041
+3-11	3	འདི་ང་གཞན་གྱི་མ་ཡིན་ཞེས། །	
+3-11	4	ཡོངས་འཛིན་འདི་ཀོ་ཅི་ཞིག་ཡིན། །	first4-syllables on lines 1041
+
+# 3-12  quoted as verse lines from line 1054 (similarity 1.00)
+3-12	1	གལ་ཏེ་འདོད་ཆགས་བདེ་ཡིན་ན། །	first4-syllables on lines 1054 1059 1061
+3-12	2	བུད་མེད་དག་གིས་དགོས་མེད་འགྱུར། །	first4-syllables on lines 1055 1059 1075
+3-12	3	བདེ་བ་དོར་བྱ་ཞེས་བྱ་བར། །	first4-syllables on lines 1056
+3-12	4	ཇི་ལྟར་ཡང་ནི་མ་མཐོང་ངོ་། །	first4-syllables on lines 956 1057
+
+# 3-13  quoted as verse lines from line 1070 (similarity 1.00)
+3-13	1	བུད་མེད་ལྷན་ཅིག་སྦྱོར་ན་ཡང་། །	first4-syllables on lines 1070
+3-13	2	བདེ་བ་གཞན་ལས་སྐྱེ་འགྱུར་ན། །	first4-syllables on lines 1071
+3-13	3	དེ་རྒྱུ་མཛའ་མོ་ཉིད་ཡིན་ཞེས། །	first4-syllables on lines 1072
+3-13	4	བླུན་པོ་མིན་པ་སུ་ཞིག་འཛིན། །	first4-syllables on lines 1073
+
+# 3-14  NOT found as quoted verse lines - search the prose
+3-14	1	མཛེ་པོ་འཕྲུག་བཞིན་འདོད་ཆགས་ཀྱིས། །	first4-syllables on lines 1088
+3-14	2	མདོངས་པས་འདོད་པའི་སྐྱོན་མི་མཐོང་། །	
+3-14	3	ཆགས་བྲལ་རྣམས་ལ་མཛེ་པོ་ལྟར། །	first4-syllables on lines 1090
+3-14	4	ཆགས་ཅན་སྡུག་བསྔལ་ལྡན་པར་སྣང་། །	first4-syllables on lines 1090
+
+# 3-15  quoted as verse lines from line 1099 (similarity 0.93)
+3-15	1	མགོན་མེད་བཀྲེས་པས་ཉེན་རྣམས་ལ། །	first4-syllables on lines 1099
+3-15	2	མུ་གེར་བྱ་བ་གང་འབྱུང་བ། །	first4-syllables on lines 1100
+3-15	3	དེ་ནི་བུད་མེད་ཕྲད་པའི་ཚེ། །	first4-syllables on lines 1052 1101 1578
+3-15	4	སེམས་ཅན་ཀུན་གྱི་གཡོ་བ་ཡིན། །	
+
+# 3-16  quoted as verse lines from line 1115 (similarity 1.00)
+3-16	1	དྲེགས་པ་ཡིས་ནི་ཁ་ཅིག་ལ། །	first4-syllables on lines 1115
+3-16	2	བཤང་ཁང་ལ་ཡང་ཆགས་སྐྱེ་ཞིང་། །	first4-syllables on lines 1116 1120
+3-16	3	བུད་མེད་ལ་ལ་ལ་ཆགས་པ། །	first4-syllables on lines 1117
+3-16	4	འགའ་ཞིག་འགའ་ལ་ཕྲག་དོག་བྱེད། །	first4-syllables on lines 1118
+
+# 3-17  quoted as verse lines from line 1124 (similarity 0.96)
+3-17	1	མི་གཙང་བ་ལ་གཏི་མུག་ནི། །	first4-syllables on lines 978 1010 1077 1124 1129 1131
+3-17	2	འབྱུང་ཞིང་ཁྲོ་བ་འབྱུང་རིགས་ཀྱི། །	
+3-17	3	རྣམ་པ་ཀུན་ཏུ་འདོད་ཆགས་ནི། །	first4-syllables on lines 1126
+3-17	4	འབྱུང་བར་རིགས་པ་མ་ཡིན་ནོ། །	first4-syllables on lines 1127
+
+# 3-18  quoted as verse lines from line 1145 (similarity 0.89)
+3-18	1	མི་རྣམས་མ་གཏོགས་མི་གཙང་བའི། །	
+3-18	2	སྣོད་ནི་སྨད་པར་འབྱུང་འགྱུར་ན། །	
+3-18	3	གང་ལ་མི་གཙང་འབྱུང་འགྱུར་བ། །	
+3-18	4	དེ་ནི་སྨད་པར་ཅིས་མི་སེམས། །	first4-syllables on lines 1148
+
+# 3-19  quoted as verse lines from line 1159 (similarity 0.86)
+3-19	1	དངོས་པོ་གཙང་བ་ཐམས་ཅད་ཀྱི། །	first4-syllables on lines 1159 1164
+3-19	2	ཐ་མ་གང་དུ་དམིགས་གྱུར་པ། །	first4-syllables on lines 1160
+3-19	3	དེ་ལ་གཙང་བ་ཡོད་དོ་ཞེས། །	first4-syllables on lines 1164
+3-19	4	བློ་ལྡན་མི་ནི་སུ་ཞིག་སྨྲ། །	first4-syllables on lines 1162
+
+# 3-20  quoted as verse lines from line 1173 (similarity 0.93)
+3-20	1	གང་ཞིག་བཤང་ཁང་ནང་འདུག་ཅིང་། །	first4-syllables on lines 1173
+3-20	2	དེ་མེད་པར་ནི་མི་གནས་པར། །	first4-syllables on lines 1174
+3-20	3	མི་གཙང་བ་ཡི་སྲིན་དེ་ལ། །	first4-syllables on lines 1175
+3-20	4	རྨོངས་ལས་དྲེགས་པ་སྐྱེ་བར་ཟད། །	
+
+# 3-21  quoted as verse lines from line 1189 (similarity 1.00)
+3-21	1	ཐབས་གང་གིས་ཀྱང་ལུས་ཀྱི་ནི། །	first4-syllables on lines 1189
+3-21	2	ནང་ཕུགས་གཙང་བར་མི་འགྱུར་ན། །	first4-syllables on lines 1190
+3-21	3	ཁྱོད་ནི་ནང་ལ་འབད་བྱེད་པ། །	first4-syllables on lines 1191
+3-21	4	དེ་ལྟར་ཕྱི་རོལ་ལ་མ་ཡིན། །	first4-syllables on lines 1192
+
+# 3-22  quoted as verse lines from line 1207 (similarity 0.96)
+3-22	1	གལ་ཏེ་མཛེ་ཅན་བཞིན་དེ་ལྟར། །	first4-syllables on lines 1207
+3-22	2	གཅིན་ཅན་ཀུན་ལ་མཚུངས་མིན་ན། །	first4-syllables on lines 1208
+3-22	3	མཛེ་ཅན་ཇི་བཞིན་གཅིན་ཅན་དེ། །	first4-syllables on lines 1209
+3-22	4	དེ་ལྟར་མི་ཀུན་གྱིས་སྤོང་འགྱུར། །	first4-syllables on lines 1210
+
+# 3-23  quoted as verse lines from line 1225 (similarity 0.89)
+3-23	1	ཡན་ལག་ཉམས་པ་འགའ་ཞིག་ནི། །	first4-syllables on lines 1225
+3-23	2	སྣ་ཡི་ཚབ་མས་དག་འགྱུར་ལྟར། །	first4-syllables on lines 1226
+3-23	3	མི་གཙང་ཕྱིར་འཆོས་མེ་ཏོག་ལ། །	first4-syllables on lines 1227
+3-23	4	སོགས་པ་འདོད་ཆགས་དེ་བཞིན་འདོད། །	
+
+# 3-24  quoted as verse lines from line 1241 (similarity 0.93)
+3-24	1	གང་དུ་འདོད་ཆགས་བྲལ་སྐྱེ་བ། །	first4-syllables on lines 1241 1250
+3-24	2	དེ་གཙང་ཞེས་བྱར་མི་རིགས་ལ། །	
+3-24	3	ངེས་པར་འདོད་ཆགས་རྒྱུར་གྱུར་པའི། །	first4-syllables on lines 1243 1246 1248 1250
+3-24	4	དངོས་དེ་གང་ནའང་ཡོད་མ་ཡིན། །	
+
+# 3-25  quoted as verse lines from line 1259 (similarity 1.00)
+3-25	1	མདོར་ན་མི་རྟག་མི་གཙང་དང་། །	first4-syllables on lines 1259
+3-25	2	སྡུག་བསྔལ་བ་དང་བདག་མེད་ཅེས། །	first4-syllables on lines 1257 1260
+3-25	3	བྱ་བ་བཞི་པོ་ཐམས་ཅད་ནི། །	first4-syllables on lines 1261
+3-25	4	གཅིག་ཉིད་ལ་ནི་སྲིད་པར་འགྱུར། །	first4-syllables on lines 1262
+
+# 3-a  NOT found as quoted verse lines - search the prose
+3-a	1	བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱ་པ་ལས་གཙང་བར་འཛིན་པ་ཕྱིན་ཅི་ལོག་སྤང་བའི་ཐབས་བསྟན་པ་སྟེ་རབ་ཏུ་བྱེད་པ་གསུམ་པའོ། ། ། །	first4-syllables on lines 1280 1709
+
+# 4-1  quoted as verse lines from line 1284 (similarity 1.00)
+4-1	1	བདག་གམ་བདག་གི་སྙམ་དྲེགས་པ། །	first4-syllables on lines 1284
+4-1	2	སྲིད་པར་དམ་པ་སུ་ལ་འགྱུར། །	first4-syllables on lines 1285
+4-1	3	གང་ཕྱིར་ལུས་ཅན་ཐམས་ཅད་ལ། །	first4-syllables on lines 1286
+4-1	4	ཡུལ་རྣམས་ཐམས་ཅད་མཚུངས་ཕྱིར་རོ། །	first4-syllables on lines 1287
+
+# 4-2  quoted as verse lines from line 1300 (similarity 0.93)
+4-2	1	ཚོགས་བྲན་དྲུག་ཆོས་སྟབས་གྱུར་པ། །	
+4-2	2	ཁྱོད་ཀྱི་དྲེགས་པ་ཅི་ཞིག་ཡིན། །	first4-syllables on lines 1301
+4-2	3	གང་ངམ་དེ་རུ་བྱ་བ་ནི། །	first4-syllables on lines 1302
+4-2	4	དབང་དུ་བྱས་ལ་རག་ལས་འགྱུར། །	first4-syllables on lines 1303
+
+# 4-3  quoted as verse lines from line 1316 (similarity 0.89)
+4-3	1	ཇི་ལྟར་གསོ་བྱ་འཐོབ་ཐོབ་པ། །	first4-syllables on lines 1316
+4-3	2	རྗེ་བོ་གཏོང་པོར་སེམས་དེ་བཞིན། །	
+4-3	3	རྗེ་བོ་སྦྱིན་བྱ་བྱིན་བྱས་ནས། །	first4-syllables on lines 1318
+4-3	4	བདག་ནི་གཏོང་བ་པོ་སྙམ་རློམ། །	first4-syllables on lines 1319 1321
+
+# 4-4  quoted as verse lines from line 1332 (similarity 0.96)
+4-4	1	གཞན་རྣམས་ཀྱིས་ནི་སྡུག་བསྔལ་གནས། །	
+4-4	2	ཁྱོད་ལ་ཕྱིན་ཅི་ལོག་ཏུ་དྲན། །	first4-syllables on lines 1333
+4-4	3	གཞན་གྱི་ལས་ཀྱིས་འཚོ་ཁྱོད་ཀྱི། །	first4-syllables on lines 1334
+4-4	4	དགའ་བ་གང་གིས་བསྐྱེད་པར་འགྱུར། །	first4-syllables on lines 1335
+
+# 4-5  quoted as verse lines from line 1346 (similarity 0.89)
+4-5	1	འཇིག་རྟེན་གྱི་ནི་བསྲུང་པོ་དང་། །	first4-syllables on lines 1346
+4-5	2	བསྲུང་བྱར་ས་བདག་སྣང་གྱུར་ན། །	first4-syllables on lines 1347
+4-5	3	ཅི་སྟེ་གཅིག་གིས་དྲེགས་ཡོད་ཅིང་། །	
+4-5	4	ཅི་སྟེ་གཞན་གྱི་དྲེགས་བྲལ་མིན། །	first4-syllables on lines 1349
+
+# 4-6  quoted as verse lines from line 1360 (similarity 0.93)
+4-6	1	རིགས་ཀུན་ནང་ནས་རང་ལས་ལ། །	first4-syllables on lines 1360
+4-6	2	དགའ་བས་འཚོ་རྣམས་རྙེད་པ་དཀའ། །	first4-syllables on lines 1361
+4-6	3	གལ་ཏེ་ཁྱོད་ལ་མི་དགེར་འགྱུར། །	first4-syllables on lines 1337 1362
+4-6	4	དེས་ན་ཁྱོད་ལ་འགྲོ་བཟང་དཀོན། །	first4-syllables on lines 1363
+
+# 4-7  quoted as verse lines from line 1376 (similarity 0.96)
+4-7	1	གཞན་གྱིས་བསྐུལ་ཏེ་བྱེད་པ་གང་། །	first4-syllables on lines 1376
+4-7	2	དེ་ནི་ས་སྟེངས་བླུན་ཞེས་བྱ། །	
+4-7	3	ཁྱོད་དང་མཚུངས་པའི་གཞན་དབང་གཞན། །	first4-syllables on lines 1378
+4-7	4	འགའ་ཡང་ཡོད་པ་མ་ཡིན་ནོ། །	first4-syllables on lines 1379 1598 1654
+
+# 4-8  quoted as verse lines from line 1390 (similarity 0.93)
+4-8	1	བསྲུང་བ་ང་ལ་རག་ལས་ཞེས། །	first4-syllables on lines 1390 1395
+4-8	2	འཇིག་རྟེན་ལ་ནི་གླ་ལེན་ཞིང་། །	
+4-8	3	རང་ཉིད་ཀྱིས་ཀྱང་སྡིག་བྱེད་ན། །	first4-syllables on lines 1392
+4-8	4	དེ་མཚུངས་བརྩེ་མེད་སུ་ཞིག་ཡོད། །	first4-syllables on lines 1393
+
+# 4-9  quoted as verse lines from line 1406 (similarity 1.00)
+4-9	1	སྐྱེ་བོ་སྡིག་ཏོ་བྱེད་རྣམས་ལ། །	first4-syllables on lines 1406
+4-9	2	གལ་ཏེ་བརྩེ་བ་བྱ་མིན་ན། །	first4-syllables on lines 1407
+4-9	3	བྱིས་པ་སོ་སོའི་སྐྱེ་བོ་ནི། །	first4-syllables on lines 1408 1411
+4-9	4	ཐམས་ཅད་བསྲུང་བྱར་མི་འགྱུར་རོ། །	first4-syllables on lines 1409
+
+# 4-10  quoted as verse lines from line 1422 (similarity 0.86)
+4-10	1	བདག་ཉིད་དགའ་བ་སྐྱེད་པ་ཡི། །	first4-syllables on lines 1422
+4-10	2	རྒྱུ་ནི་གང་དུ་མེད་མི་འགྱུར། །	first4-syllables on lines 1423
+4-10	3	ལུང་ལ་སོགས་པའི་རྒྱུ་རྣམས་ཀྱིས། །	first4-syllables on lines 1424
+4-10	4	བསོད་ནམས་མིན་པའང་འཇིག་ཡོད་མིན། །	
+
+# 4-11  quoted as verse lines from line 1442 (similarity 0.96)
+4-11	1	ཡང་དག་སྲུང་བྱེད་ཅེས་བྱ་བ། །	first4-syllables on lines 1442
+4-11	2	གལ་ཏེ་ས་བདག་ཆོས་ཡིན་ན། །	first4-syllables on lines 1443
+4-11	3	ཉོན་མོངས་གཟོ་མཁན་རྣམས་ལ་ཡང་། །	
+4-11	4	ཅི་སྟེ་ཆོས་སུ་འགྱུར་མ་ཡིན། །	first4-syllables on lines 1445
+
+# 4-12  quoted as verse lines from line 1456 (similarity 0.96)
+4-12	1	འཇིག་རྟེན་ས་བདག་རག་ལས་ཀྱི། །	first4-syllables on lines 1456
+4-12	2	ས་བདག་དེ་ནི་སྨད་དེ་དཔེར། །	first4-syllables on lines 1457
+4-12	3	དམ་པས་འཇིག་རྟེན་ཀུན་གྱི་མ། །	first4-syllables on lines 1458
+4-12	4	སྲིད་པ་ཡི་ནི་སྲིད་པ་བཞིན། །	first4-syllables on lines 1459
+
+# 4-13  NOT found as quoted verse lines - search the prose
+4-13	1	བླུན་མིན་རྒྱལ་སྲིད་མི་ཐོབ་ལ། །	first4-syllables on lines 1472
+4-13	2	བླུན་ལ་བརྩེ་བ་ཡོད་མིན་ན། །	first4-syllables on lines 1472
+4-13	3	བསྲུང་པོ་ཡིན་ཡང་མི་ཡི་བདག །	
+4-13	4	བརྩེ་བ་མེད་ལ་ཆོས་མི་གནས། །	first4-syllables on lines 1472 1481
+
+# 4-14  quoted as verse lines from line 1485 (similarity 0.96)
+4-14	1	དྲང་སྲོང་རྣམས་ཀྱི་སྤྱོད་པ་ཀུན། །	first4-syllables on lines 1485 1490
+4-14	2	མཁས་པས་བྱེད་པ་མ་ཡིན་ཏེ། །	first4-syllables on lines 1486
+4-14	3	གང་གི་ཕྱིར་ན་དེ་དག་ལ། །	first4-syllables on lines 1122 1487
+4-14	4	དམན་འབྲིང་ཁྱད་འཕགས་ཡོད་ཕྱིར་རོ། །	first4-syllables on lines 1488
+
+# 4-15  quoted as verse lines from line 1539 (similarity 0.93)
+4-15	1	སྔར་གྱི་ས་བདག་དགེ་རྣམས་ཀྱིས། །	first4-syllables on lines 1539
+4-15	2	འཇིག་རྟེན་བུ་ལྟར་བསྐྱངས་པ་དེ། །	first4-syllables on lines 1540
+4-15	3	རྩོད་དུས་ཆོས་ལ་བརྟེན་རྣམས་ཀྱིས། །	first4-syllables on lines 1541
+4-15	4	དེང་སང་རི་དྭགས་དགོན་པར་བྱས། །	
+
+# 4-16  NOT found as quoted verse lines - search the prose
+4-16	1	གླགས་སུ་བསྣུན་པའི་རྒྱལ་པོ་ལ། །	
+4-16	2	གལ་ཏེ་སྡིག་པ་ཡོད་མིན་ན། །	first4-syllables on lines 1553
+4-16	3	རྐུན་པོ་གཞན་རྣམས་ལ་ཡང་དེ། །	first4-syllables on lines 1553
+4-16	4	དང་པོ་ཉིད་དུ་ཡོད་མ་ཡིན། །	first4-syllables on lines 1553
+
+# 4-17  quoted as verse lines from line 1571 (similarity 0.96)
+4-17	1	ཆང་སོགས་དག་ལ་བདོག་པ་ཀུན། །	first4-syllables on lines 1571
+4-17	2	ཡོངས་གཏོང་མཆོད་པ་མ་ཡིན་ན། །	first4-syllables on lines 1572
+4-17	3	གཡུལ་ངོར་བདག་ཀྱང་ཡོངས་གཏོང་བ། །	first4-syllables on lines 1573
+4-17	4	མཆོད་པ་སྙམ་དུ་སེམས་སམ་ཅི། །	first4-syllables on lines 1574
+
+# 4-18  quoted as verse lines from line 1593 (similarity 0.96)
+4-18	1	རྒྱལ་པོ་འཇིག་རྟེན་མགོན་ཁྱོད་ལ། །	first4-syllables on lines 1374 1395 1591 1593
+4-18	2	མགོན་འགའ་ཡོད་པ་མ་ཡིན་ན། །	first4-syllables on lines 1594
+4-18	3	མགོན་ཉིད་དེ་ཡིས་བདག་ཉིད་ནི། །	
+4-18	4	མ་བཏང་སུ་ཞིག་དགའ་བར་འགྱུར། །	first4-syllables on lines 1596
+
+# 4-19  quoted as verse lines from line 1609 (similarity 0.96)
+4-19	1	རྒྱལ་པོ་ཤི་བར་གྱུར་པ་ལའང་། །	first4-syllables on lines 1609
+4-19	2	གྲགས་པས་ཡོན་ཏན་འགའ་མི་འབྱུང་། །	first4-syllables on lines 1610 1614 1619
+4-19	3	ཁྱོད་ཡོན་མེད་དང་ཁྱི་འཚེད་ལ། །	first4-syllables on lines 1611
+4-19	4	གྲགས་པ་ཆེན་པོ་ཅི་སྟེ་མེད། །	first4-syllables on lines 1612 1616
+
+# 4-20  quoted as verse lines from line 1625 (similarity 0.93)
+4-20	1	གང་ཚེ་ཀུན་གྱི་དབང་ཕྱུག་ཉིད། །	first4-syllables on lines 1625
+4-20	2	བསོད་ནམས་ཀྱིས་བསྐྱེད་དེ་ཡི་ཚེ། །	first4-syllables on lines 1626
+4-20	3	འདི་ནི་དབང་ཕྱུག་རྟེན་མིན་ཞེས། །	first4-syllables on lines 1627 1630
+4-20	4	བརྗོད་པ་རྙེད་པ་མ་ཡིན་ནོ། །	
+
+# 4-21  quoted as verse lines from line 1634 (similarity 0.96)
+4-21	1	འཚོ་བའི་ཐབས་སོ་ཅོག་ལ་ཡང་། །	first4-syllables on lines 1634 1643
+4-21	2	འཇིག་རྟེན་ན་ནི་རིགས་ཞེས་བསྙད། །	first4-syllables on lines 1052 1635 1643
+4-21	3	དེས་ན་སེམས་ཅན་ཐམས་ཅད་ལ། །	first4-syllables on lines 1636
+4-21	4	རིགས་ལས་དབྱེ་བ་ཡོད་མ་ཡིན། །	first4-syllables on lines 1637
+
+# 4-22  quoted as verse lines from line 1645 (similarity 1.00)
+4-22	1	འདས་དུས་ཤིན་ཏུ་རིང་བ་དང་། །	first4-syllables on lines 1645
+4-22	2	མི་མོ་རྣམས་ཡིད་གཡོ་བ་སྟེ། །	first4-syllables on lines 1646
+4-22	3	དེ་ཕྱིར་རྒྱལ་རིགས་ཞེས་བྱ་བ། །	first4-syllables on lines 1647
+4-22	4	རིགས་ལས་འགའ་ཡང་ཡོད་མ་ཡིན། །	first4-syllables on lines 1648 1654
+
+# 4-23  quoted as verse lines from line 1663 (similarity 1.00)
+4-23	1	གལ་ཏེ་ལས་ཀྱིས་དམངས་རིགས་ཀྱང་། །	first4-syllables on lines 1663 1677
+4-23	2	རྒྱལ་རིགས་ཞེས་བྱར་འགྱུར་ན་ནི། །	first4-syllables on lines 1664
+4-23	3	ལས་ཀྱིས་དམངས་ཀྱང་བྲམ་ཟེར་ནི། །	first4-syllables on lines 1665
+4-23	4	གང་གིས་འགྱུར་བ་མིན་པར་སེམས། །	first4-syllables on lines 1666
+
+# 4-24  quoted as verse lines from line 1684 (similarity 0.93)
+4-24	1	རྒྱལ་པོ་སྡིག་ལ་དབང་ཕྱུག་ལྟར། །	first4-syllables on lines 1684
+4-24	2	འགེང་བ་ཡོད་པ་མ་ཡིན་ན། །	
+4-24	3	གཞན་གྱི་དོན་དུ་མཁས་པ་ནི། །	first4-syllables on lines 1686
+4-24	4	སུ་ཞིག་ཕྱི་མར་འཇོམས་པར་བྱེད། །	first4-syllables on lines 1687
+
+# 4-25  quoted as verse lines from line 1695 (similarity 1.00)
+4-25	1	དབང་ཕྱུག་གིས་བསྐྱེད་ང་རྒྱལ་ནི། །	first4-syllables on lines 1695
+4-25	2	མཉམ་དང་ཁྱད་པར་འཕགས་པ་ཡི། །	first4-syllables on lines 1696
+4-25	3	ཕ་རོལ་ནུས་ལྡན་བལྟ་བྱ་སྟེ། །	first4-syllables on lines 1697
+4-25	4	དམ་པའི་སྙིང་ལ་མི་གནས་སོ། །	first4-syllables on lines 1698
+
+# 4-a  NOT found as quoted verse lines - search the prose
+4-a	1	རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱ་པ་ལས་བདག་ཏུ་འཛིན་པ་སྤང་བའི་ཐབས་བསྟན་པ་སྟེ་རབ་ཏུ་བྱེད་པ་བཞི་པའོ། ། ། །	first4-syllables on lines 1280 1709
+
