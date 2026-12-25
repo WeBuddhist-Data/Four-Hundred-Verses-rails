@@ -1,54 +1,314 @@
 [
-{"v":"11-1","line":2360,"phrase":null,"note":""},
-{"v":"11-2","line":2376,"phrase":null,"note":""},
-{"v":"11-3","line":2383,"phrase":null,"note":""},
-{"v":"11-4","line":2390,"phrase":null,"note":""},
-{"v":"11-5","line":2404,"phrase":null,"note":""},
-{"v":"11-6","line":2417,"phrase":null,"note":"Passage 2415-2424 is repeated at 2426-2433 (known duplication); placed at the first occurrence (2417), not the repeat (2428)."},
-{"v":"11-7","line":2435,"phrase":null,"note":"Doubtful: the only verse-line quotation is here, inside the repeated passage; the first copy already explains 11-7 without quoting it, mid-line 2424 (from 'ཅི་ཁྱོད་ཀྱི་འདོད་པ་'). Quoted 'འཇིགས་པ་ལས' for root 'འཇིག་པ་ལས' (fear vs destruction; the gloss has འཇིག་པ)."},
-{"v":"11-8","line":2442,"phrase":"འདས་པ་དངི་ད་ལྟ་བ།","note":"Quoted inline in prose, not as verse lines."},
-{"v":"11-9","line":2446,"phrase":null,"note":""},
-{"v":"11-10","line":2453,"phrase":null,"note":""},
-{"v":"11-11","line":2460,"phrase":"མ་འོངས་པ་ཡི་དངོས་མཐོང་ན།","note":"Quoted inline. Quotation has 'ཅིས་མཐོང་' for root 'ཅིས་མི་མཐོང་' (negation lost; the gloss has མི)."},
-{"v":"11-12","line":2475,"phrase":"ཅི་སྟེ་ཅུང་ཟད་བྱེད་ན་ཡང་།","note":"Doubtful: only lines 3-4 are quoted, inline at the end of 2475; lines 1-2 are not quoted and the whole stanza is paraphrased in 2477. Placed before the first quoted words."},
-{"v":"11-13","line":2479,"phrase":null,"note":""},
-{"v":"11-14","line":2486,"phrase":"བསྒྲིམ་པ་མེད་པར་ཐལ་འགྱུར་ཏེ།","note":"Quoted inline. Quotation has 'གྲོལ་ལ་འོངས་' for root 'གྲོལ་ལ་མ་འོངས་' (negation lost; the gloss has མ་འོངས་)."},
-{"v":"11-15","line":2490,"phrase":null,"note":""},
-{"v":"11-16","line":2509,"phrase":null,"note":""},
-{"v":"11-17","line":2522,"phrase":null,"note":""},
-{"v":"11-18","line":2531,"phrase":null,"note":""},
-{"v":"11-19","line":2550,"phrase":null,"note":""},
-{"v":"11-20","line":2557,"phrase":null,"note":""},
-{"v":"11-21","line":2564,"phrase":"མི་རྟག་ཉིད་གང་སྟོབས་ཆུང་དེར།","note":"Quoted inline."},
-{"v":"11-22","line":2566,"phrase":"གལ་ཏེ་མི་རྟག་སྟོབས་ཆུང་མིན།","note":"Quoted inline."},
-{"v":"11-23","line":2568,"phrase":null,"note":""},
-{"v":"11-24","line":2577,"phrase":"གལ་ཏེ་གནས་པ་མི་རྟག་དང་།","note":"Quoted inline."},
-{"v":"11-25","line":2579,"phrase":"མཐོང་ཟིན་དངོས་པོ་སྣང་ཞིང་།","note":"Quoted inline. Quotation has 'དངོས་པོ་སྣང་' for root 'དངོས་པོ་མི་སྣང་' (negation lost; the gloss has མི་སྣང་)."},
-{"v":"11-a","line":2583,"phrase":"བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ","note":""},
-{"v":"12-1","line":2589,"phrase":null,"note":""},
-{"v":"12-2","line":2598,"phrase":null,"note":"Commentary reads 'བཞི་གསུངས' (four) for root 'ཞི་གསུངས' (peace)."},
-{"v":"12-3","line":2609,"phrase":null,"note":""},
-{"v":"12-4","line":2635,"phrase":null,"note":""},
-{"v":"12-5","line":2642,"phrase":null,"note":""},
-{"v":"12-6","line":2672,"phrase":null,"note":""},
-{"v":"12-7","line":2681,"phrase":null,"note":"Commentary reads 'འདས་པ་རང་གྲོལ་' for root 'འདས་པར་རང་འགྲོ་'."},
-{"v":"12-8","line":2689,"phrase":null,"note":""},
-{"v":"12-9","line":2697,"phrase":null,"note":""},
-{"v":"12-10","line":2704,"phrase":null,"note":""},
-{"v":"12-11","line":2711,"phrase":null,"note":"Quotation has 'ཉམས་སླ་' (easy) for root 'ཉམས་བླ་' (better); the gloss at 2716 has བླ."},
-{"v":"12-12","line":2720,"phrase":null,"note":"Quotation has 'ཐ་མ་ལམ་ཡིན' for root 'ཐ་མལ་མ་ཡིན'; the gloss at 2732 follows the root."},
-{"v":"12-13","line":2734,"phrase":null,"note":""},
-{"v":"12-14","line":2762,"phrase":null,"note":"Quotation has 'ཞེན་ལ' (attached) for root 'ཞན་ལ' (weak); the gloss has ཞན."},
-{"v":"12-15","line":2769,"phrase":null,"note":""},
-{"v":"12-16","line":2783,"phrase":null,"note":""},
-{"v":"12-17","line":2790,"phrase":null,"note":""},
-{"v":"12-18","line":2799,"phrase":null,"note":""},
-{"v":"12-19","line":2806,"phrase":"ཤཱཀྱ་གོས་མེད་བྲམ་ཟེ་སྟེ།","note":"Quoted inline. 'ཆོས་ཡིན་དང་' for root 'ཆོས་ཡིད་དང་' (gloss has ཡིད); 'གཞུང་ལུགས་ཕྲ' (subtle) for root 'གཞུང་ལུགས་སྨྲ' (gloss follows ཕྲ)."},
-{"v":"12-20","line":2812,"phrase":null,"note":""},
-{"v":"12-21","line":2821,"phrase":null,"note":""},
-{"v":"12-22","line":2828,"phrase":null,"note":""},
-{"v":"12-23","line":2835,"phrase":null,"note":""},
-{"v":"12-24","line":2875,"phrase":null,"note":""},
-{"v":"12-25","line":2882,"phrase":"རིགས་པའི་དོན་ནི་གཞན་ལས་ཀྱང་།","note":"Quoted inline. 'དམིགས་འདོད' for root 'ལེགས་པ་འདོད' (gloss has ལེགས་པར་འདོད); 'ཉི་མས་སྟེང' for root 'ཉི་མ་ས་སྟེངས'."},
-{"v":"12-a","line":2884,"phrase":"བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ","note":""}
+   {
+      "line" : 2626,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-1"
+   },
+   {
+      "line" : 2649,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-2"
+   },
+   {
+      "line" : 2656,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-3"
+   },
+   {
+      "line" : 2663,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-4"
+   },
+   {
+      "line" : 2677,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-5"
+   },
+   {
+      "line" : 2690,
+      "note" : "Passage 2415-2424 is repeated at 2426-2433 (known duplication); placed at the first occurrence (2417), not the repeat (2428).",
+      "phrase" : null,
+      "v" : "11-6"
+   },
+   {
+      "line" : 2708,
+      "note" : "Doubtful: the only verse-line quotation is here, inside the repeated passage; the first copy already explains 11-7 without quoting it, mid-line 2697 (from 'ཅི་ཁྱོད་ཀྱི་འདོད་པ་'). Quoted 'འཇིགས་པ་ལས' for root 'འཇིག་པ་ལས' (fear vs destruction; the gloss has འཇིག་པ).",
+      "phrase" : null,
+      "v" : "11-7"
+   },
+   {
+      "line" : 2717,
+      "note" : "Quoted inline in prose, not as verse lines.",
+      "phrase" : null,
+      "v" : "11-8"
+   },
+   {
+      "line" : 2724,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-9"
+   },
+   {
+      "line" : 2731,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-10"
+   },
+   {
+      "line" : 2740,
+      "note" : "Quoted inline. Quotation has 'ཅིས་མཐོང་' for root 'ཅིས་མི་མཐོང་' (negation lost; the gloss has མི).",
+      "phrase" : null,
+      "v" : "11-11"
+   },
+   {
+      "line" : 2762,
+      "note" : "Doubtful: only lines 3-4 are quoted, inline at the end of 2475; lines 1-2 are not quoted and the whole stanza is paraphrased in 2477. Placed before the first quoted words.",
+      "phrase" : null,
+      "v" : "11-12"
+   },
+   {
+      "line" : 2767,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-13"
+   },
+   {
+      "line" : 2776,
+      "note" : "Quoted inline. Quotation has 'གྲོལ་ལ་འོངས་' for root 'གྲོལ་ལ་མ་འོངས་' (negation lost; the gloss has མ་འོངས་).",
+      "phrase" : null,
+      "v" : "11-14"
+   },
+   {
+      "line" : 2785,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-15"
+   },
+   {
+      "line" : 2804,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-16"
+   },
+   {
+      "line" : 2817,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-17"
+   },
+   {
+      "line" : 2826,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-18"
+   },
+   {
+      "line" : 2845,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-19"
+   },
+   {
+      "line" : 2852,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-20"
+   },
+   {
+      "line" : 2861,
+      "note" : "Quoted inline.",
+      "phrase" : null,
+      "v" : "11-21"
+   },
+   {
+      "line" : 2870,
+      "note" : "Quoted inline.",
+      "phrase" : null,
+      "v" : "11-22"
+   },
+   {
+      "line" : 2877,
+      "note" : "",
+      "phrase" : null,
+      "v" : "11-23"
+   },
+   {
+      "line" : 2888,
+      "note" : "Quoted inline.",
+      "phrase" : null,
+      "v" : "11-24"
+   },
+   {
+      "line" : 2897,
+      "note" : "Quoted inline. Quotation has 'དངོས་པོ་སྣང་' for root 'དངོས་པོ་མི་སྣང་' (negation lost; the gloss has མི་སྣང་).",
+      "phrase" : null,
+      "v" : "11-25"
+   },
+   {
+      "line" : 2906,
+      "note" : "",
+      "phrase" : "བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་",
+      "v" : "11-a"
+   },
+   {
+      "line" : 2912,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-1"
+   },
+   {
+      "line" : 2921,
+      "note" : "Commentary reads 'བཞི་གསུངས' (four) for root 'ཞི་གསུངས' (peace).",
+      "phrase" : null,
+      "v" : "12-2"
+   },
+   {
+      "line" : 2932,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-3"
+   },
+   {
+      "line" : 2958,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-4"
+   },
+   {
+      "line" : 2965,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-5"
+   },
+   {
+      "line" : 2995,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-6"
+   },
+   {
+      "line" : 3004,
+      "note" : "Commentary reads 'འདས་པ་རང་གྲོལ་' for root 'འདས་པར་རང་འགྲོ་'.",
+      "phrase" : null,
+      "v" : "12-7"
+   },
+   {
+      "line" : 3013,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-8"
+   },
+   {
+      "line" : 3020,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-9"
+   },
+   {
+      "line" : 3027,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-10"
+   },
+   {
+      "line" : 3034,
+      "note" : "Quotation has 'ཉམས་སླ་' (easy) for root 'ཉམས་བླ་' (better); the gloss at 2716 has བླ.",
+      "phrase" : null,
+      "v" : "12-11"
+   },
+   {
+      "line" : 3043,
+      "note" : "Quotation has 'ཐ་མ་ལམ་ཡིན' for root 'ཐ་མལ་མ་ཡིན'; the gloss at 2732 follows the root.",
+      "phrase" : null,
+      "v" : "12-12"
+   },
+   {
+      "line" : 3057,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-13"
+   },
+   {
+      "line" : 3085,
+      "note" : "Quotation has 'ཞེན་ལ' (attached) for root 'ཞན་ལ' (weak); the gloss has ཞན.",
+      "phrase" : null,
+      "v" : "12-14"
+   },
+   {
+      "line" : 3092,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-15"
+   },
+   {
+      "line" : 3106,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-16"
+   },
+   {
+      "line" : 3113,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-17"
+   },
+   {
+      "line" : 3122,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-18"
+   },
+   {
+      "line" : 3131,
+      "note" : "Quoted inline. 'ཆོས་ཡིན་དང་' for root 'ཆོས་ཡིད་དང་' (gloss has ཡིད); 'གཞུང་ལུགས་ཕྲ' (subtle) for root 'གཞུང་ལུགས་སྨྲ' (gloss follows ཕྲ).",
+      "phrase" : null,
+      "v" : "12-19"
+   },
+   {
+      "line" : 3142,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-20"
+   },
+   {
+      "line" : 3151,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-21"
+   },
+   {
+      "line" : 3158,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-22"
+   },
+   {
+      "line" : 3165,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-23"
+   },
+   {
+      "line" : 3205,
+      "note" : "",
+      "phrase" : null,
+      "v" : "12-24"
+   },
+   {
+      "line" : 3214,
+      "note" : "Quoted inline. 'དམིགས་འདོད' for root 'ལེགས་པ་འདོད' (gloss has ལེགས་པར་འདོད); 'ཉི་མས་སྟེང' for root 'ཉི་མ་ས་སྟེངས'.",
+      "phrase" : null,
+      "v" : "12-25"
+   },
+   {
+      "line" : 3221,
+      "note" : "",
+      "phrase" : "བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་",
+      "v" : "12-a"
+   }
 ]

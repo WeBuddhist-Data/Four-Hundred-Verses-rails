@@ -1,55 +1,320 @@
 [
-{"v":"0-1","line":62,"phrase":"འཕགས་པ་འཇམ་དཔལ་ལ་ཕྱག་འཚལ་ལོ།","note":""},
-{"v":"1-1","line":122,"phrase":null,"note":"commentary reads ཡོད་དེས for root ཡོང་ངེས"},
-{"v":"1-2","line":140,"phrase":null,"note":""},
-{"v":"1-3","line":159,"phrase":null,"note":""},
-{"v":"1-4","line":176,"phrase":"གཞན་དག་ལའང་སྤྱི་མཐུན་ཕྱིར།","note":"first pada ends line 176; other three padas are on line 178"},
-{"v":"1-5","line":182,"phrase":null,"note":""},
-{"v":"1-6","line":198,"phrase":null,"note":""},
-{"v":"1-7","line":207,"phrase":null,"note":""},
-{"v":"1-8","line":216,"phrase":null,"note":"commentary reads བདག་ཉིད་འཚོད་ལ for root འཚོང་ལ (sell)"},
-{"v":"1-9","line":232,"phrase":"བདག་ཉིད་གཏའ་མར་བཞག་བྱས་ཏེ།","note":"stanza quoted inline; final བྱེད of pada 2 missing"},
-{"v":"1-10","line":240,"phrase":null,"note":""},
-{"v":"1-11","line":251,"phrase":null,"note":"commentary quotes ཁྱོད་ཉིད for root ཁྱོད་རིང (explanation supports རིང)"},
-{"v":"1-12","line":260,"phrase":null,"note":""},
-{"v":"1-13","line":271,"phrase":null,"note":""},
-{"v":"1-14","line":278,"phrase":"གཏི་མུག་ཕྱིར་ན་བུ་ཡིན་ནི།","note":"stanza quoted inline"},
-{"v":"1-15","line":282,"phrase":"སྙམ་ན་ཇི་ལྟར་ཕ་ལ་བུ་སྡུག་པ།","note":"no shad between objection closer སྙམ་ན and the first pada, so cut is before སྙམ་ན"},
-{"v":"1-16","line":286,"phrase":"དེ་ལ་གང་ཚེ་རྗེས་སུ་མི་མཐུན་པ། །འགའ་ཡང","note":"stanza quoted inline; cut before commentator's དེ་ལ"},
-{"v":"1-17","line":290,"phrase":null,"note":""},
-{"v":"1-18","line":299,"phrase":null,"note":""},
-{"v":"1-19","line":308,"phrase":null,"note":""},
-{"v":"1-20","line":317,"phrase":null,"note":""},
-{"v":"1-21","line":326,"phrase":"འདས་ལ་ཐོག་མ་ཡིན་པ།","note":"commentary ends བྲལ་བ་ཡིན where root has བྲལ་བ་མིན; pada 1 reads ཡིན་པ for ཡོད་མིན་ལ"},
-{"v":"1-22","line":332,"phrase":null,"note":""},
-{"v":"1-23","line":341,"phrase":null,"note":""},
-{"v":"1-24","line":348,"phrase":null,"note":""},
-{"v":"1-25","line":355,"phrase":"བདག་ནི་འཆིའོ་སྙམ་སེམས། །","note":"stanza quoted inline"},
-{"v":"1-a","line":357,"phrase":"བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱ་པ་ལས། རྟག་པར","note":""},
-{"v":"2-1","line":361,"phrase":null,"note":""},
-{"v":"2-2","line":370,"phrase":null,"note":""},
-{"v":"2-3","line":381,"phrase":null,"note":""},
-{"v":"2-4","line":395,"phrase":null,"note":""},
-{"v":"2-5","line":402,"phrase":"སྡུག་བསྔལ་འདོད་པས་རྙེད་འགྱུར་གྱི།","note":"stanza quoted inline"},
-{"v":"2-6","line":406,"phrase":null,"note":""},
-{"v":"2-7","line":413,"phrase":null,"note":""},
-{"v":"2-8","line":420,"phrase":null,"note":""},
-{"v":"2-9","line":429,"phrase":null,"note":""},
-{"v":"2-10","line":440,"phrase":null,"note":""},
-{"v":"2-11","line":447,"phrase":null,"note":""},
-{"v":"2-12","line":456,"phrase":null,"note":""},
-{"v":"2-13","line":463,"phrase":null,"note":""},
-{"v":"2-14","line":472,"phrase":null,"note":""},
-{"v":"2-15","line":481,"phrase":"ལུས་ཅན་རྣམས་ལ་བཀྲེས་སོགས་ཀྱིས། །གནོད","note":"stanza quoted inline"},
-{"v":"2-16","line":483,"phrase":"ནུས་པ་མེད་པས་འབྱུང་ཀུན་ལ།","note":"stanza quoted inline"},
-{"v":"2-17","line":489,"phrase":"གྲངས་སོགས་རྣམས་ལ་ཕྱིར་འཆོ་བ།","note":"stanza quoted inline; reads གྲངས (number) for root གྲང (cold)"},
-{"v":"2-18","line":493,"phrase":"མེད་དེ་འབད་རྩོལ་མེད་པ་སྤྱོད་པ་ཞེས།","note":"stanza quoted inline; no shad between the reply མེད་དེ and the first pada, so cut is before མེད་དེ"},
-{"v":"2-19","line":497,"phrase":"འདི་དང་གཞན་དུ་བདག་ཉིད་ནི།","note":"stanza quoted inline"},
-{"v":"2-20","line":499,"phrase":"བཞོན་པ་སོགས་ལ་མི་རྣམས་ཀྱིས། །བདེ་བ","note":"stanza quoted inline; commentary reads བཞོན་པ (mount) for root གཞོན་པ (youth)"},
-{"v":"2-21","line":503,"phrase":null,"note":""},
-{"v":"2-22","line":519,"phrase":null,"note":""},
-{"v":"2-23","line":528,"phrase":null,"note":"commentary reads སྐྱེ་བོའི་སྡུག་བསྔལ for root སྐྱེ་བོས་སྡུག་བསྔལ"},
-{"v":"2-24","line":537,"phrase":null,"note":"commentary quotes ཐ་མལ for root ཐ་མར (explanation glosses མཆོག)"},
-{"v":"2-25","line":546,"phrase":null,"note":""},
-{"v":"2-a","line":623,"phrase":"བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱད་ལས།","note":"commentary misspells བཞི་བརྒྱ་པ as བཞི་བརྒྱད"}
+   {
+      "line" : 62,
+      "note" : "",
+      "phrase" : "འཕགས་པ་འཇམ་དཔལ་ལ་ཕྱག་འཚལ་ལོ། །ཞེས་ཏེ་རྒྱ",
+      "v" : "0-1"
+   },
+   {
+      "line" : 122,
+      "note" : "commentary reads ཡོད་དེས for root ཡོང་ངེས",
+      "phrase" : null,
+      "v" : "1-1"
+   },
+   {
+      "line" : 140,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-2"
+   },
+   {
+      "line" : 160,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-3"
+   },
+   {
+      "line" : 178,
+      "note" : "first pada ends line 176; other three padas are on line 179",
+      "phrase" : null,
+      "v" : "1-4"
+   },
+   {
+      "line" : 187,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-5"
+   },
+   {
+      "line" : 203,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-6"
+   },
+   {
+      "line" : 212,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-7"
+   },
+   {
+      "line" : 221,
+      "note" : "commentary reads བདག་ཉིད་འཚོད་ལ for root འཚོང་ལ (sell)",
+      "phrase" : null,
+      "v" : "1-8"
+   },
+   {
+      "line" : 239,
+      "note" : "stanza quoted inline; final བྱེད of pada 2 missing",
+      "phrase" : null,
+      "v" : "1-9"
+   },
+   {
+      "line" : 252,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-10"
+   },
+   {
+      "line" : 263,
+      "note" : "commentary quotes ཁྱོད་ཉིད for root ཁྱོད་རིང (explanation supports རིང)",
+      "phrase" : null,
+      "v" : "1-11"
+   },
+   {
+      "line" : 272,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-12"
+   },
+   {
+      "line" : 283,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-13"
+   },
+   {
+      "line" : 292,
+      "note" : "stanza quoted inline",
+      "phrase" : null,
+      "v" : "1-14"
+   },
+   {
+      "line" : 303,
+      "note" : "no shad between objection closer སྙམ་ན and the first pada, so cut is before སྙམ་ན",
+      "phrase" : null,
+      "v" : "1-15"
+   },
+   {
+      "line" : 314,
+      "note" : "stanza quoted inline; cut before commentator's དེ་ལ",
+      "phrase" : null,
+      "v" : "1-16"
+   },
+   {
+      "line" : 323,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-17"
+   },
+   {
+      "line" : 332,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-18"
+   },
+   {
+      "line" : 341,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-19"
+   },
+   {
+      "line" : 350,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-20"
+   },
+   {
+      "line" : 361,
+      "note" : "commentary ends བྲལ་བ་ཡིན where root has བྲལ་བ་མིན; pada 1 reads ཡིན་པ for ཡོད་མིན་ལ",
+      "phrase" : null,
+      "v" : "1-21"
+   },
+   {
+      "line" : 372,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-22"
+   },
+   {
+      "line" : 381,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-23"
+   },
+   {
+      "line" : 388,
+      "note" : "",
+      "phrase" : null,
+      "v" : "1-24"
+   },
+   {
+      "line" : 397,
+      "note" : "stanza quoted inline",
+      "phrase" : null,
+      "v" : "1-25"
+   },
+   {
+      "line" : 404,
+      "note" : "",
+      "phrase" : "བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་",
+      "v" : "1-a"
+   },
+   {
+      "line" : 408,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-1"
+   },
+   {
+      "line" : 417,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-2"
+   },
+   {
+      "line" : 428,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-3"
+   },
+   {
+      "line" : 442,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-4"
+   },
+   {
+      "line" : 451,
+      "note" : "stanza quoted inline",
+      "phrase" : null,
+      "v" : "2-5"
+   },
+   {
+      "line" : 460,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-6"
+   },
+   {
+      "line" : 467,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-7"
+   },
+   {
+      "line" : 474,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-8"
+   },
+   {
+      "line" : 483,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-9"
+   },
+   {
+      "line" : 494,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-10"
+   },
+   {
+      "line" : 501,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-11"
+   },
+   {
+      "line" : 510,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-12"
+   },
+   {
+      "line" : 517,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-13"
+   },
+   {
+      "line" : 526,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-14"
+   },
+   {
+      "line" : 537,
+      "note" : "stanza quoted inline",
+      "phrase" : null,
+      "v" : "2-15"
+   },
+   {
+      "line" : 546,
+      "note" : "stanza quoted inline",
+      "phrase" : null,
+      "v" : "2-16"
+   },
+   {
+      "line" : 559,
+      "note" : "stanza quoted inline; reads གྲངས (number) for root གྲང (cold)",
+      "phrase" : null,
+      "v" : "2-17"
+   },
+   {
+      "line" : 570,
+      "note" : "stanza quoted inline; no shad between the reply མེད་དེ and the first pada, so cut is before མེད་དེ",
+      "phrase" : null,
+      "v" : "2-18"
+   },
+   {
+      "line" : 581,
+      "note" : "stanza quoted inline",
+      "phrase" : null,
+      "v" : "2-19"
+   },
+   {
+      "line" : 590,
+      "note" : "stanza quoted inline; commentary reads བཞོན་པ (mount) for root གཞོན་པ (youth)",
+      "phrase" : null,
+      "v" : "2-20"
+   },
+   {
+      "line" : 599,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-21"
+   },
+   {
+      "line" : 615,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-22"
+   },
+   {
+      "line" : 624,
+      "note" : "commentary reads སྐྱེ་བོའི་སྡུག་བསྔལ for root སྐྱེ་བོས་སྡུག་བསྔལ",
+      "phrase" : null,
+      "v" : "2-23"
+   },
+   {
+      "line" : 633,
+      "note" : "commentary quotes ཐ་མལ for root ཐ་མར (explanation glosses མཆོག)",
+      "phrase" : null,
+      "v" : "2-24"
+   },
+   {
+      "line" : 642,
+      "note" : "",
+      "phrase" : null,
+      "v" : "2-25"
+   },
+   {
+      "line" : 719,
+      "note" : "commentary misspells བཞི་བརྒྱ་པ as བཞི་བརྒྱད",
+      "phrase" : "བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་",
+      "v" : "2-a"
+   }
 ]

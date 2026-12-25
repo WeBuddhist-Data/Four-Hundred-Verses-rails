@@ -8,7 +8,7 @@ our (%blk,@ids);
 for my $b (split(/\r?\n[ \t]*\r?\n/,$R)) {
   my @ls=grep { /\S/ && !/^\s*#/ } split(/\r?\n/,$b); next unless @ls && $ls[-1]=~/\^([0-9a]+-[0-9a]+)\s*$/; my $id=$1;
   s/\s*\^[\w-]+\s*$//, s/\s+$//, s/^\s+// for @ls; $blk{$id}=[@ls]; push @ids,$id }
-our %G=( 1=>[12,623,1,2], 2=>[624,998,3,4], 3=>[999,1444,5,6], 4=>[1445,1885,7,8], 5=>[1886,2346,9,10], 6=>[2347,2884,11,12], 7=>[2885,3419,13,14], 8=>[3420,scalar(@L),15,16] );
+our %G=( 1=>[12,720,1,2], 2=>[721,1141,3,4], 3=>[1142,1627,5,6], 4=>[1628,2102,7,8], 5=>[2103,2608,9,10], 6=>[2609,3222,11,12], 7=>[3223,3790,13,14], 8=>[3791,scalar(@L),15,16] );
 sub want { my $g=shift; my (undef,undef,@c)=@{$G{$g}}; my %c=map {($_=>1)} @c; my @w=grep { /^(\d+)-/ && $c{$1} } @ids; unshift @w,'0-1' if $g==1; push @w,'a-1' if $g==8; @w }
 # position of a unit: (line, column); dies with a message on a bad one
 sub pos_of { my $u=shift; my $n=$u->{line}; die "no line\n" unless $n && $n<=@L; (my $l=$L[$n-1])=~s/\xa0/ /g; die "line $n is blank\n" unless $l=~/\S/; my $col=0;

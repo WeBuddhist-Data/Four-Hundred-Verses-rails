@@ -1,54 +1,314 @@
 [
-{"v":"7-1","line":1448,"phrase":null,"note":""},
-{"v":"7-2","line":1457,"phrase":null,"note":""},
-{"v":"7-3","line":1464,"phrase":null,"note":""},
-{"v":"7-4","line":1471,"phrase":null,"note":""},
-{"v":"7-5","line":1493,"phrase":null,"note":""},
-{"v":"7-6","line":1502,"phrase":"ཕལ་མོ་ཆེན་མི་རྣམས་ནི། །","note":"root quoted as running text inside the prose line, after the objection"},
-{"v":"7-7","line":1506,"phrase":null,"note":""},
-{"v":"7-8","line":1513,"phrase":null,"note":""},
-{"v":"7-9","line":1520,"phrase":null,"note":""},
-{"v":"7-10","line":1529,"phrase":null,"note":""},
-{"v":"7-11","line":1536,"phrase":null,"note":""},
-{"v":"7-12","line":1543,"phrase":null,"note":""},
-{"v":"7-13","line":1550,"phrase":"འདས་ལ་བདེ་བ་ཡོད་མིན་ཞིང་།","note":"root quoted as running text; line 3 reads དབྱུང་བ་ལ་འགྲོ་ཉིད་དེ (root ད་བྱུང་བའང་འགྲོ་ཉིད་དེ), line 4 ཁྱོད་ཀྱི་ང་ལ (root ངལ)"},
-{"v":"7-14","line":1554,"phrase":null,"note":""},
-{"v":"7-15","line":1561,"phrase":null,"note":""},
-{"v":"7-16","line":1570,"phrase":null,"note":""},
-{"v":"7-17","line":1577,"phrase":null,"note":""},
-{"v":"7-18","line":1586,"phrase":null,"note":""},
-{"v":"7-19","line":1593,"phrase":null,"note":""},
-{"v":"7-20","line":1600,"phrase":null,"note":""},
-{"v":"7-21","line":1611,"phrase":null,"note":"commentary reads བཀའ་ལུས for root བཀའ་ལུང"},
-{"v":"7-22","line":1618,"phrase":null,"note":""},
-{"v":"7-23","line":1625,"phrase":null,"note":""},
-{"v":"7-24","line":1634,"phrase":"གང་གིས་འགྲོ་བར་འཁྲུལ་འཁོར་གྱི་","note":"not set out as verse lines; quoted loosely in running prose after a short lead-in; སྐྱེས་བུ་ཆེས for root དེ་དག་ཆེས"},
-{"v":"7-25","line":1638,"phrase":null,"note":""},
-{"v":"7-a","line":1645,"phrase":"བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱ་བ་ལས།","note":""},
-{"v":"8-1","line":1649,"phrase":null,"note":""},
-{"v":"8-2","line":1658,"phrase":null,"note":"line 4 reads དེ་ཕྱིར་འབད་པ་དོན་མེད་དོ (root འདོད་པ་དོན་མེད་པའོ); སྔར for སྡང"},
-{"v":"8-3","line":1667,"phrase":null,"note":"line 3 reads ཡང་དག་དོན་དེ་རྟོག་པ (root དོན་དང་རྟོག་པ)"},
-{"v":"8-4","line":1676,"phrase":null,"note":""},
-{"v":"8-5","line":1685,"phrase":null,"note":"ཆུང་ངུའི for root ཆུང་ངུ"},
-{"v":"8-6","line":1698,"phrase":null,"note":""},
-{"v":"8-7","line":1707,"phrase":null,"note":""},
-{"v":"8-8","line":1716,"phrase":null,"note":"line 1 reads གང་དག་འཇིག་རྟེན (root གང་ལས)"},
-{"v":"8-9","line":1735,"phrase":null,"note":"line 2 reads འཇིག་པ (root འཇིགས་པ)"},
-{"v":"8-10","line":1742,"phrase":null,"note":""},
-{"v":"8-11","line":1751,"phrase":null,"note":""},
-{"v":"8-12","line":1758,"phrase":null,"note":""},
-{"v":"8-13","line":1765,"phrase":null,"note":""},
-{"v":"8-14","line":1774,"phrase":null,"note":""},
-{"v":"8-15","line":1781,"phrase":null,"note":""},
-{"v":"8-16","line":1794,"phrase":null,"note":""},
-{"v":"8-17","line":1808,"phrase":null,"note":""},
-{"v":"8-18","line":1817,"phrase":null,"note":""},
-{"v":"8-19","line":1824,"phrase":null,"note":""},
-{"v":"8-20","line":1835,"phrase":null,"note":""},
-{"v":"8-21","line":1844,"phrase":null,"note":""},
-{"v":"8-22","line":1851,"phrase":"དེ་ཉིད་ཤེས་པས་གལ་ཏེ་འདིར། །","note":"root quoted as running text after དང་པོ།"},
-{"v":"8-23","line":1859,"phrase":null,"note":""},
-{"v":"8-24","line":1868,"phrase":null,"note":""},
-{"v":"8-25","line":1875,"phrase":"ཇི་ལྟར་ས་བོན་མཐའ་མཐོང་ཞིང་།","note":"root quoted as running text after the objection; མཚད་ཕྱིར for root མ་ཚང་ཕྱིར"},
-{"v":"8-a","line":1885,"phrase":"བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱ་པ་ལས","note":""}
+   {
+      "line" : 1630,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-1"
+   },
+   {
+      "line" : 1639,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-2"
+   },
+   {
+      "line" : 1646,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-3"
+   },
+   {
+      "line" : 1653,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-4"
+   },
+   {
+      "line" : 1675,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-5"
+   },
+   {
+      "line" : 1686,
+      "note" : "root quoted as running text inside the prose line, after the objection",
+      "phrase" : null,
+      "v" : "7-6"
+   },
+   {
+      "line" : 1695,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-7"
+   },
+   {
+      "line" : 1702,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-8"
+   },
+   {
+      "line" : 1709,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-9"
+   },
+   {
+      "line" : 1718,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-10"
+   },
+   {
+      "line" : 1725,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-11"
+   },
+   {
+      "line" : 1732,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-12"
+   },
+   {
+      "line" : 1741,
+      "note" : "root quoted as running text; line 3 reads དབྱུང་བ་ལ་འགྲོ་ཉིད་དེ (root ད་བྱུང་བའང་འགྲོ་ཉིད་དེ), line 4 ཁྱོད་ཀྱི་ང་ལ (root ངལ)",
+      "phrase" : null,
+      "v" : "7-13"
+   },
+   {
+      "line" : 1750,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-14"
+   },
+   {
+      "line" : 1757,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-15"
+   },
+   {
+      "line" : 1766,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-16"
+   },
+   {
+      "line" : 1773,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-17"
+   },
+   {
+      "line" : 1782,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-18"
+   },
+   {
+      "line" : 1789,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-19"
+   },
+   {
+      "line" : 1796,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-20"
+   },
+   {
+      "line" : 1807,
+      "note" : "commentary reads བཀའ་ལུས for root བཀའ་ལུང",
+      "phrase" : null,
+      "v" : "7-21"
+   },
+   {
+      "line" : 1814,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-22"
+   },
+   {
+      "line" : 1821,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-23"
+   },
+   {
+      "line" : 1832,
+      "note" : "not set out as verse lines; quoted loosely in running prose after a short lead-in; སྐྱེས་བུ་ཆེས for root དེ་དག་ཆེས",
+      "phrase" : null,
+      "v" : "7-24"
+   },
+   {
+      "line" : 1840,
+      "note" : "",
+      "phrase" : null,
+      "v" : "7-25"
+   },
+   {
+      "line" : 1847,
+      "note" : "",
+      "phrase" : "བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་",
+      "v" : "7-a"
+   },
+   {
+      "line" : 1851,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-1"
+   },
+   {
+      "line" : 1860,
+      "note" : "line 4 reads དེ་ཕྱིར་འབད་པ་དོན་མེད་དོ (root འདོད་པ་དོན་མེད་པའོ); སྔར for སྡང",
+      "phrase" : null,
+      "v" : "8-2"
+   },
+   {
+      "line" : 1869,
+      "note" : "line 3 reads ཡང་དག་དོན་དེ་རྟོག་པ (root དོན་དང་རྟོག་པ)",
+      "phrase" : null,
+      "v" : "8-3"
+   },
+   {
+      "line" : 1878,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-4"
+   },
+   {
+      "line" : 1887,
+      "note" : "ཆུང་ངུའི for root ཆུང་ངུ",
+      "phrase" : null,
+      "v" : "8-5"
+   },
+   {
+      "line" : 1900,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-6"
+   },
+   {
+      "line" : 1909,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-7"
+   },
+   {
+      "line" : 1918,
+      "note" : "line 1 reads གང་དག་འཇིག་རྟེན (root གང་ལས)",
+      "phrase" : null,
+      "v" : "8-8"
+   },
+   {
+      "line" : 1937,
+      "note" : "line 2 reads འཇིག་པ (root འཇིགས་པ)",
+      "phrase" : null,
+      "v" : "8-9"
+   },
+   {
+      "line" : 1944,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-10"
+   },
+   {
+      "line" : 1953,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-11"
+   },
+   {
+      "line" : 1960,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-12"
+   },
+   {
+      "line" : 1967,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-13"
+   },
+   {
+      "line" : 1976,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-14"
+   },
+   {
+      "line" : 1983,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-15"
+   },
+   {
+      "line" : 1996,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-16"
+   },
+   {
+      "line" : 2010,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-17"
+   },
+   {
+      "line" : 2019,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-18"
+   },
+   {
+      "line" : 2026,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-19"
+   },
+   {
+      "line" : 2037,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-20"
+   },
+   {
+      "line" : 2046,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-21"
+   },
+   {
+      "line" : 2055,
+      "note" : "root quoted as running text after དང་པོ།",
+      "phrase" : null,
+      "v" : "8-22"
+   },
+   {
+      "line" : 2068,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-23"
+   },
+   {
+      "line" : 2077,
+      "note" : "",
+      "phrase" : null,
+      "v" : "8-24"
+   },
+   {
+      "line" : 2086,
+      "note" : "root quoted as running text after the objection; མཚད་ཕྱིར for root མ་ཚང་ཕྱིར",
+      "phrase" : null,
+      "v" : "8-25"
+   },
+   {
+      "line" : 2101,
+      "note" : "",
+      "phrase" : "བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་",
+      "v" : "8-a"
+   }
 ]

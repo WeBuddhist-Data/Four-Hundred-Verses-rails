@@ -1,54 +1,314 @@
 [
-{"v":"13-1","line":2890,"phrase":"གཟུགས་མཐོང་ཚེ་ན་བུམ་པ་ནི།","note":""},
-{"v":"13-2","line":2904,"phrase":null,"note":""},
-{"v":"13-3","line":2911,"phrase":null,"note":""},
-{"v":"13-4","line":2918,"phrase":null,"note":""},
-{"v":"13-5","line":2925,"phrase":null,"note":""},
-{"v":"13-6","line":2932,"phrase":null,"note":"line 4 reads ཡོད་ངེས་མ་ཡིན (root ཡོད་པ་མ་ཡིན)"},
-{"v":"13-7","line":2941,"phrase":null,"note":""},
-{"v":"13-8","line":2948,"phrase":null,"note":"commentary (line 2955) says the root line གལ་ཏེ་དེ་ལྟར་འགྱུར་ན་ནི is a commentary connective that slipped into the root"},
-{"v":"13-9","line":2957,"phrase":"ས་ནི་བསྟན་ཞེས་བྱ་བར་མཐོང་།","note":"quoted inline; བསྟན (root བརྟན)"},
-{"v":"13-10","line":2961,"phrase":null,"note":""},
-{"v":"13-11","line":2972,"phrase":null,"note":"རྣ 'ear' (root སྣ 'nose'); line 3 ལས་རྣམས་ནི (root ལས་རྣམ་སྨིན)"},
-{"v":"13-12","line":2995,"phrase":"རྐྱེན་མཚང་ཕྱིར་ཤེས་པ་ནི།","note":"quoted inline; མཚང (root མ་ཚང)"},
-{"v":"13-13","line":2999,"phrase":null,"note":""},
-{"v":"13-14","line":3006,"phrase":null,"note":""},
-{"v":"13-15","line":3013,"phrase":null,"note":"line 4 ཉེ་རིང་བསྒྲིབས་པའང་མེད (root རིང་མེད་བསྒྲིབས་པའང་མེད)"},
-{"v":"13-16","line":3020,"phrase":null,"note":""},
-{"v":"13-17","line":3029,"phrase":null,"note":"ལྷ (root ལྟ)"},
-{"v":"13-18","line":3038,"phrase":"གལ་ཏེ་སྨྲ་ཞིང་སྒྲ་འདོན།","note":"quoted inline; འདོན (root འགྲོ)"},
-{"v":"13-19","line":3040,"phrase":null,"note":"རིང་བུ (root རེང་བུ)"},
-{"v":"13-20","line":3049,"phrase":null,"note":""},
-{"v":"13-21","line":3075,"phrase":null,"note":"line 3 དེ་ལྟ་ཡིན་ན་རྟོག་འདི་ནི (root དེ་ལྟ་ཡིན་དང་སྲོག་འདི་ནི); the gloss on line 3082 follows the root reading"},
-{"v":"13-22","line":3084,"phrase":null,"note":""},
-{"v":"13-23","line":3091,"phrase":null,"note":""},
-{"v":"13-24","line":3102,"phrase":null,"note":""},
-{"v":"13-25","line":3118,"phrase":null,"note":"ཁུག་སྣ (root ཁུག་རྣ)"},
-{"v":"13-a","line":3167,"phrase":"བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱ་པ་ལས།","note":""},
-{"v":"14-1","line":3171,"phrase":null,"note":""},
-{"v":"14-2","line":3180,"phrase":null,"note":""},
-{"v":"14-3","line":3197,"phrase":null,"note":""},
-{"v":"14-4","line":3213,"phrase":null,"note":""},
-{"v":"14-5","line":3222,"phrase":null,"note":"གཟུངས (root གཟུགས)"},
-{"v":"14-6","line":3231,"phrase":null,"note":""},
-{"v":"14-7","line":3242,"phrase":null,"note":""},
-{"v":"14-8","line":3251,"phrase":null,"note":""},
-{"v":"14-9","line":3258,"phrase":null,"note":""},
-{"v":"14-10","line":3265,"phrase":null,"note":""},
-{"v":"14-11","line":3270,"phrase":"གཉིས་པ་རོ་སོགས་དག་ལས་གཟུགས་གཞན་ཞིང་།","note":"first root line is run on after the lead-in གཉིས་པ་ with no shad, so the cut is before གཉིས་པ་ (that lead-in falls below the verse)"},
-{"v":"14-12","line":3281,"phrase":null,"note":""},
-{"v":"14-13","line":3288,"phrase":null,"note":""},
-{"v":"14-14","line":3295,"phrase":null,"note":""},
-{"v":"14-15","line":3302,"phrase":null,"note":""},
-{"v":"14-16","line":3309,"phrase":null,"note":""},
-{"v":"14-17","line":3318,"phrase":null,"note":""},
-{"v":"14-18","line":3327,"phrase":null,"note":""},
-{"v":"14-19","line":3336,"phrase":null,"note":"བརྟགས 'examined' (root བཏགས 'imputed')"},
-{"v":"14-20","line":3351,"phrase":null,"note":""},
-{"v":"14-21","line":3360,"phrase":null,"note":""},
-{"v":"14-22","line":3376,"phrase":null,"note":""},
-{"v":"14-23","line":3387,"phrase":null,"note":""},
-{"v":"14-24","line":3400,"phrase":null,"note":"line 4 འཕགས་ལ་མ་འདུས་པ 'not comprised in the noble ones' (root འཕགས་ལམ་འདུས་པ 'comprised in the noble path'); the gloss on line 3405 follows the negated reading"},
-{"v":"14-25","line":3405,"phrase":"དེ་ཉིད་ཀྱི་ཕྱིར་རྣམ་པར་ཤེས་པ་","note":"first half of the stanza is run on from a prose lead-in with no shad, so the cut is after གཉིས་པ།, before the lead-in sentence; second half is on line 3407"},
-{"v":"14-a","line":3419,"phrase":"བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱ་པ་ཞེས་བྱ་བ་ལས།","note":"commentary says རབ་ཏུ་བྱེད་པ་བཞི་པ 'fourth chapter' (root བཅུ་བཞི་པ 'fourteenth')"}
+   {
+      "line" : 3229,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-1"
+   },
+   {
+      "line" : 3248,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-2"
+   },
+   {
+      "line" : 3255,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-3"
+   },
+   {
+      "line" : 3262,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-4"
+   },
+   {
+      "line" : 3269,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-5"
+   },
+   {
+      "line" : 3276,
+      "note" : "line 4 reads ཡོད་ངེས་མ་ཡིན (root ཡོད་པ་མ་ཡིན)",
+      "phrase" : null,
+      "v" : "13-6"
+   },
+   {
+      "line" : 3285,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-7"
+   },
+   {
+      "line" : 3292,
+      "note" : "commentary (line 3298) says the root line གལ་ཏེ་དེ་ལྟར་འགྱུར་ན་ནི is a commentary connective that slipped into the root",
+      "phrase" : null,
+      "v" : "13-8"
+   },
+   {
+      "line" : 3302,
+      "note" : "quoted inline; བསྟན (root བརྟན)",
+      "phrase" : null,
+      "v" : "13-9"
+   },
+   {
+      "line" : 3311,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-10"
+   },
+   {
+      "line" : 3322,
+      "note" : "རྣ 'ear' (root སྣ 'nose'); line 3 ལས་རྣམས་ནི (root ལས་རྣམ་སྨིན)",
+      "phrase" : null,
+      "v" : "13-11"
+   },
+   {
+      "line" : 3347,
+      "note" : "quoted inline; མཚང (root མ་ཚང)",
+      "phrase" : null,
+      "v" : "13-12"
+   },
+   {
+      "line" : 3356,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-13"
+   },
+   {
+      "line" : 3363,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-14"
+   },
+   {
+      "line" : 3370,
+      "note" : "line 4 ཉེ་རིང་བསྒྲིབས་པའང་མེད (root རིང་མེད་བསྒྲིབས་པའང་མེད)",
+      "phrase" : null,
+      "v" : "13-15"
+   },
+   {
+      "line" : 3377,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-16"
+   },
+   {
+      "line" : 3386,
+      "note" : "ལྷ (root ལྟ)",
+      "phrase" : null,
+      "v" : "13-17"
+   },
+   {
+      "line" : 3397,
+      "note" : "quoted inline; འདོན (root འགྲོ)",
+      "phrase" : null,
+      "v" : "13-18"
+   },
+   {
+      "line" : 3404,
+      "note" : "རིང་བུ (root རེང་བུ)",
+      "phrase" : null,
+      "v" : "13-19"
+   },
+   {
+      "line" : 3413,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-20"
+   },
+   {
+      "line" : 3439,
+      "note" : "line 3 དེ་ལྟ་ཡིན་ན་རྟོག་འདི་ནི (root དེ་ལྟ་ཡིན་དང་སྲོག་འདི་ནི); the gloss on line 3446 follows the root reading",
+      "phrase" : null,
+      "v" : "13-21"
+   },
+   {
+      "line" : 3448,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-22"
+   },
+   {
+      "line" : 3455,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-23"
+   },
+   {
+      "line" : 3466,
+      "note" : "",
+      "phrase" : null,
+      "v" : "13-24"
+   },
+   {
+      "line" : 3482,
+      "note" : "ཁུག་སྣ (root ཁུག་རྣ)",
+      "phrase" : null,
+      "v" : "13-25"
+   },
+   {
+      "line" : 3531,
+      "note" : "",
+      "phrase" : "བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་",
+      "v" : "13-a"
+   },
+   {
+      "line" : 3535,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-1"
+   },
+   {
+      "line" : 3544,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-2"
+   },
+   {
+      "line" : 3561,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-3"
+   },
+   {
+      "line" : 3577,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-4"
+   },
+   {
+      "line" : 3586,
+      "note" : "གཟུངས (root གཟུགས)",
+      "phrase" : null,
+      "v" : "14-5"
+   },
+   {
+      "line" : 3595,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-6"
+   },
+   {
+      "line" : 3606,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-7"
+   },
+   {
+      "line" : 3615,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-8"
+   },
+   {
+      "line" : 3622,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-9"
+   },
+   {
+      "line" : 3629,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-10"
+   },
+   {
+      "line" : 3636,
+      "note" : "first root line is run on after the lead-in གཉིས་པ་ with no shad, so the cut is before གཉིས་པ་ (that lead-in falls below the verse)",
+      "phrase" : null,
+      "v" : "14-11"
+   },
+   {
+      "line" : 3647,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-12"
+   },
+   {
+      "line" : 3654,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-13"
+   },
+   {
+      "line" : 3661,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-14"
+   },
+   {
+      "line" : 3668,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-15"
+   },
+   {
+      "line" : 3675,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-16"
+   },
+   {
+      "line" : 3684,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-17"
+   },
+   {
+      "line" : 3693,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-18"
+   },
+   {
+      "line" : 3702,
+      "note" : "བརྟགས 'examined' (root བཏགས 'imputed')",
+      "phrase" : null,
+      "v" : "14-19"
+   },
+   {
+      "line" : 3717,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-20"
+   },
+   {
+      "line" : 3726,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-21"
+   },
+   {
+      "line" : 3742,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-22"
+   },
+   {
+      "line" : 3753,
+      "note" : "",
+      "phrase" : null,
+      "v" : "14-23"
+   },
+   {
+      "line" : 3766,
+      "note" : "line 4 འཕགས་ལ་མ་འདུས་པ 'not comprised in the noble ones' (root འཕགས་ལམ་འདུས་པ 'comprised in the noble path'); the gloss on line 3771 follows the negated reading",
+      "phrase" : null,
+      "v" : "14-24"
+   },
+   {
+      "line" : 3771,
+      "note" : "first half of the stanza is run on from a prose lead-in with no shad, so the cut is after གཉིས་པ།, before the lead-in sentence; second half is on line 3774",
+      "phrase" : "དེ་ཉིད་ཀྱི་ཕྱིར་རྣམ་པར་ཤེས་པ་དངོས་པོའི་ར",
+      "v" : "14-25"
+   },
+   {
+      "line" : 3789,
+      "note" : "commentary says རབ་ཏུ་བྱེད་པ་བཞི་པ 'fourth chapter' (root བཅུ་བཞི་པ 'fourteenth')",
+      "phrase" : "བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་",
+      "v" : "14-a"
+   }
 ]
