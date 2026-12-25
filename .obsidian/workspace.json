@@ -185,8 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -202,7 +201,7 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "6a112378c26ebb63",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
     "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transcluded.md",
     "0-INBOX/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།-transcluded.md",
