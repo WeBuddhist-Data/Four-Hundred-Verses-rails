@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "16de68e3033a7465",
+        "id": "211128bcff5652ca",
         "type": "tabs",
         "children": [
           {
-            "id": "7a988603704b3f92",
+            "id": "a56dac1b44b0d26b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
+                "file": "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transcluded.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transcluded"
+              "title": "བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transcluded"
             }
           }
         ]
@@ -203,25 +203,31 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "7a988603704b3f92",
+  "active": "a56dac1b44b0d26b",
   "lastOpenFiles": [
-    "0-INBOX/temp/TX-redmda/wzIToOXf",
-    "0-INBOX/temp/TX-redmda/211n0CEw",
-    "0-INBOX/temp/TX-redmda/score.pl",
-    "0-INBOX/temp/TX-redmda/build.pl",
-    "0-INBOX/temp/TX-redmda/check.pl",
-    "0-INBOX/temp/TX-redmda/setup.pl",
-    "0-INBOX/temp/TX-redmda/common.pl",
-    "0-INBOX/temp/TX-redmda/source-snapshot.md",
-    "0-INBOX/temp/TX-redmda",
+    "0-INBOX/temp/TOC-tshul-khrims/out_1.txt",
+    "0-INBOX/temp/TOC-tshul-khrims/out_1.txt.tmp.9564.8d2ba5d176f3",
+    "0-INBOX/temp/TOC-tshul-khrims/out_8.txt",
+    "0-INBOX/temp/TOC-tshul-khrims/out_8.txt.tmp.9564.a4fec9ae5145",
+    "0-INBOX/temp/TOC-tshul-khrims/JbxAqjWG",
+    "0-INBOX/temp/TOC-tshul-khrims/out_2.txt",
+    "0-INBOX/temp/TOC-tshul-khrims/check_5.pl",
+    "0-INBOX/temp/TOC-tshul-khrims/out_5.txt",
+    "0-INBOX/temp/TOC-tshul-khrims/wiN1qw51",
+    "0-INBOX/temp/TOC-tshul-khrims/out_6.txt",
+    "0-INBOX/temp/TOC-tshul-khrims/out_6.txt.tmp.9564.7d0db8c6603e",
+    "0-INBOX/temp/TOC-tshul-khrims/BRIEF.md",
+    "0-INBOX/temp/TOC-tshul-khrims/source-snapshot.md",
     "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རེད་མདའ་བ.md",
     "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transclusion-notes.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transcluded.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/རྩ་བ། བཞི་བརྒྱ་པ། རེད་མདའ་བའི་ཚིགས་བཅད་ཕྱེད།.md",
+    "0-INBOX/temp/TX-redmda/BRIEF.md",
+    "0-INBOX/temp/TX-redmda/source-snapshot.md",
     "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རྒྱལ་ཚབ་རྗེ.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
-    "0-INBOX/temp/TOC-red-mda-ba/ord.pl",
-    "0-INBOX/temp/TOC-red-mda-ba/check.pl",
     "0-INBOX/temp/TOC-red-mda-ba/tree-with-anchors.md",
-    "0-INBOX/temp/TOC-red-mda-ba/assemble.pl",
     "0-INBOX/temp/TOC-red-mda-ba/BRIEF.md",
     "0-INBOX/temp/TOC-red-mda-ba/source-snapshot.md",
     "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transclusion-notes.md",
@@ -234,12 +240,6 @@
     "conflict-files-obsidian-git.md",
     "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།-transcluded.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
-    "0-INBOX/temp/SEG-zla/snapshot-before.md",
-    "0-INBOX/temp/SEG-zla/before.md",
-    "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།-transclusion-notes.md",
-    "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/རྩ་བ། བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པའི་ཚིགས་བཅད་ཕྱེད།.md",
-    "0-INBOX/temp/TX-zla/BRIEF.md",
-    "0-INBOX/temp/TX-zla/source-snapshot.md",
-    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_ཟླ་བ་གྲགས་པ.md"
+    "0-INBOX/temp/SEG-zla/snapshot-before.md"
   ]
 }
