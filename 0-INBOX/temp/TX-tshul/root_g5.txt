@@ -1,0 +1,254 @@
+9-1	1	ཐམས་ཅད་འབྲས་བུའི་དོན་སྐྱེ་བ། །	first4-syllables on lines 1891
+9-1	2	དེས་ན་རྟག་ཡོད་མིན་དེའི་ཕྱིར། །	first4-syllables on lines 1892
+9-1	3	ཐུབ་པ་མ་གཏོགས་ཇི་ལྟའི་དངོས། །	first4-syllables on lines 1893
+9-1	4	དེ་བཞིན་གཤེགས་པ་ཡོད་མ་ཡིན། །	first4-syllables on lines 1894 1898 1920
+
+9-2	1	གང་ཞིག་གང་ན་ནམ་དུ་ཡང་། །	first4-syllables on lines 1915
+9-2	2	མ་བརྟེན་པར་ནི་ཡོད་ཉིད་མེད། །	first4-syllables on lines 1920
+9-2	3	དེས་ན་ནམ་ཡང་གང་ཞིག་ཏུའང་། །	first4-syllables on lines 1917 1920
+9-2	4	རྟག་པ་འགའ་ཡང་ཡོད་མ་ཡིན། །	first4-syllables on lines 1918 1920
+
+9-3	1	རྒྱུ་མེད་པར་ནི་དངོས་པོ་མེད། །	first4-syllables on lines 1924 1929
+9-3	2	རྒྱུ་ལྡན་རྟག་པ་ཡོད་མིན་པ། །	first4-syllables on lines 1925
+9-3	3	དེས་ན་རྒྱུ་མེད་ལས་གྲུབ་ནི། །	first4-syllables on lines 1926
+9-3	4	དེ་ཉིད་མཁྱེན་པས་གྲུབ་མིན་གསུངས། །	first4-syllables on lines 1927 1929
+
+9-4	1	མི་རྟག་བྱས་པར་མཐོང་གྱུར་ནས། །	first4-syllables on lines 1934
+9-4	2	མ་བྱས་གལ་ཏེ་རྟག་ན་ནི། །	first4-syllables on lines 1935
+9-4	3	བྱས་ལ་ཡོད་པ་ཉིད་མཐོང་ནས། །	first4-syllables on lines 1936
+9-4	4	རྟག་པ་ཡོད་ཉིད་མིན་པར་འགྱུར། །	first4-syllables on lines 1938
+
+9-5	1	མཁའ་ལ་སོགས་རྣམས་རྟག་གོ་ཞེས། །	first4-syllables on lines 1942
+9-5	2	སོ་སོའི་སྐྱེ་བོ་དག་གིས་རྟོག །	first4-syllables on lines 1943 1947
+9-5	3	མཁས་པ་རྣམས་ཀྱིས་དེ་དག་ལ། །	first4-syllables on lines 1944 1947
+9-5	4	འཇིག་རྟེན་པས་ཀྱང་དོན་མ་མཐོང་། །	first4-syllables on lines 1945 1947
+
+9-6	1	ཕྱོགས་ཞེས་བྱ་བ་ཕྱོགས་ཅན་ནི། །	first4-syllables on lines 1950 1956
+9-6	2	ཀུན་ལ་གནས་པ་མ་ཡིན་ཏེ། །	first4-syllables on lines 1951 1956
+9-6	3	དེ་ཕྱིར་ཕྱོགས་ཅན་ལ་ཕྱོགས་ནི། །	
+9-6	4	གཞན་ཡང་ཤིན་ཏུ་གསལ་བར་ཡོད། །	first4-syllables on lines 1954 1956
+
+9-7	1	གང་ཞིག་ཡོད་ན་དངོས་པོ་ལ། །	first4-syllables on lines 1896 1964
+9-7	2	འཇུག་དང་ལྡོག་པའང་དམིགས་པར་འགྱུར། །	first4-syllables on lines 1965
+9-7	3	དེ་ནི་གཞན་གྱི་དབང་འགྱུར་ཏེ། །	first4-syllables on lines 2024
+9-7	4	དེས་ན་འབྲས་བུར་ཡང་འགྱུར་རོ། །	first4-syllables on lines 1967
+
+9-8	1	འབྲས་བུ་མེད་པར་རྒྱུ་ལ་ནི། །	first4-syllables on lines 1980 1985
+9-8	2	རྒྱུ་ཉིད་ཡོད་པ་མ་ཡིན་ཏེ། །	first4-syllables on lines 1981
+9-8	3	དེ་ཡི་ཕྱིར་ན་རྒྱུ་རྣམས་ཀུན། །	first4-syllables on lines 1982
+9-8	4	འབྲས་བུ་ཉིད་དུ་ཐལ་བར་འགྱུར། །	first4-syllables on lines 1971 1976 1983 1985
+
+9-9	1	རྒྱུ་ནི་རྣམ་པར་འགྱུར་བ་ན། །	first4-syllables on lines 1987
+9-9	2	གཞན་གྱི་རྒྱུ་རུ་འགྱུར་བ་སྟེ། །	first4-syllables on lines 1992
+9-9	3	གང་ལ་རྣམ་པར་འགྱུར་ཡོད་པ། །	first4-syllables on lines 1989
+9-9	4	དེ་ནི་རྟག་ཅེས་བྱར་ཡོད་མིན། །	first4-syllables on lines 1990 1992
+
+9-10	1	རྟག་པ་གང་གི་རྒྱུ་ཡིན་པའི། །	first4-syllables on lines 1994
+9-10	2	དངོས་དེ་མ་བྱུང་བ་ལས་སྐྱེ། །	
+9-10	3	རང་ཉིད་འབྱུང་བར་གྱུར་དེ་ལ། །	first4-syllables on lines 1996
+9-10	4	རྒྱུ་ནི་ལོག་པར་འགྱུར་བ་སྟེ། །	first4-syllables on lines 1997 1999
+
+9-11	1	དངོས་པོ་རྟག་པ་ལས་སྐྱེས་པ། །	first4-syllables on lines 1920 2001 2010 2061 2123 2324
+9-11	2	ཅི་ལྟ་བུར་ན་མི་རྟག་འགྱུར། །	first4-syllables on lines 2002
+9-11	3	ནམ་ཡང་རྒྱུ་དང་འབྲས་བུ་གཉིས། །	first4-syllables on lines 2003
+9-11	4	མཚན་ཉིད་མི་མཐུན་མཐོང་མ་ཡིན། །	first4-syllables on lines 2004 2006
+
+9-12	1	གང་གི་ཕྱོགས་འགའ་རྒྱུ་ཡིན་ཞིང་། །	first4-syllables on lines 2008 2010
+9-12	2	ཕྱོགས་འགའ་རྒྱུ་མ་ཡིན་དེས་ན། །	first4-syllables on lines 2008 2010
+9-12	3	དེ་ནི་སྣ་ཚོགས་འགྱུར་ན་ཀོ། །	first4-syllables on lines 2008
+9-12	4	སྣ་ཚོགས་རྟག་པར་མི་རིགས་སོ། །	first4-syllables on lines 2008
+
+9-13	1	རྒྱུ་ཡི་ཟླུམ་པོ་གང་ཡིན་པ། །	
+9-13	2	དེ་ནི་འབྲས་བུ་ལ་ཡོད་མིན། །	first4-syllables on lines 2017 2055
+9-13	3	དེས་ན་བདག་ཉིད་ཀུན་སྦྱོར་བ། །	first4-syllables on lines 2018
+9-13	4	རྡུལ་ཕྲན་རྣམས་ལ་མི་འཐད་དོ། །	first4-syllables on lines 2019 2021
+
+9-14	1	རྡུལ་ཕྲན་གཅིག་གི་གནས་གང་ཡིན། །	first4-syllables on lines 2023
+9-14	2	དེ་ནི་གཞན་གྱི་ཡང་མི་འདོད། །	first4-syllables on lines 2024
+9-14	3	དེ་ཕྱིར་རྒྱུ་དང་འབྲས་བུ་གཉིས། །	first4-syllables on lines 2025
+9-14	4	བོང་ཚོད་མཉམ་པར་འདོད་མ་ཡིན། །	first4-syllables on lines 2026 2028
+
+9-15	1	གང་ལ་ཤར་གྱི་ཕྱོགས་ཡོད་པ། །	first4-syllables on lines 2032 2037
+9-15	2	དེ་ལ་ཤར་གྱི་ཆ་ཡང་ཡོད། །	first4-syllables on lines 2033
+9-15	3	གང་གི་རྡུལ་ལ་ཕྱོགས་ཡོད་ན། །	
+9-15	4	དེས་རྡུལ་རྡུལ་ཕྲན་མིན་པར་བསྙད། །	first4-syllables on lines 2035
+
+9-16	1	མདུན་གྱིས་ལེན་ཅིང་རྒྱབ་ཀྱིས་ནི། །	first4-syllables on lines 2039
+9-16	2	གཏོང་བར་གྱུར་ན་དེ་དག་གཉིས། །	
+9-16	3	གང་ལ་ཡོད་པ་མ་ཡིན་པ། །	first4-syllables on lines 2041 2044
+9-16	4	དེ་ནི་འགྲོ་པོར་ཡང་མི་འགྱུར། །	
+
+9-17	1	གང་ལ་དང་པོ་ཡོད་མིན་ཞིང་། །	first4-syllables on lines 2048 2053
+9-17	2	གང་ཞིག་ལ་དཀྱིལ་ཡོད་མིན་ལ། །	first4-syllables on lines 2049
+9-17	3	གང་ལ་ཐ་མ་ཡོད་མིན་པ། །	first4-syllables on lines 2050
+9-17	4	མངོན་མེད་དེ་ནི་གང་གིས་མཐོང་། །	first4-syllables on lines 2051
+
+9-18	1	འབྲས་བུ་ཡིས་ནི་རྒྱུ་བཤིག་པ། །	first4-syllables on lines 2055
+9-18	2	དེས་ན་རྒྱུ་ནི་རྟག་མ་ཡིན། །	first4-syllables on lines 2055
+9-18	3	ཡང་ན་གང་ན་རྒྱུ་ཡོད་པ། །	first4-syllables on lines 2055
+9-18	4	དེ་ན་འབྲས་བུ་ཡོད་མ་ཡིན། །	
+
+9-19	1	ཐོགས་ལྡན་དངོས་པོ་རྟག་པ་ནི། །	
+9-19	2	གང་དུ་འང་སྣང་བ་མ་ཡིན་ཏེ། །	
+9-19	3	དེས་ན་ནམ་ཡང་སངས་རྒྱས་རྣམས། །	first4-syllables on lines 1917 1920
+9-19	4	རྡུལ་ཕྲན་རྟག་པ་ཉིད་མི་གསུང་། །	first4-syllables on lines 1922 2008 2046 2053 2061 2067 2069
+
+9-20	1	འཆིང་དང་བཅིངས་དང་ཐབས་ལས་གཞན། །	
+9-20	2	ཐར་པ་གལ་ཏེ་ཡོད་ན་ནི། །	first4-syllables on lines 2072
+9-20	3	དེ་ལས་ཅི་ཡང་མི་སྐྱེ་སྟེ། །	first4-syllables on lines 2078
+9-20	4	དེས་ན་དེ་ཐར་ཞེས་མི་བརྗོད། །	first4-syllables on lines 2074
+
+9-21	1	མྱ་ངན་འདས་ལ་ཕུང་པོ་རྣམས། །	first4-syllables on lines 2082
+9-21	2	ཡོད་མིན་གང་ཟག་སྲིད་མ་ཡིན། །	first4-syllables on lines 2083
+9-21	3	གང་དུ་མྱ་ངན་འདས་གྱུར་པ། །	first4-syllables on lines 2084
+9-21	4	མ་མཐོང་དེར་མྱང་འདས་གང་ཞིག །	first4-syllables on lines 2085
+
+9-22	1	སྲིད་དང་བྲལ་ལ་ཐར་པའི་ཚེ། །	
+9-22	2	ཤེས་ཡོད་ཡོན་ཏན་ཅི་ཞིག་ཡོད། །	first4-syllables on lines 2092
+9-22	3	ཤེས་མེད་པ་ཡི་ཡོད་པ་ཡང་། །	first4-syllables on lines 2093
+9-22	4	གསལ་བར་ཡོད་པ་མིན་དང་མཚུངས། །	first4-syllables on lines 2094 2096
+
+9-23	1	ཐར་པར་བདག་གཅིག་ཡོད་ན་ནི། །	
+9-23	2	ཤེས་ཡོད་ས་བོན་སྲིད་པ་ཡོད། །	first4-syllables on lines 2099
+9-23	3	དེ་མེད་ན་ནི་སྲིད་པ་ལ། །	first4-syllables on lines 2100 2103
+9-23	4	བསམ་པའང་ཡོད་པ་མ་ཡིན་ནོ། །	first4-syllables on lines 2101
+
+9-24	1	སྡུག་བསྔལ་ལས་ཐར་མི་རྣམས་ལ། །	first4-syllables on lines 2107 2112
+9-24	2	གཞན་ལ་ཡོད་པ་མིན་པར་ངེས། །	first4-syllables on lines 2108
+9-24	3	དེ་ཕྱིར་རྣམ་པ་ཀུན་དུ་འང་བདག །	first4-syllables on lines 2109
+9-24	4	ཟད་པ་ལེགས་ཞེས་བྱ་བར་བརྗོད། །	first4-syllables on lines 2110 2112
+
+9-25	1	འཇིག་རྟེན་པ་འདི་ཉིད་བླ་ཡི། །	first4-syllables on lines 2121
+9-25	2	དོན་དམ་རྣམ་ཀུན་མ་ཡིན་ཏེ། །	first4-syllables on lines 2117
+9-25	3	འཇིག་རྟེན་པ་ལ་ཅུང་ཟད་ཡོད། །	first4-syllables on lines 2118 2121
+9-25	4	དམ་པའི་དོན་ལ་ཡོད་མ་ཡིན། །	first4-syllables on lines 2119 2121
+
+9-a	1	རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱ་པ་ལས་དངོས་པོ་རྟག་པ་དགག་པ་བསྒོམ་པ་བསྟན་པ་སྟེ་རབ་ཏུ་བྱེད་པ་དགུ་པའོ། ། ། །	first4-syllables on lines 2123 2346
+
+10-1	1	གང་ཚེ་ནད་བདག་བུད་མེད་མིན། །	
+10-1	2	སྐྱེས་མིན་མ་ནིང་མ་ཡིན་པ། །	first4-syllables on lines 2130
+10-1	3	དེ་ཚེ་མི་ཤེས་འབའ་ཞིག་ལས། །	first4-syllables on lines 2131
+10-1	4	ཁྱོད་བདག་ཕོའོ་སྙམ་དུ་སེམས། །	
+
+10-2	1	གང་ཚེ་འབྱུང་བ་ཐམས་ཅད་ལ། །	first4-syllables on lines 2145
+10-2	2	ཕོ་མོ་མ་ནིང་ཡོད་མིན་པ། །	first4-syllables on lines 2146 2148 2152
+10-2	3	དེ་ཚེ་ཅི་སྟེ་དེ་དག་ཉིད། །	first4-syllables on lines 2147
+10-2	4	བརྟེན་ནས་ཕོ་མོ་མ་ནིང་ཡིན། །	first4-syllables on lines 2148
+
+10-3	1	ཁྱོད་ཀྱི་བདག་གང་ངའི་བདག་མིན། །	first4-syllables on lines 2161 2166
+10-3	2	དེས་དེ་བདག་མིན་མ་ངེས་ཕྱིར། །	first4-syllables on lines 2162
+10-3	3	དངོས་པོ་མི་རྟག་པ་རྣམས་ལ། །	first4-syllables on lines 2163 2166 2315
+10-3	4	རྟོག་པ་སྐྱེ་བར་འགྱུར་མིན་ནམ། །	first4-syllables on lines 2164 2166
+
+10-4	1	སྐྱེ་དང་སྐྱེ་བར་སྐྱེས་བུ་ནི། །	first4-syllables on lines 2170
+10-4	2	ལུས་བཞིན་རྣམ་པར་འགྱུར་བར་འགྱུར། །	first4-syllables on lines 2171
+10-4	3	ཁྱོད་ཀྱི་དེ་ལ་ལུས་ལས་གཞན། །	first4-syllables on lines 2172
+10-4	4	ཉིད་དང་རྟག་ཉིད་མི་རིགས་སོ། །	first4-syllables on lines 2173
+
+10-5	1	རེག་དང་མི་ལྡན་དངོས་པོ་ལས། །	first4-syllables on lines 2177
+10-5	2	བསྐུལ་བ་ཞེས་བྱ་མི་སྐྱེ་སྟེ། །	
+10-5	3	དེ་ཕྱིར་ལུས་ཀྱི་གཡོ་བ་ལ། །	first4-syllables on lines 2179
+10-5	4	སྲོག་ནི་བྱེད་པ་པོར་མི་འགྱུར། །	first4-syllables on lines 2180
+
+10-6	1	མི་འཚེ་བ་དང་བདག་རྟག་པ། །	first4-syllables on lines 2191 2193
+10-6	2	འདི་ལ་རྒྱུ་ནི་ཅི་ཡོད་སྙམ། །	first4-syllables on lines 2191 2193
+10-6	3	རྣམ་པ་ཀུན་ཏུ་འང་ཤིང་སྲིན་ལས། །	first4-syllables on lines 2067 2109 2121 2191 2264
+10-6	4	རྡོ་རྗེ་བསྲུང་བྱར་མི་འགྱུར་རོ། །	first4-syllables on lines 2191
+
+10-7	1	སྐྱེ་བ་དྲན་པ་ཡོད་པའི་ཕྱིར། །	first4-syllables on lines 2193 2195 2200 2202
+10-7	2	གལ་ཏེ་ཁྱོད་ཀྱི་བདག་རྟག་ན། །	first4-syllables on lines 2196 2200
+10-7	3	སྔོན་བྱས་པ་ཡི་རྨ་མཐོང་ནས། །	first4-syllables on lines 2197
+10-7	4	ཁྱོད་ཀྱི་ལུས་ཀོ་ཅིས་མི་རྟག །	first4-syllables on lines 2198 2200
+
+10-8	1	སེམས་པ་ཅན་དང་ལྡན་བདག་ཀྱང་། །	first4-syllables on lines 2204 2209
+10-8	2	གལ་ཏེ་ཤེས་པོ་ཉིད་ཡིན་ན། །	
+10-8	3	དེ་ཡིས་སེམས་པ་ཅན་སེམས་པ། །	
+10-8	4	མིན་ཞིང་སྐྱེས་བུའང་རྟག་མི་འགྱུར། །	
+
+10-9	1	བདེ་བ་ལ་སོགས་དང་ལྡན་སྲོག །	first4-syllables on lines 1922 2211 2213 2216
+10-9	2	བདེ་སོགས་བཞིན་དུ་སྣ་ཚོགས་མཐོང་། །	first4-syllables on lines 2212
+10-9	3	དེ་ཕྱིར་བདེ་བ་ལ་སོགས་བཞིན། །	first4-syllables on lines 2213
+10-9	4	རྟག་པ་ཉིད་དུའང་མི་རུང་ངོ་། །	first4-syllables on lines 2214
+
+10-10	1	གལ་ཏེ་ཤེས་པ་ཡོད་རྟག་ན། །	first4-syllables on lines 2205 2220
+10-10	2	བྱེད་པ་ལོག་པར་འགྱུར་བ་སྟེ། །	first4-syllables on lines 2221
+10-10	3	གལ་ཏེ་མེ་ནི་རྟག་འབྱུང་ན། །	
+10-10	4	བུད་ཤིང་གིས་དོན་ཡོད་མི་འགྱུར། །	first4-syllables on lines 2223
+
+10-11	1	རྫས་ནི་བྱ་བ་ཇི་བཞིན་དུ། །	first4-syllables on lines 2227 2232
+10-11	2	འཇིག་པའི་བར་དུ་གཡོ་བ་མེད། །	first4-syllables on lines 2228 2232 2234
+10-11	3	དེས་ན་སྐྱེས་བུ་ཡོད་ཤེས་པ། །	
+10-11	4	ཡོད་པ་མེད་ཅེས་བྱར་མི་རིགས། །	first4-syllables on lines 2232 2234
+
+10-12	1	གཞན་དུ་ཤེས་པ་ཡོད་པའི་ཁམས། །	first4-syllables on lines 2238 2243
+10-12	2	མཐོང་ཞིང་གཞན་དུ་ཤེས་ཡོད་དེ། །	first4-syllables on lines 2239 2243
+10-12	3	ལྕགས་ཀྱི་ཞུ་ཉིད་བཞིན་དེའི་ཕྱིར། །	
+10-12	4	སྐྱེས་བུ་རྣམ་པར་འགྱུར་བར་འགྱུར། །	first4-syllables on lines 2241 2243
+
+10-13	1	ཤེས་ཡོད་ཡིད་ཙམ་ཞིག་ལ་སྟེ། །	
+10-13	2	སྐྱེས་བུ་ནམ་མཁའ་བཞིན་དུ་ཆེ། །	first4-syllables on lines 2245
+10-13	3	དེ་ཕྱིར་དེ་ཡི་ངོ་བོ་ནི། །	first4-syllables on lines 2245
+10-13	4	ཤེས་པ་ཡོད་ཉིད་མིན་ལྟར་མཐོང་། །	first4-syllables on lines 2245
+
+10-14	1	གལ་ཏེ་ཀུན་ལ་བདག་ཡོད་ན། །	
+10-14	2	གཞན་གྱིས་དེ་ཅིས་ངར་མི་རྟོག །	
+10-14	3	དེ་ཉིད་ཀྱིས་ནི་དེ་ཉིད་ལ། །	first4-syllables on lines 2249
+10-14	4	སྒྲིབ་ཅེས་བྱ་བར་མི་འཐད་དོ། །	first4-syllables on lines 2249
+
+10-15	1	གང་གི་ཡོན་ཏན་བྱེད་པོ་དང་། །	
+10-15	2	རྣམ་ཀུན་ཤེས་ཡོད་མ་ཡིན་པ། །	first4-syllables on lines 2260
+10-15	3	དེ་དག་དང་ནི་སྨྱོན་པ་ལ། །	first4-syllables on lines 2261 2264
+10-15	4	ཁྱད་པར་ཅི་ཡང་ཡོད་མ་ཡིན། །	first4-syllables on lines 2262 2264
+
+10-16	1	ཡོན་ཏན་རྣམས་ཀྱིས་རྣམ་ཀུན་ཏུ། །	first4-syllables on lines 2266
+10-16	2	ཁྱིམ་ལ་སོགས་དག་བྱེད་ཤེས་ཀྱི། །	first4-syllables on lines 2266
+10-16	3	ཟ་བ་རྣམ་པར་མི་ཤེས་པ། །	first4-syllables on lines 2266
+10-16	4	འདི་ལས་མི་རིགས་གཞན་ཅི་ཡོད། །	first4-syllables on lines 2266
+
+10-17	1	བྱ་བ་དང་ལྡན་རྟག་པ་མེད། །	first4-syllables on lines 2271 2277
+10-17	2	ཀུན་ཏུ་སོང་ལ་བྱ་བ་མེད། །	first4-syllables on lines 2272
+10-17	3	བྱ་བ་མེད་པ་མེད་དང་མཚུངས། །	first4-syllables on lines 2273
+10-17	4	བདག་མེད་ལ་ཁྱོད་ཅིས་མི་དགའ། །	first4-syllables on lines 2275
+
+10-18	1	ལ་ལར་ཀུན་ཏུ་སོང་བར་མཐོང་། །	
+10-18	2	ལ་ལར་སྐྱེས་བུ་ལུས་ཙམ་ཞིག །	
+10-18	3	ལ་ལར་རྡུལ་ཙམ་ཞིག་མཐོང་སྟེ། །	
+10-18	4	ཤེས་རབ་ཅན་གྱིས་མེད་པར་མཐོང་། །	first4-syllables on lines 2286 2288
+
+10-19	1	རྟག་ལ་གནོད་པ་ག་ལ་ཡོད། །	first4-syllables on lines 2292
+10-19	2	གནོད་མེད་ཐར་པ་ག་ལ་ཡོད། །	first4-syllables on lines 2293
+10-19	3	དེས་ན་གང་གི་བདག་རྟག་པ། །	first4-syllables on lines 2294
+10-19	4	དེ་ལ་ཐར་པ་མི་རིགས་སོ། །	first4-syllables on lines 2295 2297
+
+10-20	1	གལ་ཏེ་བདག་ཅེས་བྱ་ཡོད་ན། །	first4-syllables on lines 2300 2306
+10-20	2	བདག་མེད་སྙམ་པ་མི་རིགས་ཤིང་། །	first4-syllables on lines 2301
+10-20	3	དེ་ཉིད་རིག་པ་ངེས་པ་ལས། །	first4-syllables on lines 2302
+10-20	4	མྱ་ངན་འདས་འགྱུར་ཞེས་བྱའང་བརྫུན། །	first4-syllables on lines 2304
+
+10-21	1	གལ་ཏེ་གྲོལ་བ་ཡོད་ཉིད་ན། །	first4-syllables on lines 2308
+10-21	2	དེ་ནི་སྔར་ཡང་མེད་པ་མེད། །	first4-syllables on lines 2309 2313
+10-21	3	མི་ལྡན་པ་ལ་གང་མཐོང་བ། །	first4-syllables on lines 2310 2313
+10-21	4	དེ་ནི་རང་བཞིན་ཞེས་བྱར་བཤད། །	first4-syllables on lines 2311
+
+10-22	1	གལ་ཏེ་མི་རྟག་ཆད་ན་ནི། །	first4-syllables on lines 2317 2322
+10-22	2	ད་དུང་རྩྭ་སོགས་ཅི་སྟེ་ཡོད། །	
+10-22	3	འདི་ནི་གལ་ཏེ་བདེན་འགྱུར་ན། །	first4-syllables on lines 2319
+10-22	4	སུ་ལའང་གཏི་མུག་ཀྱང་མི་འབྱུང་། །	first4-syllables on lines 2320
+
+10-23	1	བདག་ནི་ཡོད་པར་གྱུར་ནའང་གཟུགས། །	first4-syllables on lines 2326
+10-23	2	གཞན་ལས་འབྱུང་བར་སྣང་གྱུར་ལ། །	first4-syllables on lines 2327
+10-23	3	གཞན་ལས་གནས་པར་སྣང་གྱུར་ཞིང་། །	first4-syllables on lines 2328 2331
+10-23	4	གཞན་ལས་རྣམ་པར་འཇིག་པར་སྣང་། །	first4-syllables on lines 2329 2331
+
+10-24	1	ཇི་ལྟར་ས་བོན་བྱས་པ་ལས། །	first4-syllables on lines 2337
+10-24	2	མྱུ་གུ་བྱས་པ་སྐྱེ་འགྱུར་བ། །	first4-syllables on lines 2338 2342
+10-24	3	དེ་བཞིན་མི་རྟག་ཐམས་ཅད་ནི། །	first4-syllables on lines 2339
+10-24	4	མི་རྟག་དག་ལས་འབྱུང་བར་འགྱུར། །	first4-syllables on lines 2340
+
+10-25	1	གང་ཕྱིར་དངོས་པོ་འཇུག་འགྱུར་བ། །	first4-syllables on lines 2344
+10-25	2	དེས་ན་ཆད་པར་མི་འགྱུར་ཞིང་། །	first4-syllables on lines 2344
+10-25	3	གང་ཕྱིར་དངོས་པོ་ལྡོག་འགྱུར་བ། །	first4-syllables on lines 2344
+10-25	4	དེས་ན་རྟག་པར་མི་འགྱུར་རོ། །	
+
+10-a	1	རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བརྒྱ་པ་ལས་བདག་དགག་པ་བསྒོམ་པ་བསྟན་པ་སྟེ་རབ་ཏུ་བྱེད་པ་བཅུ་པའོ། ། ། །	first4-syllables on lines 2123 2346
+
