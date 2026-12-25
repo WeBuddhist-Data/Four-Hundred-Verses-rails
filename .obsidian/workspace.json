@@ -201,8 +201,10 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "627031fbb43bf757",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/SEG-zla/workspace.local.json",
+    "0-INBOX/temp/SEG-zla/commentary.sha",
     "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།-transcluded.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
     "conflict-files-obsidian-git.md",
@@ -216,7 +218,6 @@
     "0-INBOX/temp/SEG-zla/units-before/units_g3.json",
     "0-INBOX/temp/SEG-zla/units-before/units_g2.json",
     "0-INBOX/temp/SEG-zla/units-before/units_g1.json",
-    "0-INBOX/temp/SEG-zla/units-before",
     "0-INBOX/temp/SEG-zla/before.md",
     "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།-transclusion-notes.md",
     "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/རྩ་བ། བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པའི་ཚིགས་བཅད་ཕྱེད།.md",
@@ -237,7 +238,6 @@
     "0-INBOX/temp/TOC-grags-pa-bzang-po/tree-with-anchors.md",
     "0-INBOX/temp/TOC-grags-pa-bzang-po/tree.md",
     "0-INBOX/temp/TOC-grags-pa-bzang-po/BRIEF.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།.md"
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md"
   ]
 }
