@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
+                "file": "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། རེད་མདའ་བ།"
+              "title": "བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transcluded"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 372.1109046936035
+    "width": 372.1109046936035,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -185,7 +186,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,26 +203,28 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "7a988603704b3f92",
   "lastOpenFiles": [
+    "0-INBOX/temp/TX-redmda/wzIToOXf",
+    "0-INBOX/temp/TX-redmda/211n0CEw",
+    "0-INBOX/temp/TX-redmda/score.pl",
+    "0-INBOX/temp/TX-redmda/build.pl",
+    "0-INBOX/temp/TX-redmda/check.pl",
+    "0-INBOX/temp/TX-redmda/setup.pl",
+    "0-INBOX/temp/TX-redmda/common.pl",
+    "0-INBOX/temp/TX-redmda/source-snapshot.md",
+    "0-INBOX/temp/TX-redmda",
+    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རེད་མདའ་བ.md",
+    "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
+    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རྒྱལ་ཚབ་རྗེ.md",
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
     "0-INBOX/temp/TOC-red-mda-ba/ord.pl",
     "0-INBOX/temp/TOC-red-mda-ba/check.pl",
     "0-INBOX/temp/TOC-red-mda-ba/tree-with-anchors.md",
-    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རེད་མདའ་བ.md",
     "0-INBOX/temp/TOC-red-mda-ba/assemble.pl",
-    "0-INBOX/temp/TOC-red-mda-ba/out_4.txt",
-    "0-INBOX/temp/TOC-red-mda-ba/out_4.txt.tmp.9564.4a8165389788",
-    "0-INBOX/temp/TOC-red-mda-ba/out_3.txt",
-    "0-INBOX/temp/TOC-red-mda-ba/out_3.txt.tmp.9564.4fbee7dd09c9",
-    "0-INBOX/temp/TOC-red-mda-ba/out_2.txt",
-    "0-INBOX/temp/TOC-red-mda-ba/out_2.txt.tmp.9564.b048e5498d97",
-    "0-INBOX/temp/TOC-red-mda-ba/out_1.txt",
-    "0-INBOX/temp/TOC-red-mda-ba/out_1.txt.tmp.9564.1aaa7f00c3f3",
     "0-INBOX/temp/TOC-red-mda-ba/BRIEF.md",
     "0-INBOX/temp/TOC-red-mda-ba/source-snapshot.md",
-    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རྒྱལ་ཚབ་རྗེ.md",
     "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transclusion-notes.md",
-    "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
     "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/རྩ་བ། བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེའི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/temp/TX-rgyal/BRIEF.md",
     "0-INBOX/temp/TX-rgyal/source-snapshot.md",
@@ -236,8 +240,6 @@
     "0-INBOX/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།/རྩ་བ། བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པའི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/temp/TX-zla/BRIEF.md",
     "0-INBOX/temp/TX-zla/source-snapshot.md",
-    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_ཟླ་བ་གྲགས་པ.md",
-    "0-INBOX/temp/TOC-zla-ba/tree-with-anchors.md",
-    "0-INBOX/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།-transcluded.md"
+    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_ཟླ་བ་གྲགས་པ.md"
   ]
 }
