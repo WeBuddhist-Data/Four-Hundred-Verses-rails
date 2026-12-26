@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
+                "file": "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། རེད་མདའ་བ།"
+              "title": "བཞི་བརྒྱ་པ། རྩ་བ།"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
+                "file": "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,7 +191,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -213,6 +213,7 @@
   },
   "active": "6a112378c26ebb63",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། ཟླ་བ་གྲགས་པ།.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_ཟླ་བ་གྲགས་པ.md",
@@ -235,7 +236,6 @@
     "0-INBOX/temp/TX-head/red-mda-ba-preview.md",
     "0-INBOX/temp/TX-head/tshul-khrims-preview.md",
     "0-INBOX/temp/TX-head/rgyal-tshab-preview.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_གྲགས་པ་བཟང་པོ.md",
     "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_རྩ་བ.md",
