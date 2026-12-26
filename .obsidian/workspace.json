@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
+                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "བཞི་བརྒྱ་པ། རྩ་བ།"
+              "title": "བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
+                "file": "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། གྲགས་པ་བཟང་པོ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -211,14 +211,16 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "6a112378c26ebb63",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
+    "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_གྲགས་པ་བཟང་པོ.md",
+    "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_རྩ་བ.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_རྒྱལ་ཚབ་རྗེ.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_རེད་མདའ་བ.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_ཟླ་བ་གྲགས་པ.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_ཚུལ་ཁྲིམས་རྒྱ་མཚོ.md",
-    "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_གྲགས་པ་བཟང་པོ.md",
     "0-INBOX/Toc",
     "1-SOURCES/Text/DkvfqGZr",
     "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transcluded.md",
@@ -246,8 +248,6 @@
     "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
     "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/རྩ་བ། བཞི་བརྒྱ་པ། རེད་མདའ་བའི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/temp/TX-redmda/BRIEF.md",
-    "0-INBOX/temp/TX-redmda/source-snapshot.md",
-    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རྒྱལ་ཚབ་རྗེ.md",
-    "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md"
+    "0-INBOX/temp/TX-redmda/source-snapshot.md"
   ]
 }
