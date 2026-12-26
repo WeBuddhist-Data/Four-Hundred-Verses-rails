@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 372.1109046936035
+    "width": 372.1109046936035,
+    "collapsed": true
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -213,6 +214,23 @@
   },
   "active": "6a112378c26ebb63",
   "lastOpenFiles": [
+    "0-INBOX/temp/TX-head/verify.pl",
+    "0-INBOX/temp/TX-head/fix-rgyal-tshab.tsv",
+    "0-INBOX/temp/TX-head/Uw3ubVEr",
+    "0-INBOX/temp/TX-head/yDadEQUR",
+    "0-INBOX/temp/TX-head/endmark.pl",
+    "0-INBOX/temp/TX-head/sib.pl",
+    "0-INBOX/temp/TX-head/tail.pl",
+    "0-INBOX/temp/TX-head/EZl3zFIT",
+    "0-INBOX/temp/TX-head/Acz3KNFG",
+    "0-INBOX/temp/TX-head/split.pl",
+    "0-INBOX/temp/TX-head/ctx.pl",
+    "0-INBOX/temp/TX-head/zla-ba-preview.md",
+    "0-INBOX/temp/TX-head/grags-pa-bzang-po-preview.md",
+    "0-INBOX/temp/TOC-grags-pa-bzang-po/source-snapshot.md",
+    "0-INBOX/temp/TX-head/red-mda-ba-preview.md",
+    "0-INBOX/temp/TX-head/tshul-khrims-preview.md",
+    "0-INBOX/temp/TX-head/rgyal-tshab-preview.md",
     "1-SOURCES/Commentaries/བཞི་བརྒྱ་པ། རེད་མདའ་བ།.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_གྲགས་པ་བཟང་པོ.md",
     "1-SOURCES/Text/བཞི་བརྒྱ་པ། རྩ་བ།.md",
@@ -221,19 +239,9 @@
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_རེད་མདའ་བ.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_ཟླ་བ་གྲགས་པ.md",
     "0-INBOX/Toc/toc-tree-བཞི་བརྒྱ་པ།_ཚུལ་ཁྲིམས་རྒྱ་མཚོ.md",
-    "0-INBOX/Toc",
-    "1-SOURCES/Text/DkvfqGZr",
     "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transcluded.md",
     "0-INBOX/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།/བཞི་བརྒྱ་པ། ཚུལ་ཁྲིམས་རྒྱ་མཚོ།-transcluded.md",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བསྟན་འགྱུར D3865 བྱང་ཆུབ་སེམས་དཔའི་རྣལ་འབྱོར་སྤྱོད་པ་བཞི་བར.docx",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བཞི་བརྒྱ་པའི་རྣམ་བཤད།_རྒྱལ་ཚབ་རྗེ།_རིས་མེད་དཔེ་མཛོད་ཁང།_glt.pdf",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བཞི་བརྒྱ་པའི་རྒྱ་ཆེར་འགྲེལ།.pdf",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བཞི་བརྒྱ་པའི་འགྲེལ་པ།_རེད་མདའ་བ།_རིས་མེད་དཔེ་མཛོད་ཁང།_glt.pdf",
-    "0-INBOX/raw-data/Commentaries/འགྲེལ་བ།/བཞི་བརྒྱ་པའི་ཟླ་འགྲེལ།_སློབ་དཔོན་ཟླ་གྲཊ།_རིས་མེད་དཔེ་མཛོད་ཁང།_glt (2).pdf",
-    "0-INBOX/temp/SEG-tshul/review-first.txt",
-    "0-INBOX/temp/SEG-tshul/found-first.json",
     "0-INBOX/temp/SEG-tshul/before-first.md",
-    "0-INBOX/temp/SEG-tshul/lead.pl",
     "0-INBOX/temp/SEG-tshul/after.md",
     "0-INBOX/temp/SEG-tshul/before.md",
     "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_ཚུལ་ཁྲིམས་རྒྱ་མཚོ.md",
@@ -241,13 +249,6 @@
     "0-INBOX/temp/TX-tshul/BRIEF.md",
     "0-INBOX/temp/TX-tshul/source-snapshot.md",
     "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/བཞི་བརྒྱ་པ། རེད་མདའ་བ།-transclusion-notes.md",
-    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རེད་མདའ་བ.md",
-    "0-INBOX/temp/TOC-tshul-khrims/tree-with-anchors.md",
-    "0-INBOX/temp/TOC-tshul-khrims/BRIEF.md",
-    "0-INBOX/temp/TOC-tshul-khrims/source-snapshot.md",
-    "0-INBOX/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།/བཞི་བརྒྱ་པ། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
-    "0-INBOX/བཞི་བརྒྱ་པ། རེད་མདའ་བ།/རྩ་བ། བཞི་བརྒྱ་པ། རེད་མདའ་བའི་ཚིགས་བཅད་ཕྱེད།.md",
-    "0-INBOX/temp/TX-redmda/BRIEF.md",
-    "0-INBOX/temp/TX-redmda/source-snapshot.md"
+    "0-INBOX/toc-tree-བཞི་བརྒྱ་པ།_རེད་མདའ་བ.md"
   ]
 }
